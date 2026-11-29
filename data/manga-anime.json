@@ -1228,11 +1228,18 @@
           "sourceLabel": "43"
         },
         "2024": {
-          "references": [],
-          "season": null,
+          "references": [
+            {
+              "kind": "episode",
+              "from": 36,
+              "to": 36,
+              "context": "adaptation"
+            }
+          ],
+          "season": 3,
           "prediction": false,
           "hasDifferences": false,
-          "sourceLabel": ""
+          "sourceLabel": "36"
         }
       },
       "sourceRow": 33
@@ -1334,14 +1341,14 @@
             {
               "kind": "episode",
               "from": 34,
-              "to": 34,
+              "to": 35,
               "context": "adaptation"
             }
           ],
           "season": 3,
           "prediction": false,
           "hasDifferences": false,
-          "sourceLabel": "34-??"
+          "sourceLabel": "34-35"
         }
       },
       "sourceRow": 36
