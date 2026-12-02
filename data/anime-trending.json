@@ -88,6 +88,7 @@
       "id": "boys-ryoga-hibiki",
       "category": "boys",
       "name": "Ryoga Hibiki",
+      "image": "/images/characters/ryoga.png",
       "positions": {
         "s1": [null, null, null, null, 7, 8, 8, 10, 12, 11, 13],
         "s2": [null, null, 6, null, null, 10, 10, 12, 15, 11, null],
@@ -99,6 +100,7 @@
       "id": "boys-mousse",
       "category": "boys",
       "name": "Mousse",
+      "image": "/images/characters/mousse.png",
       "positions": {
         "s2": [null, null, null, 10, 12, null, null, 16, null, 27, null],
         "s3": [null, null, null, null, null, null, 9, null, null, null, null]
@@ -109,6 +111,7 @@
       "id": "boys-tatewaki-kuno",
       "category": "boys",
       "name": "Tatewaki Kuno",
+      "image": "/images/characters/tatewaki.png",
       "positions": {
         "s1": [null, null, 21, null, 23, null, null, null, null, null, null],
         "s2": [null, null, 18, null, 17, null, null, null, null, null, null],
@@ -120,6 +123,7 @@
       "id": "boys-soun-tendo",
       "category": "boys",
       "name": "Soun Tendo",
+      "image": "/images/characters/soun.png",
       "positions": {
         "s3": [null, null, 24, null, null, null, 59, null, null, null, null]
       },
@@ -129,6 +133,7 @@
       "id": "boys-happosai",
       "category": "boys",
       "name": "Happosai",
+      "image": "/images/characters/happosai.png",
       "positions": {
         "s3": [null, null, null, null, null, null, 59, null, null, null, null]
       }
@@ -137,6 +142,7 @@
       "id": "boys-tofu-ono",
       "category": "boys",
       "name": "Tofu Ono",
+      "image": "/images/characters/tofu.png",
       "positions": {
         "s3": [null, null, null, null, null, null, 77, null, null, null, null]
       }
@@ -145,6 +151,7 @@
       "id": "boys-sentaro-daimonji",
       "category": "boys",
       "name": "Sentaro Daimonji",
+      "image": "/images/characters/sentaro.png",
       "positions": {
         "s3": [null, null, null, null, null, null, 132, null, null, null, null]
       }
@@ -153,6 +160,7 @@
       "id": "boys-hikaru-gosunkugi",
       "category": "boys",
       "name": "Hikaru Gosunkugi",
+      "image": "/images/characters/gosunkugi.png",
       "positions": {
         "s3": [null, null, null, null, null, null, 132, null, null, null, null]
       }
@@ -161,6 +169,7 @@
       "id": "boys-ichiro",
       "category": "boys",
       "name": "Ichiro",
+      "image": "/images/characters/ichiro.png",
       "positions": {
         "s3": [null, null, null, null, null, null, 132, null, null, null, null]
       }
@@ -169,6 +178,7 @@
       "id": "boys-mikado-sanzenin",
       "category": "boys",
       "name": "Mikado Sanzenin",
+      "image": "/images/characters/mikado.png",
       "positions": {
         "s3": [null, null, null, null, null, null, 132, null, null, null, null]
       }
@@ -201,6 +211,7 @@
       "id": "girls-shampoo",
       "category": "girls",
       "name": "Shampoo",
+      "image": "/images/characters/shampoo.png",
       "positions": {
         "s1": [null, null, null, null, null, null, null, null, 7, 6, 14],
         "s2": [null, null, 9, 8, 14, 14, 11, 23, 23, 23, null],
@@ -212,6 +223,7 @@
       "id": "girls-ukyo",
       "category": "girls",
       "name": "Ukyo",
+      "image": "/images/characters/ukyo.png",
       "positions": {
         "s2": [null, null, null, null, null, null, null, 18, 24, 22, null],
         "s3": [null, null, null, 13, null, null, null, 5, null, null, null]
@@ -222,6 +234,7 @@
       "id": "girls-nabiki",
       "category": "girls",
       "name": "Nabiki",
+      "image": "/images/characters/nabiki.png",
       "positions": {
         "s1": [null, null, 11, 21, null, null, null, null, null, null, null],
         "s3": [null, null, null, 28, null, 25, null, null, null, null, null]
@@ -232,6 +245,7 @@
       "id": "girls-kasumi",
       "category": "girls",
       "name": "Kasumi",
+      "image": "/images/characters/kasumi.png",
       "positions": {
         "s3": [null, null, null, 22, 28, null, null, null, null, null, null]
       },
@@ -241,6 +255,7 @@
       "id": "girls-kodachi-kuno",
       "category": "girls",
       "name": "Kodachi Kuno",
+      "image": "/images/characters/kodachi.png",
       "positions": {
         "s3": [null, null, null, null, 14, 21, null, null, null, null, null]
       }
@@ -249,6 +264,7 @@
       "id": "girls-tsubasa-kurenai",
       "category": "girls",
       "name": "Tsubasa Kurenai",
+      "image": "/images/characters/tsubasa.png",
       "positions": {
         "s3": [null, null, null, null, null, null, 20, null, null, null, null]
       }
@@ -270,7 +286,7 @@
       "id": "ships-ranma-x-shampoo",
       "category": "ships",
       "name": "Ranma x Shampoo",
-      "image": "/images/characters/ranma.png",
+      "images": ["/images/characters/ranma.png", "/images/characters/shampoo.png"],
       "positions": {
         "s1": [null, null, null, null, null, null, null, null, 10, 9, 14],
         "s2": [null, null, 3, 5, 12, 14, 17, 17, null, null, null],
@@ -282,7 +298,7 @@
       "id": "ships-ryoga-x-akane",
       "category": "ships",
       "name": "Ryoga x Akane",
-      "image": "/images/characters/akane.png",
+      "images": ["/images/characters/ryoga.png", "/images/characters/akane.png"],
       "positions": {
         "s1": [null, null, null, null, 20, 20, null, null, null, 19, null],
         "s2": [null, null, 16, 12, 13, 16, 19, 18, 15, 13, null],
@@ -294,7 +310,7 @@
       "id": "ships-ranma-x-ukyo",
       "category": "ships",
       "name": "Ranma x Ukyo",
-      "image": "/images/characters/ranma.png",
+      "images": ["/images/characters/ranma.png", "/images/characters/ukyo.png"],
       "positions": {
         "s2": [null, null, null, null, null, null, null, 19, null, null, null],
         "s3": [null, null, null, null, null, null, null, null, null, null, null]
@@ -305,6 +321,7 @@
       "id": "ships-tofu-x-kasumi",
       "category": "ships",
       "name": "Tofu x Kasumi",
+      "images": ["/images/characters/tofu.png", "/images/characters/kasumi.png"],
       "positions": {
         "s1": [null, null, 17, 15, null, null, null, null, null, null, null],
         "s3": [null, null, null, null, null, null, null, null, null, null, null]
@@ -315,7 +332,7 @@
       "id": "ships-tatewaki-x-ranma",
       "category": "ships",
       "name": "Tatewaki x Ranma",
-      "image": "/images/characters/ranma.png",
+      "images": ["/images/characters/tatewaki.png", "/images/characters/ranma.png"],
       "positions": {
         "s2": [null, null, 18, null, null, null, null, null, null, null, null],
         "s3": [null, null, null, null, null, null, null, null, null, null, null]
@@ -326,7 +343,7 @@
       "id": "ships-ranma-x-kodachi",
       "category": "ships",
       "name": "Ranma x Kodachi",
-      "image": "/images/characters/ranma.png",
+      "images": ["/images/characters/ranma.png", "/images/characters/kodachi.png"],
       "positions": {
         "s2": [null, null, 19, null, null, null, null, null, null, null, null],
         "s3": [null, null, null, 25, 14, 15, 20, null, null, null, null]
