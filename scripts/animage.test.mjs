@@ -216,3 +216,15 @@ test('only rankings with Ranma characters are included, with Ranma columns first
     assert.equal('okiinu' in issue.results, false);
   }
 });
+
+test('1993 comparison ranks remain partial and November does not attribute Gohan votes to Akane', () => {
+  for (const [month, sourceMonth, rank] of [['1993-05', '1993-06', 26], ['1993-10', '1993-11', 21]]) {
+    const issue = data.issues.find(issue => issue.id === 'animage-' + month);
+    assert.equal(issue.coverage, 'partial');
+    assert.deepEqual(issue.evidence, { type: 'previous-month', issueMonth: sourceMonth });
+    assert.deepEqual(issue.results, { ranma: { rank } });
+  }
+  const november = data.issues.find(issue => issue.id === 'animage-1993-11');
+  assert.deepEqual(november.results.ranma, { rank: 20, votes: 57 });
+  assert.equal(november.results.akane, null);
+});

@@ -353,6 +353,19 @@
       }
     },
     {
+      "month": "1993-05",
+      "status": "partial-ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage 1993-06 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/183868982143",
+        "type": "scan"
+      },
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1993-06"
+      }
+    },
+    {
       "month": "1993-06",
       "status": "ranma-present",
       "source": {
@@ -371,6 +384,19 @@
         "type": "scan"
       },
       "publishedTop": 30
+    },
+    {
+      "month": "1993-10",
+      "status": "partial-ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage 1993-11 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/631692476303998976",
+        "type": "scan"
+      },
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1993-11"
+      }
     },
     {
       "month": "1993-11",
@@ -545,10 +571,8 @@
     "1992-02",
     "1993-02",
     "1993-03",
-    "1993-05",
     "1993-07",
     "1993-08",
-    "1993-10",
     "1994-02",
     "1994-03",
     "1994-04",
@@ -597,6 +621,16 @@
       "month": "1990-10",
       "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q11140458211",
       "reason": "A reader identifies the October 1990 issue and lists Ranma fourth in its Top 10. Kept as a research lead pending a scan or independent corroboration; not imported as a verified result."
+    },
+    {
+      "checkedOn": "2026-12-02",
+      "from": "1993-01",
+      "to": "1996-12",
+      "reason": "Targeted Japanese searches by missing cover month did not locate further readable monthly ranking scans for 1995–1996. June and November 1993 scans explicitly record Ranma at #26 in May and #21 in October respectively; imported as partial previous-month evidence without votes or assumptions about other characters. November 1993 was rechecked: #26 with 50 votes is Son Gohan, not Akane Tendo, who is absent from the published Top 30. Catalog entries and inaccessible retro-magazine pages were not treated as verified rankings.",
+      "sources": [
+        "https://animarchive.tumblr.com/post/183868982143",
+        "https://animarchive.tumblr.com/post/631692476303998976"
+      ]
     }
   ],
   "recent": {

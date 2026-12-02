@@ -1289,6 +1289,29 @@
       ]
     },
     {
+      "id": "animage-1993-05",
+      "month": "1993-05",
+      "number": 179,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "partial",
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1993-06"
+      },
+      "source": {
+        "label": "Anim'Archive — Animage 1993-06 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/183868982143",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 26
+        }
+      }
+    },
+    {
       "id": "animage-grand-prix-1992-boys",
       "month": "1993-05",
       "pollType": "grand-prix",
@@ -1377,6 +1400,29 @@
       ]
     },
     {
+      "id": "animage-1993-10",
+      "month": "1993-10",
+      "number": 184,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "partial",
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1993-11"
+      },
+      "source": {
+        "label": "Anim'Archive — Animage 1993-11 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/631692476303998976",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 21
+        }
+      }
+    },
+    {
       "id": "animage-1993-11",
       "month": "1993-11",
       "number": 185,
@@ -1395,10 +1441,7 @@
           "rank": 20,
           "votes": 57
         },
-        "akane": {
-          "rank": 26,
-          "votes": 50
-        },
+        "akane": null,
         "ryoga": null,
         "shampoo": null,
         "lum": null,
@@ -1626,9 +1669,9 @@
     "from": "1989-01",
     "to": "1996-12",
     "complete": false,
-    "checkedMonths": 52,
-    "partialMonths": 7,
-    "unverifiedMonths": 44
+    "checkedMonths": 54,
+    "partialMonths": 9,
+    "unverifiedMonths": 42
   },
   "recentCoverage": {
     "from": "2024-10",
