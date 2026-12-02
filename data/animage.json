@@ -25,7 +25,8 @@
     {
       "id": "kasumi",
       "name": "Kasumi Tendo",
-      "image": "/images/characters/kasumi.png"
+      "image": "/images/characters/kasumi.png",
+      "noteOnly": true
     },
     {
       "id": "lum",

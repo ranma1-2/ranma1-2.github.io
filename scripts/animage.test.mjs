@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { loadAnimage, renderAnimage, validateAnimage } from './animage.mjs';
+import { loadAnimage, renderAnimage, summarizeAnimage, validateAnimage } from './animage.mjs';
 
 const data = await loadAnimage(new URL('../', import.meta.url));
 
@@ -37,7 +37,8 @@ test('new issues grow vertically in date order and missing results differ from u
   assert.ok(html.indexOf('id="animage-1990-08"') < html.indexOf('id="animage-1990-09"'));
   assert.match(html, /aria-label="Not yet verified">\?/);
   assert.match(html, /aria-label="Not listed in the published Top 20">—/);
-  assert.equal((html.match(/<tbody><tr>|<\/tr><tr>/g) || []).length, 2);
+  const archive = html.split('<table class="animage-table">')[1].split('</table>')[0];
+  assert.equal((archive.match(/<tbody><tr>|<\/tr><tr>/g) || []).length, 2);
 });
 
 test('invalid data is rejected and source labels and character names are escaped', () => {
@@ -140,6 +141,32 @@ test('recent scans preserve January 2025 and distinguish the New Year special fr
     const html = renderAnimage(data, lang);
     assert.ok(html.includes('2024-10–2026-12'));
     assert.doesNotMatch(html, /\{total\}/);
+  }
+});
+
+test('summary counts recorded monthly and annual results separately, excluding Top 100 specials', () => {
+  const changed = structuredClone(data);
+  const base = data.issues.find(issue => issue.id === 'animage-1990-08');
+  changed.issues = [
+    { ...base, id: 'm1', results: { ranma: { rank: 5 } } },
+    { ...base, id: 'm2', results: { ranma: { rank: 2 }, akane: null } },
+    { ...base, id: 'annual-male', pollType: 'grand-prix', category: 'boys', awardYear: 1990, results: { ranma: { rank: 4 } } },
+    { ...base, id: 'annual-female', pollType: 'grand-prix', category: 'girls', awardYear: 1990, results: { ranma: { rank: 3 } } },
+    { ...base, id: 'special', pollType: 'top-100', results: { ranma: { rank: 1 }, kasumi: { rank: 36, votes: 36 } } },
+  ];
+  const rows = summarizeAnimage(changed);
+  const { character, ...ranma } = rows.find(row => row.character.id === 'ranma');
+  assert.deepEqual(ranma, { monthlyCount: 2, annualCount: 2, monthlyBest: 2, annualBest: 3 });
+  const akane = rows.find(row => row.character.id === 'akane');
+  assert.equal(akane.monthlyCount, 0);
+  assert.equal(akane.annualBest, null);
+  assert.ok(!rows.some(row => row.character.id === 'kasumi'));
+  for (const lang of ['en', 'it']) {
+    const html = renderAnimage(changed, lang);
+    assert.doesNotMatch(html, /id="animage-kasumi"/);
+    assert.ok(html.includes('Kasumi Tendo'));
+    assert.ok(html.includes(lang === 'it' ? 'Unica presenza registrata' : 'Single recorded appearance'));
+    assert.ok(html.indexOf('animage-summary-table') < html.indexOf('<table class="animage-table">'));
   }
 });
 

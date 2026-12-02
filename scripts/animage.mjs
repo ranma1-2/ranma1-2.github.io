@@ -11,6 +11,9 @@ const messages = {
     scroll: 'Scroll horizontally to see all characters. New issues extend the table downward.',
     open: 'Open the archive', transcription: 'Archival transcription',
     monthly: 'Monthly', annual: 'Annual', grandPrix: 'Anime Grand Prix',
+    summary: 'Summary', character: 'Character', monthlyCount: 'Monthly appearances', annualCount: 'Annual appearances', monthlyBest: 'Best monthly rank', annualBest: 'Best annual rank',
+    summaryNote: 'Based only on recorded results in this archive. Annual = Anime Grand Prix; male and female categories count separately. Top 100 specials are excluded from both totals. — = no recorded appearance.',
+    occasional: 'Other recorded appearances', singleAppearance: 'Single recorded appearance',
     scan: 'Magazine scan', official: 'Archived official results', top100: 'Top 100', partial: 'Partial source',
     coverage: 'Partial archive for {from}–{to}. Missing months have not been verified; they do not mean Ranma characters were absent.',
     coverageStats: '{checked} of {total} publication months checked ({partial} partially); {unverified} remain unverified.',
@@ -23,6 +26,9 @@ const messages = {
     scroll: 'Scorri in orizzontale per vedere tutti i personaggi. I nuovi numeri si aggiungono in verticale.',
     open: 'Apri lo storico', transcription: 'Trascrizione d’archivio',
     monthly: 'Mensile', annual: 'Annuale', grandPrix: 'Anime Grand Prix',
+    summary: 'Riepilogo', character: 'Personaggio', monthlyCount: 'Presenze mensili', annualCount: 'Presenze annuali', monthlyBest: 'Miglior posizione mensile', annualBest: 'Miglior posizione annuale',
+    summaryNote: 'Calcolato solo sui risultati registrati in questo archivio. Annuali = Anime Grand Prix; le categorie maschile e femminile contano separatamente. Gli speciali Top 100 sono esclusi da entrambi i conteggi. — = nessuna presenza registrata.',
+    occasional: 'Altre presenze registrate', singleAppearance: 'Unica presenza registrata',
     scan: 'Scansione della rivista', official: 'Risultati ufficiali archiviati', top100: 'Top 100', partial: 'Fonte parziale',
     coverage: 'Archivio parziale per il periodo {from}–{to}. I mesi mancanti non sono stati verificati: non indicano l’assenza di personaggi di Ranma.',
     coverageStats: 'Consultati {checked} mesi di pubblicazione su {total} ({partial} parzialmente); {unverified} restano da verificare.',
@@ -61,14 +67,24 @@ export async function loadAnimage(root) {
   return data;
 }
 
+export function summarizeAnimage(data) {
+  return data.characters.filter(character => !character.noteOnly).map(character => {
+    const ranks = type => data.issues.filter(issue => type === 'annual' ? issue.pollType === 'grand-prix' : !issue.pollType || issue.pollType === 'monthly').flatMap(issue => issue.results[character.id] ? [issue.results[character.id].rank] : []);
+    const monthly = ranks('monthly');
+    const annual = ranks('annual');
+    return { character, monthlyCount: monthly.length, annualCount: annual.length, monthlyBest: monthly.length ? Math.min(...monthly) : null, annualBest: annual.length ? Math.min(...annual) : null };
+  });
+}
+
 export function renderAnimage(data, lang) {
   const t = messages[lang] || messages.en;
   const locale = messages[lang] ? lang : 'en';
   const date = value => new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${value}-01T00:00:00Z`));
-  const headers = data.characters.map(character => `<th scope="col" id="animage-${escape(character.id)}"><span class="animage-character">${character.image ? `<img src="${escape(character.image)}" alt="" width="24" height="24" loading="lazy">` : ''}${escape(character.name)}</span>${character.series ? `<small>${escape(character.series)}</small>` : ''}</th>`).join('');
+  const visibleCharacters = data.characters.filter(character => !character.noteOnly);
+  const headers = visibleCharacters.map(character => `<th scope="col" id="animage-${escape(character.id)}"><span class="animage-character">${character.image ? `<img src="${escape(character.image)}" alt="" width="24" height="24" loading="lazy">` : ''}${escape(character.name)}</span>${character.series ? `<small>${escape(character.series)}</small>` : ''}</th>`).join('');
   const coverage = [data.coverage, data.recentCoverage].filter(c => c && !c.complete).map(c => `<p class="trending-note">${escape(t.coverage.replace('{from}', c.from).replace('{to}', c.to))}${c.checkedMonths !== undefined ? ` ${escape(t.coverageStats.replace('{checked}', c.checkedMonths).replace('{total}', c.totalMonths ?? 96).replace('{partial}', c.partialMonths).replace('{unverified}', c.unverifiedMonths))}` : ''}</p>`).join('');
   const rows = [...data.issues].sort((a, b) => a.month.localeCompare(b.month) || Number(a.pollType === 'grand-prix') - Number(b.pollType === 'grand-prix') || (a.number || 0) - (b.number || 0)).map(issue => {
-    const cells = data.characters.map(character => {
+    const cells = visibleCharacters.map(character => {
       const result = issue.results[character.id];
       const description = result === null ? t.notListed.replace('{top}', issue.publishedTop) : t.unknown;
       const value = result ? `${result.rank}${result.votes !== undefined ? `<small>${result.votes} ${t.votes}</small>` : ''}` : `<span title="${escape(description)}" aria-label="${escape(description)}">${result === null ? '—' : '?'}</span>`;
@@ -80,7 +96,15 @@ export function renderAnimage(data, lang) {
     const sources = [issue.source, ...(issue.additionalSources || [])].map(source => `<a href="${escape(source.url)}">${escape(source.label)}</a><small>${escape(t[source.type] || t.transcription)}</small>`).join('');
     return `<tr${annual ? ' class="animage-grand-prix"' : ''}><th scope="row" id="${escape(issue.id)}">${escape(label)}<small><time datetime="${escape(issue.month)}">${escape(date(issue.month))}</time></small></th><td><span class="animage-poll-type">${type}</span>${escape(t[issue.category])}<small>Top ${issue.publishedTop}</small>${issue.coverage === 'partial' ? `<small>${t.partial}</small>` : ''}</td>${cells}<td>${sources}</td></tr>`;
   }).join('');
-  return `<section class="animage-section" aria-label="${escape(t.title)}"><p class="trending-legend">${t.updated}: <time datetime="${escape(data.updated)}">${escape(data.updated)}</time></p>${coverage}<p class="animage-legend">${escape(t.legend)}</p><p class="trending-scroll-hint">${escape(t.scroll)}</p><div class="animage-table-wrap" role="region" aria-label="${escape(t.title)}" tabindex="0"><table class="animage-table"><caption class="sr-only">${escape(t.description)}</caption><thead><tr><th scope="col">${t.issue}</th><th scope="col">${t.category}</th>${headers}<th scope="col">${t.source}</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
+  const summaryRows = summarizeAnimage(data).map(row => `<tr><th scope="row">${escape(row.character.name)}</th><td>${row.monthlyCount}</td><td>${row.annualCount}</td><td class="animage-rank${rankClass(row.monthlyBest)}">${row.monthlyBest ?? '—'}</td><td class="animage-rank${rankClass(row.annualBest)}">${row.annualBest ?? '—'}</td></tr>`).join('');
+  const summary = `<h2>${t.summary}</h2><div class="animage-table-wrap" role="region" aria-label="${t.summary}" tabindex="0"><table class="animage-table animage-summary-table"><caption class="sr-only">${t.summary}</caption><thead><tr>${['character', 'monthlyCount', 'annualCount', 'monthlyBest', 'annualBest'].map(key => `<th scope="col">${t[key]}</th>`).join('')}</tr></thead><tbody>${summaryRows}</tbody></table></div><p class="animage-legend">${t.summaryNote}</p>`;
+  const occasionalRows = data.characters.filter(character => character.noteOnly).flatMap(character => data.issues.filter(issue => issue.results[character.id]).map(issue => {
+    const result = issue.results[character.id];
+    const type = issue.pollType === 'grand-prix' ? t.grandPrix : issue.pollType === 'top-100' ? t.top100 : t.monthly;
+    return `<li>${escape(character.name)}${data.issues.filter(entry => entry.results[character.id]).length === 1 ? ` (${t.singleAppearance})` : ''}: ${result.rank} — ${date(issue.month)}, Animage #${issue.number}, ${type}${result.votes !== undefined ? `, ${result.votes} ${t.votes}` : ''}. <a href="${escape(issue.source.url)}">${t.source}</a></li>`;
+  })).join('');
+  const occasional = occasionalRows ? `<aside class="animage-occasional"><h3>${t.occasional}</h3><ul>${occasionalRows}</ul></aside>` : '';
+  return `<section class="animage-section" aria-label="${escape(t.title)}"><p class="trending-legend">${t.updated}: <time datetime="${escape(data.updated)}">${escape(data.updated)}</time></p>${coverage}${summary}<p class="animage-legend">${escape(t.legend)}</p><p class="trending-scroll-hint">${escape(t.scroll)}</p><div class="animage-table-wrap" role="region" aria-label="${escape(t.title)}" tabindex="0"><table class="animage-table"><caption class="sr-only">${escape(t.description)}</caption><thead><tr><th scope="col">${t.issue}</th><th scope="col">${t.category}</th>${headers}<th scope="col">${t.source}</th></tr></thead><tbody>${rows}</tbody></table></div>${occasional}</section>`;
 }
 
 export function animageCard(lang) {
