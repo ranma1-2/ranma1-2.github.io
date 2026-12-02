@@ -165,7 +165,9 @@ Keep Ranma character columns before other Rumic World characters. Include other
 series only in rankings featuring a Ranma character. Characters with
 `noteOnly: true` appear in the notes instead of table columns or summaries.
 Set a local `image` path to show the same character icon in column headings,
-summaries and appearance notes. Ryoga is intentionally excluded from summaries.
+summaries and appearance notes. Monthly summary totals and best monthly ranks include February positions 1–30.
+The separate February Top 100 appearance column counts every recorded February
+result, including those below 30; Top 30 results count in both columns.
 Annual categories without Ranma may accompany the other category of an included
 Grand Prix edition.
 
@@ -186,8 +188,9 @@ The historical table uses `coverage.displayFrom` and `coverage.displayTo`; its
 summary uses the same monthly limits. Annual summary results use the award year.
 The recent table starts in 2025 and uses `onlyRanmaAppearances: true` to show only
 issues with recorded Ranma character results. Checked issues without appearances
-still count as consulted issues in the recent summary. February Top 100 rankings count as monthly issues and contribute to monthly
-character appearances and best monthly ranks; they are not annual awards. Male and female Grand Prix categories count as
+still count as consulted issues in the recent summary. February Top 100 rankings count as monthly issues. Character appearance totals
+and best monthly ranks use the Top 30 cutoff described above; February Top 100
+appearances also have their own column. They are not annual awards. Male and female Grand Prix categories count as
 separate character results but only one award edition.
 
 ### Spreadsheet import helpers

@@ -1,16 +1,16 @@
 ---
-title: Animage: storico delle classifiche
+title: Animage (アニメージュ): storico delle classifiche
 description: Le posizioni dei personaggi di Ranma ½ e del Rumic World su Animage, numero per numero.
 revision: 1
 updated: 2026-12-02
 edition: Archivio
 ---
 
-Questo archivio raccoglie le posizioni dei personaggi di **Ranma ½** nelle classifiche di **Animage**. Dove presenti nelle stesse classifiche, sono riportate anche Lum e Kyoko. Le altre presenze di Kasumi, Nabiki e Ukyo sono elencate nelle note sotto la tabella.
+Questo archivio raccoglie le posizioni dei personaggi di **Ranma ½** nelle classifiche di **Animage (アニメージュ)**. Dove presenti nelle stesse classifiche, sono riportate anche Lum e Kyoko. Le altre presenze di Kasumi, Nabiki e Ukyo sono elencate nelle note sotto la tabella.
 
 La tabella è divisa per anno e mostra tutti i numeri da **giugno 1989 a giugno 1994**. Dal **2025 in avanti** sono mostrati solo i numeri con una presenza registrata di personaggi di Ranma, comprese le Top 100. Le date indicano il mese di copertina della rivista.
 
-I riepiloghi distinguono lo storico **giugno 1989–giugno 1994** dal periodo **2025–** e indicano presenze, migliori posizioni e quantità di numeri considerati. Il conteggio comprende anche i numeri verificati senza presenze, quando rientrano nel periodo considerato. Le mensili e gli **Anime Grand Prix** sono conteggiati separatamente; le categorie maschile e femminile contano come risultati distinti, ma appartengono alla stessa edizione del premio. Le Top 100 di febbraio sono classifiche mensili più estese: contribuiscono alle presenze e alle migliori posizioni mensili.
+I riepiloghi distinguono lo storico **giugno 1989–giugno 1994** dal periodo **2025–** e indicano presenze, migliori posizioni e quantità di numeri considerati. Il conteggio comprende anche i numeri verificati senza presenze, quando rientrano nel periodo considerato. Le mensili e gli **Anime Grand Prix** sono conteggiati separatamente; le categorie maschile e femminile contano come risultati distinti, ma appartengono alla stessa edizione del premio. Le presenze e le migliori posizioni mensili includono febbraio solo entro la **Top 30**. La colonna **Top 100 di febbraio** conta invece ogni presenza registrata a febbraio, anche oltre il 30° posto. Un risultato entro la Top 30 contribuisce a entrambe le colonne.
 
 Da febbraio 1990, la **Top 100 di febbraio** sostituisce la mensile ordinaria e occupa una sola riga. È distinta dall’Anime Grand Prix. I **Grand Prix** sono collocati in fondo all’anno del premio, conservando nella riga la data effettiva di pubblicazione. Nelle categorie separate, la voce Ranma indica la forma corrispondente alla categoria.
 

@@ -205,7 +205,7 @@ test('summary includes February Top 100 results in monthly appearances and best 
   ];
   const rows = summarizeAnimage(changed);
   const { character, ...ranma } = rows.find(row => row.character.id === 'ranma');
-  assert.deepEqual(ranma, { monthlyCount: 3, annualCount: 2, monthlyBest: 1, annualBest: 3 });
+  assert.deepEqual(ranma, { monthlyCount: 3, februaryCount: 1, annualCount: 2, monthlyBest: 1, annualBest: 3 });
   const akane = rows.find(row => row.character.id === 'akane');
   assert.equal(akane.monthlyCount, 0);
   assert.equal(akane.annualBest, null);
@@ -369,7 +369,7 @@ test('Chikimato is sufficient alone unless another source documents additional i
   }
 });
 
-test('summary separates historical and open recent periods and excludes Ryoga', () => {
+test('summary separates historical and open recent periods and includes Ryoga', () => {
   const base = data.issues.find(issue => issue.id === 'animage-1990-08');
   const changed = structuredClone(data);
   changed.issues = [
@@ -388,14 +388,14 @@ test('summary separates historical and open recent periods and excludes Ryoga', 
   assert.equal(recent.monthlyCount, 2);
   assert.equal(recent.monthlyBest, 2);
   assert.equal(recent.annualCount, 0);
-  assert.ok(!summarizeAnimage(data).some(row => row.character.id === 'ryoga'));
+  assert.ok(summarizeAnimage(data).some(row => row.character.id === 'ryoga'));
   for (const lang of ['en', 'it']) {
     const html = renderAnimage(data, lang);
     const summary = html.slice(html.indexOf('<h2>'), html.indexOf('<p class="animage-legend">'));
     assert.ok(summary.includes('<h3 class="animage-summary-period">1989–1994</h3>'));
     assert.ok(summary.includes('<h3 class="animage-summary-period">2025–</h3>'));
     assert.equal((summary.match(/animage-summary-table/g) || []).length, 2);
-    assert.ok(!summary.includes('Ryoga Hibiki'));
+    assert.ok(summary.includes('Ryoga Hibiki'));
     assert.ok(html.includes('id="animage-ryoga"'));
   }
 });
@@ -418,11 +418,11 @@ test('considered issue counts include verified absences and count Grand Prix cat
   }
 });
 
-test('recent summary starts in 2025, excludes other Rumic World series and shows issue counts', () => {
+test('recent summary starts in 2025, includes Lum but excludes Kyoko and shows issue counts', () => {
   for (const lang of ['en', 'it']) {
     const html = renderAnimage(data, lang);
     const recent = html.split('<h3 class="animage-summary-period">2025–</h3>')[1].split('</table>')[0];
-    assert.ok(!recent.includes('Lum'));
+    assert.ok(recent.includes('Lum'));
     assert.ok(!recent.includes('Kyoko Otonashi'));
     assert.ok(recent.includes('Ranma'));
     assert.ok(recent.includes('Akane Tendo'));
@@ -502,7 +502,10 @@ test('real summary tables include February appearances and lower monthly records
   const period = { from: 1989, to: 1994, fromMonth: '1989-06', toMonth: '1994-06' };
   const historical = summarizeAnimage(data, period);
   assert.equal(historical.find(row => row.character.id === 'ranma').monthlyCount, 61);
-  assert.equal(historical.find(row => row.character.id === 'shampoo').monthlyCount, 6);
+  assert.equal(historical.find(row => row.character.id === 'shampoo').monthlyCount, 5);
+  assert.equal(historical.find(row => row.character.id === 'shampoo').monthlyBest, 18);
+  assert.equal(historical.find(row => row.character.id === 'ryoga').monthlyCount, 0);
+  assert.equal(historical.find(row => row.character.id === 'ryoga').monthlyBest, null);
   const recent = summarizeAnimage(data, { from: 2025 });
   assert.equal(recent.find(row => row.character.id === 'ranma').monthlyCount, 8);
   for (const lang of ['en', 'it']) {
@@ -510,5 +513,32 @@ test('real summary tables include February appearances and lower monthly records
     assert.ok(html.includes(lang === 'en' ? 'Considered: 61 monthly issues' : 'Considerati: 61 numeri mensili'));
     assert.ok(!html.includes('Top 100 specials'));
     assert.ok(!html.includes(lang === 'en' ? 'excluded from character appearance totals' : 'escluse dai conteggi delle presenze'));
+  }
+});
+
+test('February Top 30 boundary controls monthly totals while February Top 100 counts every result', () => {
+  const base = data.issues.find(issue => issue.id === 'animage-1992-02');
+  const changed = { ...data, issues: [
+    { ...base, month: '1992-02', results: { ranma: { rank: 30 }, ryoga: { rank: 31 } } },
+    { ...base, month: '1993-02', results: { ranma: { rank: 100 }, ryoga: { rank: 82 } } },
+  ] };
+  const rows = summarizeAnimage(changed);
+  const ranma = rows.find(row => row.character.id === 'ranma');
+  const ryoga = rows.find(row => row.character.id === 'ryoga');
+  assert.equal(ranma.monthlyCount, 1);
+  assert.equal(ranma.monthlyBest, 30);
+  assert.equal(ranma.februaryCount, 2);
+  assert.equal(ryoga.monthlyCount, 0);
+  assert.equal(ryoga.monthlyBest, null);
+  assert.equal(ryoga.februaryCount, 2);
+  const historical = summarizeAnimage(data, { from: 1989, to: 1994, fromMonth: '1989-06', toMonth: '1994-06' });
+  assert.equal(historical.find(row => row.character.id === 'ryoga').februaryCount, 4);
+  assert.equal(historical.find(row => row.character.id === 'shampoo').februaryCount, 4);
+  const recent = summarizeAnimage(data, { from: 2025 });
+  assert.equal(recent.find(row => row.character.id === 'lum').februaryCount, 1);
+  assert.equal(recent.find(row => row.character.id === 'lum').monthlyCount, 0);
+  for (const [lang, heading] of [['en', 'February Top 100'], ['it', 'Top 100 di febbraio']]) {
+    const html = renderAnimage(data, lang);
+    assert.equal((html.match(new RegExp('<th scope="col">' + heading + '</th>', 'g')) || []).length, 2);
   }
 });

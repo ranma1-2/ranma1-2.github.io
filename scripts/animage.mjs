@@ -15,8 +15,8 @@ const messages = {
     open: 'Open the archive', transcription: 'Archival transcription',
     monthly: 'Monthly', annual: 'Annual', grandPrix: 'Anime Grand Prix',
     considered: 'Considered: {monthly} monthly issues · Anime Grand Prix editions: {annual}.',
-    summary: 'Summary', character: 'Character', monthlyCount: 'Monthly appearances', annualCount: 'Annual appearances', monthlyBest: 'Best monthly rank', annualBest: 'Best annual rank',
-    summaryNote: 'Based only on recorded results in this archive. Annual = Anime Grand Prix; male and female categories count separately. February Top 100 rankings count as monthly results. — = no recorded appearance.',
+    summary: 'Summary', character: 'Character', februaryCount: 'February Top 100', monthlyCount: 'Monthly appearances', annualCount: 'Annual appearances', monthlyBest: 'Best monthly rank', annualBest: 'Best annual rank',
+    summaryNote: 'Based only on recorded results in this archive. Annual = Anime Grand Prix; male and female categories count separately. Monthly appearances and best monthly ranks include February only for positions 1–30. February Top 100 counts all recorded February appearances, including positions below 30; the two appearance columns can overlap. — = no recorded appearance.',
     occasional: 'Other recorded appearances',
     scan: 'Magazine scan', official: 'Archived official results', top100: 'Top 100', partial: 'Partial source',
     coverage: 'Periods with recorded Ranma character appearances: {periods}. Partial sources are labelled in the table.',
@@ -32,8 +32,8 @@ const messages = {
     open: 'Apri lo storico', transcription: 'Trascrizione d’archivio',
     monthly: 'Mensile', annual: 'Annuale', grandPrix: 'Anime Grand Prix',
     considered: 'Considerati: {monthly} numeri mensili · Edizioni Anime Grand Prix: {annual}.',
-    summary: 'Riepilogo', character: 'Personaggio', monthlyCount: 'Presenze mensili', annualCount: 'Presenze annuali', monthlyBest: 'Miglior posizione mensile', annualBest: 'Miglior posizione annuale',
-    summaryNote: 'Calcolato solo sui risultati registrati in questo archivio. Annuali = Anime Grand Prix; le categorie maschile e femminile contano separatamente. Le Top 100 di febbraio contano come risultati mensili. — = nessuna presenza registrata.',
+    summary: 'Riepilogo', character: 'Personaggio', februaryCount: 'Top 100 di febbraio', monthlyCount: 'Presenze mensili', annualCount: 'Presenze annuali', monthlyBest: 'Miglior posizione mensile', annualBest: 'Miglior posizione annuale',
+    summaryNote: 'Calcolato solo sui risultati registrati in questo archivio. Annuali = Anime Grand Prix; le categorie maschile e femminile contano separatamente. Le presenze e le migliori posizioni mensili includono febbraio solo per le posizioni 1–30. La colonna Top 100 di febbraio conta tutte le presenze registrate a febbraio, anche oltre il 30° posto; le due colonne possono sovrapporsi. — = nessuna presenza registrata.',
     occasional: 'Altre presenze registrate',
     scan: 'Scansione della rivista', official: 'Risultati ufficiali archiviati', top100: 'Top 100', partial: 'Fonte parziale',
     coverage: 'Periodi con presenze registrate di personaggi di Ranma: {periods}. Le fonti parziali sono segnalate nella tabella.',
@@ -93,11 +93,12 @@ export function summarizeAnimage(data, period) {
     const year = issue.pollType === 'grand-prix' ? issue.awardYear : Number(issue.month.slice(0, 4));
     return !period || (year >= period.from && (period.to === undefined || year <= period.to) && (issue.pollType === 'grand-prix' || ((!period.fromMonth || issue.month >= period.fromMonth) && (!period.toMonth || issue.month <= period.toMonth))));
   });
-  return data.characters.filter(character => !character.noteOnly && character.id !== 'ryoga').map(character => {
+  return data.characters.filter(character => !character.noteOnly).map(character => {
     const ranks = type => issues.filter(issue => type === 'annual' ? issue.pollType === 'grand-prix' : issue.pollType !== 'grand-prix').flatMap(issue => issue.results[character.id] ? [issue.results[character.id].rank] : []);
-    const monthly = ranks('monthly');
+    const monthly = issues.filter(issue => issue.pollType !== 'grand-prix' && (issue.pollType !== 'top-100' || issue.results[character.id]?.rank <= 30)).flatMap(issue => issue.results[character.id] ? [issue.results[character.id].rank] : []);
+    const februaryCount = issues.filter(issue => issue.pollType === 'top-100' && issue.results[character.id]).length;
     const annual = ranks('annual');
-    return { character, monthlyCount: monthly.length, annualCount: annual.length, monthlyBest: monthly.length ? Math.min(...monthly) : null, annualBest: annual.length ? Math.min(...annual) : null };
+    return { character, monthlyCount: monthly.length, februaryCount, annualCount: annual.length, monthlyBest: monthly.length ? Math.min(...monthly) : null, annualBest: annual.length ? Math.min(...annual) : null };
   });
 }
 
@@ -161,11 +162,11 @@ export function renderAnimage(data, lang) {
     return `${yearHeader}<tr${annual ? ' class="animage-grand-prix"' : issue.empty ? ' class="animage-empty"' : ''}><th scope="row" id="${escape(issue.id)}">${escape(label)}<small><time datetime="${escape(issue.month)}">${escape(date(issue.month))}</time></small></th><td><span class="animage-poll-type">${type}</span>${escape(t[issue.category])}${issue.publishedTop ? `<small>Top ${issue.publishedTop}</small>` : ''}${issue.coverage === 'partial' ? `<small>${t.partial}</small>` : ''}</td>${cells}<td>${sources || '—'}</td></tr>`;
   }).join('');
   const summaryTables = [{ from: 1989, to: 1994, fromMonth: data.coverage?.displayFrom || '1989-06', toMonth: data.coverage?.displayTo || '1994-06', label: '1989–1994' }, { from: 2025, label: '2025–', ranmaOnly: true }].map(period => {
-    const summaryRows = summarizeAnimage(data, period).filter(row => !period.ranmaOnly || !row.character.series).map(row => `<tr><th scope="row">${characterLabel(row.character)}</th><td>${row.monthlyCount}</td><td>${row.annualCount}</td><td class="animage-rank${rankClass(row.monthlyBest)}">${row.monthlyBest ?? '—'}</td><td class="animage-rank${rankClass(row.annualBest)}">${row.annualBest ?? '—'}</td></tr>`).join('');
+    const summaryRows = summarizeAnimage(data, period).filter(row => !period.ranmaOnly || !row.character.series || row.character.id === 'lum').map(row => `<tr><th scope="row">${characterLabel(row.character)}</th><td>${row.monthlyCount}</td><td>${row.februaryCount}</td><td>${row.annualCount}</td><td class="animage-rank${rankClass(row.monthlyBest)}">${row.monthlyBest ?? '—'}</td><td class="animage-rank${rankClass(row.annualBest)}">${row.annualBest ?? '—'}</td></tr>`).join('');
     const label = `${t.summary} ${period.label}`;
     const count = countAnimageIssues(data, period);
     const considered = t.considered.replace('{monthly}', count.monthly).replace('{annual}', count.annual);
-    return `<h3 class="animage-summary-period">${period.label}</h3><p class="trending-legend">${escape(considered)}</p><div class="animage-table-wrap" role="region" aria-label="${label}" tabindex="0"><table class="animage-table animage-summary-table"><caption class="sr-only">${label}</caption><thead><tr>${['character', 'monthlyCount', 'annualCount', 'monthlyBest', 'annualBest'].map(key => `<th scope="col">${t[key]}</th>`).join('')}</tr></thead><tbody>${summaryRows}</tbody></table></div>`;
+    return `<h3 class="animage-summary-period">${period.label}</h3><p class="trending-legend">${escape(considered)}</p><div class="animage-table-wrap" role="region" aria-label="${label}" tabindex="0"><table class="animage-table animage-summary-table"><caption class="sr-only">${label}</caption><thead><tr>${['character', 'monthlyCount', 'februaryCount', 'annualCount', 'monthlyBest', 'annualBest'].map(key => `<th scope="col">${t[key]}</th>`).join('')}</tr></thead><tbody>${summaryRows}</tbody></table></div>`;
   }).join('');
   const summary = `<h2>${t.summary}</h2>${summaryTables}<p class="animage-legend">${t.summaryNote}</p>`;
   const occasionalRows = data.characters.filter(character => character.noteOnly).flatMap(character => data.issues.filter(issue => issue.results[character.id]).map(issue => {
