@@ -14,9 +14,9 @@ const messages = {
     scroll: 'Scroll horizontally to see all characters. New issues extend the table downward.',
     open: 'Open the archive', transcription: 'Archival transcription',
     monthly: 'Monthly', annual: 'Annual', grandPrix: 'Anime Grand Prix',
-    considered: 'Considered: {total} issues ({monthly} monthly rankings + {special} Top 100 specials) · Anime Grand Prix editions: {annual}.',
+    considered: 'Considered: {monthly} monthly issues · Anime Grand Prix editions: {annual}.',
     summary: 'Summary', character: 'Character', monthlyCount: 'Monthly appearances', annualCount: 'Annual appearances', monthlyBest: 'Best monthly rank', annualBest: 'Best annual rank',
-    summaryNote: 'Based only on recorded results in this archive. Annual = Anime Grand Prix; male and female categories count separately. Top 100 specials are listed separately in the issue count and excluded from character appearance totals and best ranks. — = no recorded appearance.',
+    summaryNote: 'Based only on recorded results in this archive. Annual = Anime Grand Prix; male and female categories count separately. February Top 100 rankings count as monthly results. — = no recorded appearance.',
     occasional: 'Other recorded appearances',
     scan: 'Magazine scan', official: 'Archived official results', top100: 'Top 100', partial: 'Partial source',
     coverage: 'Periods with recorded Ranma character appearances: {periods}. Partial sources are labelled in the table.',
@@ -31,9 +31,9 @@ const messages = {
     scroll: 'Scorri in orizzontale per vedere tutti i personaggi. I nuovi numeri si aggiungono in verticale.',
     open: 'Apri lo storico', transcription: 'Trascrizione d’archivio',
     monthly: 'Mensile', annual: 'Annuale', grandPrix: 'Anime Grand Prix',
-    considered: 'Considerati: {total} numeri ({monthly} mensili + {special} Top 100) · Edizioni Anime Grand Prix: {annual}.',
+    considered: 'Considerati: {monthly} numeri mensili · Edizioni Anime Grand Prix: {annual}.',
     summary: 'Riepilogo', character: 'Personaggio', monthlyCount: 'Presenze mensili', annualCount: 'Presenze annuali', monthlyBest: 'Miglior posizione mensile', annualBest: 'Miglior posizione annuale',
-    summaryNote: 'Calcolato solo sui risultati registrati in questo archivio. Annuali = Anime Grand Prix; le categorie maschile e femminile contano separatamente. Le Top 100 sono indicate separatamente nel numero di fascicoli e sono escluse dai conteggi delle presenze e dalle migliori posizioni. — = nessuna presenza registrata.',
+    summaryNote: 'Calcolato solo sui risultati registrati in questo archivio. Annuali = Anime Grand Prix; le categorie maschile e femminile contano separatamente. Le Top 100 di febbraio contano come risultati mensili. — = nessuna presenza registrata.',
     occasional: 'Altre presenze registrate',
     scan: 'Scansione della rivista', official: 'Risultati ufficiali archiviati', top100: 'Top 100', partial: 'Fonte parziale',
     coverage: 'Periodi con presenze registrate di personaggi di Ranma: {periods}. Le fonti parziali sono segnalate nella tabella.',
@@ -94,7 +94,7 @@ export function summarizeAnimage(data, period) {
     return !period || (year >= period.from && (period.to === undefined || year <= period.to) && (issue.pollType === 'grand-prix' || ((!period.fromMonth || issue.month >= period.fromMonth) && (!period.toMonth || issue.month <= period.toMonth))));
   });
   return data.characters.filter(character => !character.noteOnly && character.id !== 'ryoga').map(character => {
-    const ranks = type => issues.filter(issue => type === 'annual' ? issue.pollType === 'grand-prix' : !issue.pollType || issue.pollType === 'monthly').flatMap(issue => issue.results[character.id] ? [issue.results[character.id].rank] : []);
+    const ranks = type => issues.filter(issue => type === 'annual' ? issue.pollType === 'grand-prix' : issue.pollType !== 'grand-prix').flatMap(issue => issue.results[character.id] ? [issue.results[character.id].rank] : []);
     const monthly = ranks('monthly');
     const annual = ranks('annual');
     return { character, monthlyCount: monthly.length, annualCount: annual.length, monthlyBest: monthly.length ? Math.min(...monthly) : null, annualBest: annual.length ? Math.min(...annual) : null };
@@ -105,12 +105,11 @@ export function countAnimageIssues(data, period) {
   const within = year => year >= period.from && (period.to === undefined || year <= period.to);
   const withinMonth = issue => within(Number(issue.month.slice(0, 4))) && (!period.fromMonth || issue.month >= period.fromMonth) && (!period.toMonth || issue.month <= period.toMonth);
   const monthly = new Set([
-    ...data.issues.filter(issue => !issue.pollType || issue.pollType === 'monthly'),
+    ...data.issues.filter(issue => issue.pollType !== 'grand-prix'),
     ...(data.checkedIssues || []).filter(issue => !issue.pollType || issue.pollType === 'monthly'),
   ].filter(withinMonth).map(issue => issue.month));
-  const special = new Set(data.issues.filter(issue => issue.pollType === 'top-100' && withinMonth(issue)).map(issue => issue.month));
   const annual = new Set(data.issues.filter(issue => issue.pollType === 'grand-prix' && within(issue.awardYear)).map(issue => issue.awardYear));
-  return { monthly: monthly.size, special: special.size, total: monthly.size + special.size, annual: annual.size };
+  return { monthly: monthly.size, annual: annual.size };
 }
 
 export function renderAnimage(data, lang) {
@@ -165,7 +164,7 @@ export function renderAnimage(data, lang) {
     const summaryRows = summarizeAnimage(data, period).filter(row => !period.ranmaOnly || !row.character.series).map(row => `<tr><th scope="row">${characterLabel(row.character)}</th><td>${row.monthlyCount}</td><td>${row.annualCount}</td><td class="animage-rank${rankClass(row.monthlyBest)}">${row.monthlyBest ?? '—'}</td><td class="animage-rank${rankClass(row.annualBest)}">${row.annualBest ?? '—'}</td></tr>`).join('');
     const label = `${t.summary} ${period.label}`;
     const count = countAnimageIssues(data, period);
-    const considered = t.considered.replace('{monthly}', count.monthly).replace('{annual}', count.annual).replace('{special}', count.special).replace('{total}', count.total);
+    const considered = t.considered.replace('{monthly}', count.monthly).replace('{annual}', count.annual);
     return `<h3 class="animage-summary-period">${period.label}</h3><p class="trending-legend">${escape(considered)}</p><div class="animage-table-wrap" role="region" aria-label="${label}" tabindex="0"><table class="animage-table animage-summary-table"><caption class="sr-only">${label}</caption><thead><tr>${['character', 'monthlyCount', 'annualCount', 'monthlyBest', 'annualBest'].map(key => `<th scope="col">${t[key]}</th>`).join('')}</tr></thead><tbody>${summaryRows}</tbody></table></div>`;
   }).join('');
   const summary = `<h2>${t.summary}</h2>${summaryTables}<p class="animage-legend">${t.summaryNote}</p>`;

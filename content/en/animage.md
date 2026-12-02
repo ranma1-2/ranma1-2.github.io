@@ -8,9 +8,9 @@ edition: Archive
 
 This archive records **Ranma ½** character positions in **Animage** rankings. Lum and Kyoko are included when they appear in the same rankings. Other recorded appearances by Kasumi, Nabiki and Ukyo are listed in the notes below the table.
 
-The table is grouped by year and shows every issue from **June 1989 through June 1994**. From **2025 onward**, only issues containing a recorded Ranma character appearance are shown, including Top 100 specials. Dates refer to the magazine’s cover month.
+The table is grouped by year and shows every issue from **June 1989 through June 1994**. From **2025 onward**, only issues containing a recorded Ranma character appearance are shown, including February Top 100 rankings. Dates refer to the magazine’s cover month.
 
-The summaries separate **June 1989–June 1994** and **2025–**, showing appearances, best positions and the number of issues considered. The issue count includes checked issues without appearances when they fall within the relevant period. Monthly rankings and **Anime Grand Prix** results are counted separately; male and female categories count as separate results but belong to the same award edition. Top 100 specials are excluded from both monthly and annual summary totals.
+The summaries separate **June 1989–June 1994** and **2025–**, showing appearances, best positions and the number of issues considered. The issue count includes checked issues without appearances when they fall within the relevant period. Monthly rankings and **Anime Grand Prix** results are counted separately; male and female categories count as separate results but belong to the same award edition. February Top 100 rankings are extended monthly polls and contribute to monthly appearances and best monthly positions.
 
 From February 1990 onward, the **February Top 100** replaces the regular monthly ranking and occupies a single row. It is separate from the Anime Grand Prix. **Grand Prix** rows appear at the end of their award year, while retaining the actual publication date. In separate male and female categories, the Ranma entry refers to the corresponding form.
 

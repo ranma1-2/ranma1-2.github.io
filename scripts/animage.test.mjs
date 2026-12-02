@@ -132,7 +132,7 @@ test('research coverage accounts for all 96 months without equating unknown mont
   assert.equal(data.issues.find(issue => issue.id === 'animage-1989-09').results.ranma.rank, 2);
 });
 
-test('recent scans preserve January 2025 and distinguish the New Year special from the Grand Prix', async () => {
+test('recent scans preserve January 2025 and distinguish the February monthly Top 100 from the Grand Prix', async () => {
   const january = data.issues.find(issue => issue.id === 'animage-2025-01');
   assert.deepEqual(january.results.ranma, { rank: 11, votes: 52 });
   assert.equal(january.publishedTop, 30);
@@ -193,7 +193,7 @@ test('historical research preserves full scans and explicitly sourced previous-m
   assert.throws(() => validateAnimage(changed), /absences/);
 });
 
-test('summary counts recorded monthly and annual results separately, excluding Top 100 specials', () => {
+test('summary includes February Top 100 results in monthly appearances and best ranks', () => {
   const changed = structuredClone(data);
   const base = data.issues.find(issue => issue.id === 'animage-1990-08');
   changed.issues = [
@@ -205,7 +205,7 @@ test('summary counts recorded monthly and annual results separately, excluding T
   ];
   const rows = summarizeAnimage(changed);
   const { character, ...ranma } = rows.find(row => row.character.id === 'ranma');
-  assert.deepEqual(ranma, { monthlyCount: 2, annualCount: 2, monthlyBest: 2, annualBest: 3 });
+  assert.deepEqual(ranma, { monthlyCount: 3, annualCount: 2, monthlyBest: 1, annualBest: 3 });
   const akane = rows.find(row => row.character.id === 'akane');
   assert.equal(akane.monthlyCount, 0);
   assert.equal(akane.annualBest, null);
@@ -315,7 +315,7 @@ test('1992 female Grand Prix accompanies male results without inventing Top 5 ap
   assert.ok(html.includes('id="animage-grand-prix-1992-girls"'));
 });
 
-test('Chikimato fills missing monthly results, keeps February specials separate and respects scan corrections', () => {
+test('Chikimato fills missing monthly results, keeps February Top 100 distinct from annual awards and respects scan corrections', () => {
   for (const [month, rank, votes] of [['1990-10', 4, 191], ['1993-03', 11, 104], ['1993-07', 17, 81], ['2025-03', 26, 29], ['2026-03', 25, 29], ['2026-04', 26, 29]]) {
     const issue = data.issues.find(issue => issue.id === 'animage-' + month);
     assert.deepEqual(issue.results.ranma, { rank, votes });
@@ -410,11 +410,11 @@ test('considered issue counts include verified absences and count Grand Prix cat
     { ...base, month: '1991-05', pollType: 'grand-prix', awardYear: 1990, category: 'girls' },
     { ...base, month: '2025-01' },
   ], checkedIssues: [{ month: '1990-09', status: 'no-ranma-in-top-20', source: base.source }, { month: '1990-10', status: 'no-ranma-in-top-20', source: base.source }] };
-  assert.deepEqual(countAnimageIssues(changed, { from: 1989, to: 1994 }), { monthly: 3, special: 1, total: 4, annual: 1 });
-  assert.deepEqual(countAnimageIssues(changed, { from: 2025 }), { monthly: 1, special: 0, total: 1, annual: 0 });
+  assert.deepEqual(countAnimageIssues(changed, { from: 1989, to: 1994 }), { monthly: 4, annual: 1 });
+  assert.deepEqual(countAnimageIssues(changed, { from: 2025 }), { monthly: 1, annual: 0 });
   for (const lang of ['en', 'it']) {
     const html = renderAnimage(changed, lang);
-    assert.ok(html.includes(lang === 'it' ? 'Considerati: 4 numeri (3 mensili + 1 Top 100) · Edizioni Anime Grand Prix: 1.' : 'Considered: 4 issues (3 monthly rankings + 1 Top 100 specials) · Anime Grand Prix editions: 1.'));
+    assert.ok(html.includes(lang === 'it' ? 'Considerati: 4 numeri mensili · Edizioni Anime Grand Prix: 1.' : 'Considered: 4 monthly issues · Anime Grand Prix editions: 1.'));
   }
 });
 
@@ -445,9 +445,9 @@ test('coverage distinguishes the March 1989 special and keeps the recent notice 
 
 test('historical summary uses the displayed June 1989 to June 1994 interval', () => {
   const period = { from: 1989, to: 1994, fromMonth: '1989-06', toMonth: '1994-06' };
-  assert.deepEqual(countAnimageIssues(data, period), { monthly: 56, special: 5, total: 61, annual: 4 });
+  assert.deepEqual(countAnimageIssues(data, period), { monthly: 61, annual: 4 });
   const html = renderAnimage(data, 'it');
-  assert.ok(html.includes('Considerati: 61 numeri (56 mensili + 5 Top 100) · Edizioni Anime Grand Prix: 4.'));
+  assert.ok(html.includes('Considerati: 61 numeri mensili · Edizioni Anime Grand Prix: 4.'));
   const changed = structuredClone(data);
   changed.issues.push({ ...data.issues.find(issue => issue.id === 'animage-1990-08'), id: 'outside-window', month: '1994-07', results: { ranma: { rank: 1 } } });
   assert.deepEqual(summarizeAnimage(changed, period), summarizeAnimage(data, period));
@@ -495,5 +495,20 @@ test('coverage metadata agrees with current audit entries and stored issue data'
   for (const issue of data.issues) {
     assert.notDeepEqual(issue.additionalSources, []);
     for (const result of Object.values(issue.results)) assert.notDeepEqual(result, {});
+  }
+});
+
+test('real summary tables include February appearances and lower monthly records', () => {
+  const period = { from: 1989, to: 1994, fromMonth: '1989-06', toMonth: '1994-06' };
+  const historical = summarizeAnimage(data, period);
+  assert.equal(historical.find(row => row.character.id === 'ranma').monthlyCount, 61);
+  assert.equal(historical.find(row => row.character.id === 'shampoo').monthlyCount, 6);
+  const recent = summarizeAnimage(data, { from: 2025 });
+  assert.equal(recent.find(row => row.character.id === 'ranma').monthlyCount, 8);
+  for (const lang of ['en', 'it']) {
+    const html = renderAnimage(data, lang);
+    assert.ok(html.includes(lang === 'en' ? 'Considered: 61 monthly issues' : 'Considerati: 61 numeri mensili'));
+    assert.ok(!html.includes('Top 100 specials'));
+    assert.ok(!html.includes(lang === 'en' ? 'excluded from character appearance totals' : 'escluse dai conteggi delle presenze'));
   }
 });

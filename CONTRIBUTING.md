@@ -150,7 +150,7 @@ cover month, ranking category (`combined`, `boys` or `girls`), consulted ranking
 size (`publishedTop`) and source. Cover dates are not voting periods.
 
 Use `pollType: "monthly"` for regular polls and `pollType: "top-100"` for February
-Top 100 specials. A Top 100 replaces that month's regular poll; do not add a
+Top 100 rankings. A Top 100 replaces that month's regular poll; do not add a
 second monthly row. Annual rows use `pollType: "grand-prix"`, an `awardYear` and
 the actual publication `month`. They appear at the end of their award year.
 Use separate male and female categories where applicable. The issue number may
@@ -186,9 +186,8 @@ The historical table uses `coverage.displayFrom` and `coverage.displayTo`; its
 summary uses the same monthly limits. Annual summary results use the award year.
 The recent table starts in 2025 and uses `onlyRanmaAppearances: true` to show only
 issues with recorded Ranma character results. Checked issues without appearances
-still count as consulted issues in the recent summary. Top 100 issues have a
-separate issue count and do not contribute to character appearance totals or
-best monthly/annual ranks. Male and female Grand Prix categories count as
+still count as consulted issues in the recent summary. February Top 100 rankings count as monthly issues and contribute to monthly
+character appearances and best monthly ranks; they are not annual awards. Male and female Grand Prix categories count as
 separate character results but only one award edition.
 
 ### Spreadsheet import helpers
