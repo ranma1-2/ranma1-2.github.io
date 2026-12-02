@@ -1,0 +1,153 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { loadAnimage, renderAnimage, validateAnimage } from './animage.mjs';
+
+const data = await loadAnimage(new URL('../', import.meta.url));
+
+test('the historical issue preserves the four Rumic World results and its source', () => {
+  const issue = data.issues.find(issue => issue.id === 'animage-1990-08');
+  assert.equal(issue.month, '1990-08');
+  assert.equal(issue.category, 'combined');
+  assert.equal(issue.number, 146);
+  assert.deepEqual(issue.results.ranma, { rank: 5, votes: 160 });
+  assert.deepEqual(issue.results.shampoo, { rank: 18, votes: 64 });
+  assert.deepEqual(issue.results.lum, { rank: 11, votes: 97 });
+  assert.deepEqual(issue.results.kyoko, { rank: 12, votes: 95 });
+  for (const lang of ['en', 'it']) {
+    const html = renderAnimage(data, lang);
+    assert.ok(html.includes(issue.source.url));
+    assert.ok(html.includes('Urusei Yatsura'));
+    assert.ok(html.includes('Maison Ikkoku'));
+    assert.match(html, /headers="animage-1990-08 animage-ranma">5<small>160 /);
+  }
+});
+
+test('new issues grow vertically in date order and missing results differ from unlisted characters', () => {
+  const changed = structuredClone(data);
+  changed.issues = [structuredClone(data.issues.find(issue => issue.id === 'animage-1990-08'))];
+  const next = structuredClone(changed.issues[0]);
+  next.id = 'animage-1990-09';
+  next.month = '1990-09';
+  next.number = 147;
+  delete next.results.akane;
+  changed.issues.unshift(next);
+  validateAnimage(changed);
+  const html = renderAnimage(changed, 'en');
+  assert.ok(html.indexOf('id="animage-1990-08"') < html.indexOf('id="animage-1990-09"'));
+  assert.match(html, /aria-label="Not yet verified">\?/);
+  assert.match(html, /aria-label="Not listed in the published Top 20">—/);
+  assert.equal((html.match(/<tbody><tr>|<\/tr><tr>/g) || []).length, 2);
+});
+
+test('invalid data is rejected and source labels and character names are escaped', () => {
+  const changed = structuredClone(data);
+  changed.issues = [structuredClone(data.issues.find(issue => issue.id === 'animage-1990-08'))];
+  changed.issues[0].results.ranma.rank = 21;
+  assert.throws(() => validateAnimage(changed), /Invalid Animage rank/);
+  changed.issues[0].results.ranma.rank = 5;
+  changed.characters[0].name = '<script>bad</script>';
+  changed.issues[0].source.label = '<script>bad</script>';
+  assert.doesNotMatch(renderAnimage(changed, 'it'), /<script>/);
+  changed.issues[0].source.url = 'javascript:bad';
+  assert.throws(() => validateAnimage(changed), /HTTPS source/);
+});
+
+test('annual rankings follow monthly rows in their publication month, regardless of award year', () => {
+  const changed = structuredClone(data);
+  const annual = structuredClone(data.issues.find(issue => issue.pollType === 'grand-prix' && issue.awardYear === 1990 && issue.category === 'girls'));
+  const monthly = { ...structuredClone(data.issues.find(issue => issue.id === 'animage-1990-08')), id: 'monthly-1991-05', month: annual.month, number: 153 };
+  changed.issues = [annual, monthly];
+  validateAnimage(changed);
+  for (const [lang, label] of [['it', 'Annuale'], ['en', 'Annual']]) {
+    const html = renderAnimage(changed, lang);
+    assert.ok(html.indexOf('id="monthly-1991-05"') < html.indexOf(`id="${annual.id}"`));
+    assert.ok(html.includes('Anime Grand Prix 1990'));
+    assert.ok(html.includes(label));
+    assert.match(html, /datetime="1991-05"/);
+    assert.match(html, /class="animage-grand-prix"/);
+  }
+  assert.equal(annual.results.ranma.rank, 4);
+  assert.equal(annual.results.akane.rank, 5);
+  annual.awardYear = '1990';
+  assert.throws(() => validateAnimage(changed), /Grand Prix year/);
+});
+
+test('scan results preserve lower positions and complete the September 1993 source', () => {
+  const november = data.issues.find(issue => issue.id === 'animage-1992-11');
+  assert.deepEqual(november.results.ranma, { rank: 7, votes: 167 });
+  assert.deepEqual(november.results.akane, { rank: 13, votes: 87 });
+  const june = data.issues.find(issue => issue.id === 'animage-1993-06');
+  assert.deepEqual(june.results.akane, { rank: 24, votes: 51 });
+  const september = data.issues.find(issue => issue.id === 'animage-1993-09');
+  assert.equal(september.coverage, 'complete');
+  assert.equal(september.results.akane, null);
+  assert.deepEqual(september.results.ranma, { rank: 24, votes: 44 });
+  assert.equal(data.issues.find(issue => issue.id === 'animage-1993-02').pollType, 'top-100');
+  for (const lang of ['en', 'it']) {
+    const html = renderAnimage(data, lang);
+    assert.match(html, /ZIN10.webp/);
+    assert.match(html, /Top 100/);
+    assert.ok(html.includes(lang === 'it' ? 'Archivio parziale' : 'Partial archive'));
+  }
+});
+
+test('Tumblr scans correct July 1990 and preserve results below the Top 20', () => {
+  const july = data.issues.find(issue => issue.id === 'animage-1990-07');
+  assert.equal(july.coverage, 'complete');
+  assert.deepEqual(july.results.shampoo, { rank: 20, votes: 49 });
+  assert.deepEqual(july.results.kyoko, { rank: 11, votes: 112 });
+  assert.match(july.source.url, /animarchive\.tumblr\.com\/post\//);
+  const june = data.issues.find(issue => issue.id === 'animage-1994-06');
+  assert.equal(june.publishedTop, 30);
+  assert.deepEqual(june.results.ranma, { rank: 28, votes: 44 });
+  const special = data.issues.find(issue => issue.id === 'animage-1993-02');
+  assert.deepEqual(special.results.ranma, { rank: 9, votes: 120 });
+  assert.deepEqual(special.results.akane, { rank: 18, votes: 83 });
+  assert.ok(!data.issues.some(issue => issue.month === '1995-09'));
+});
+
+test('research coverage accounts for all 96 months without equating unknown months with absences', async () => {
+  const coverage = JSON.parse(await readFile(new URL('../data/animage-coverage.json', import.meta.url), 'utf8'));
+  const months = [...coverage.checked.map(issue => issue.month), ...coverage.unverifiedMonths];
+  assert.equal(months.length, 96);
+  assert.equal(new Set(months).size, 96);
+  assert.equal(months.sort()[0], '1989-01');
+  assert.equal(months.at(-1), '1996-12');
+  assert.equal(data.coverage.checkedMonths, coverage.checked.length);
+  assert.equal(data.coverage.unverifiedMonths, coverage.unverifiedMonths.length);
+  assert.equal(data.coverage.complete, false);
+  for (const month of coverage.unverifiedMonths) assert.ok(!data.issues.some(issue => issue.month === month && (!issue.pollType || issue.pollType === 'monthly')));
+  assert.equal(coverage.checked.find(issue => issue.month === '1996-08').status, 'no-ranma-in-top-20');
+  assert.equal(data.issues.find(issue => issue.id === 'animage-1989-09').results.ranma.rank, 2);
+});
+
+test('recent scans preserve January 2025 and distinguish the New Year special from the Grand Prix', async () => {
+  const january = data.issues.find(issue => issue.id === 'animage-2025-01');
+  assert.deepEqual(january.results.ranma, { rank: 11, votes: 52 });
+  assert.equal(january.publishedTop, 30);
+  assert.equal(january.results.akane, null);
+  const special = data.issues.find(issue => issue.id === 'animage-2025-02');
+  assert.equal(special.pollType, 'top-100');
+  assert.deepEqual(special.results.ranma, { rank: 21, votes: 34 });
+  assert.deepEqual(special.results.lum, { rank: 79, votes: 4 });
+  const audit = JSON.parse(await readFile(new URL('../data/animage-coverage.json', import.meta.url), 'utf8'));
+  const months = [...audit.recent.checked.map(i => i.month), ...audit.recent.unverifiedMonths];
+  assert.equal(months.length, 27);
+  assert.equal(new Set(months).size, 27);
+  assert.equal(audit.recent.checked.find(i => i.month === '2024-10').status, 'partial-no-ranma-observed');
+  for (const lang of ['en', 'it']) {
+    const html = renderAnimage(data, lang);
+    assert.ok(html.includes('2024-10–2026-12'));
+    assert.doesNotMatch(html, /\{total\}/);
+  }
+});
+
+test('only rankings with Ranma characters are included, with Ranma columns first', () => {
+  assert.deepEqual(data.characters.map(c => c.id), ['ranma', 'akane', 'ryoga', 'shampoo', 'kasumi', 'lum', 'kyoko']);
+  for (const issue of data.issues) {
+    assert.ok(['ranma', 'akane', 'ryoga', 'shampoo', 'kasumi'].some(id => issue.results[id]), issue.id);
+    assert.equal('ukyo' in issue.results, false);
+    assert.equal('okiinu' in issue.results, false);
+  }
+});

@@ -72,6 +72,7 @@ scripts, not for editing JSON, running tests or building the site.
 | Manga–anime chapters, episodes and adaptation information | `data/manga-anime.json` |
 | Manga–anime titles, recommendations and notes | `data/translations/<locale>.json` |
 | Anime Trending rankings and seasons | `data/anime-trending.json` |
+| Animage issues, characters, rankings and sources | `data/animage.json` |
 | Images and other public assets | `public/` |
 | Shared page layout and interface text | `scripts/build.mjs` |
 | Comparison table layout and interface text | `scripts/comparison.mjs` |
@@ -141,6 +142,38 @@ array initially renders as blank cells.
 Season 2, week 11 is marked in `incompleteWeeks` because the historical record may
 be incomplete. Preserve that notice unless you can supply the missing results
 and establish that the record is complete.
+
+### Animage historical rankings
+
+Edit `data/animage.json` and update its `updated` date. Each `issues` entry becomes
+a row, sorted by cover month; each `characters` entry becomes a column. Preserve
+the magazine's ranking category (`combined`, `boys` or `girls`) and source URL.
+Do not treat the cover month as the voting period. Annual rows use
+`pollType: "grand-prix"` and an `awardYear`; their `month` is the publication month.
+They sort after all monthly rows in the same month. Use separate rows for male
+and female award categories where applicable, or `combined` for mixed rankings.
+The issue number may be omitted for annual rows when it has not been verified.
+
+Results contain `rank` and optional `votes`. A `null` result means the character
+is absent from the published ranking; an omitted result means it has not yet been
+verified. Set `publishedTop` to the size of the ranking actually checked. Only use
+`null` after checking the whole published list. Keep Ranma's forms combined when
+the source does not distinguish them. Add other Rumic World characters when they
+appear, with an optional `series` label and local `image` path.
+Only include a ranking row when it contains a recorded Ranma character result.
+Other Rumic World characters may be included in that row, but do not add issues
+solely for their appearances. Keep all Ranma character columns before the others.
+
+Use `source.type` values `official`, `scan` or `transcription`. For cropped or
+partially legible lists, set `coverage: "partial"` on the issue and omit unverified
+results instead of setting them to `null`. Use `pollType: "top-100"` for the Top
+100 feature rather than assuming it is the monthly Top 20 or the Grand Prix.
+The top-level `coverage` range describes the research scope, not a complete run:
+keep `complete: false` until every month in that range has been checked.
+`data/animage-coverage.json` records checked months, source URLs, unverified months
+and excluded sources. Keep its month lists and the summary in `animage.json`
+aligned when researching more issues. A checked Top 20 without Ranma is different
+from an issue whose ranking has not been found.
 
 ### Spreadsheet import helpers
 

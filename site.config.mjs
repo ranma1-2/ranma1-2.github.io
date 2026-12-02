@@ -8,5 +8,6 @@ export default {
     { id: 'voting', path: 'guides/voting/' },
     { id: 'comparison', path: 'manga-anime/' },
     { id: 'trending', path: 'anime-trending/' },
+    { id: 'animage', path: 'animage/' },
   ],
 };

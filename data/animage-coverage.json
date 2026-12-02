@@ -1,0 +1,603 @@
+{
+  "updated": "2026-12-02",
+  "from": "1989-01",
+  "to": "1996-12",
+  "checked": [
+    {
+      "month": "1989-04",
+      "status": "no-ranma-in-top-20",
+      "source": {
+        "label": "Animage — official results (1989-04)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_198904.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1989-05",
+      "status": "no-ranma-in-top-20",
+      "source": {
+        "label": "Anim'Archive — Animage (1989-05)",
+        "url": "https://animarchive.tumblr.com/post/613837195307089920",
+        "type": "scan"
+      },
+      "publishedTop": 20
+    },
+    {
+      "month": "1989-07",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1989-07)",
+        "url": "https://animarchive.tumblr.com/post/147811220973",
+        "type": "scan"
+      },
+      "publishedTop": 20
+    },
+    {
+      "month": "1989-09",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1989-09)",
+        "url": "https://animarchive.tumblr.com/post/141264270978",
+        "type": "scan"
+      },
+      "publishedTop": 20
+    },
+    {
+      "month": "1989-10",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1989-10)",
+        "url": "https://animarchive.tumblr.com/post/112879838748",
+        "type": "scan"
+      },
+      "publishedTop": 20
+    },
+    {
+      "month": "1989-12",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1989-12)",
+        "url": "https://animarchive.tumblr.com/post/131024951008",
+        "type": "scan"
+      },
+      "publishedTop": 20
+    },
+    {
+      "month": "1990-03",
+      "status": "ranma-present",
+      "source": {
+        "label": "Animage — official results (1990-03)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199003.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1990-05",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1990-05)",
+        "url": "https://animarchive.tumblr.com/post/173160249023",
+        "type": "scan"
+      },
+      "publishedTop": 20
+    },
+    {
+      "month": "1990-06",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1990-06)",
+        "url": "https://animarchive.tumblr.com/post/161172459578",
+        "type": "scan"
+      },
+      "publishedTop": 20
+    },
+    {
+      "month": "1990-07",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1990-07)",
+        "url": "https://animarchive.tumblr.com/post/142801678373",
+        "type": "scan"
+      },
+      "publishedTop": 20
+    },
+    {
+      "month": "1990-08",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anime Magazine Archive — Animage #146 (August 1990)",
+        "url": "https://animagarchive.com/animage-august-1990/",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1990-09",
+      "status": "ranma-present",
+      "source": {
+        "label": "Animage — official results (1990-09)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199009.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1990-12",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1990-12)",
+        "url": "https://animarchive.tumblr.com/post/165584787163",
+        "type": "scan"
+      },
+      "publishedTop": 20
+    },
+    {
+      "month": "1991-02",
+      "status": "ranma-present",
+      "source": {
+        "label": "Animage — official results (1991-02)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199102.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1991-05",
+      "status": "ranma-present",
+      "source": {
+        "label": "Animage — official results (1991-05)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199105.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1991-06",
+      "status": "ranma-present",
+      "source": {
+        "label": "Animage — official results (1991-06)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199106.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1991-07",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1991-07)",
+        "url": "https://animarchive.tumblr.com/post/157361211033",
+        "type": "scan"
+      },
+      "publishedTop": 20
+    },
+    {
+      "month": "1992-03",
+      "status": "ranma-present",
+      "source": {
+        "label": "Animage — official results (1992-03)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199203.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1992-05",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1992-05)",
+        "url": "https://animarchive.tumblr.com/post/189234704418",
+        "type": "scan"
+      },
+      "publishedTop": 20
+    },
+    {
+      "month": "1992-07",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1992-07)",
+        "url": "https://animarchive.tumblr.com/post/172205770468",
+        "type": "scan"
+      },
+      "publishedTop": 20
+    },
+    {
+      "month": "1992-08",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1992-08)",
+        "url": "https://animarchive.tumblr.com/post/149515479383",
+        "type": "scan"
+      },
+      "publishedTop": 20
+    },
+    {
+      "month": "1992-10",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1992-10)",
+        "url": "https://animarchive.tumblr.com/post/176916497258",
+        "type": "scan"
+      },
+      "publishedTop": 20
+    },
+    {
+      "month": "1992-11",
+      "status": "ranma-present",
+      "source": {
+        "label": "Animage — official results (1992-11)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199211.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1992-12",
+      "status": "ranma-present",
+      "source": {
+        "label": "Animage — official results (1992-12)",
+        "url": "https://web.archive.org/web/20100917201105/http://animage.jp/old/chara/chara_199212.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1993-01",
+      "status": "ranma-present",
+      "source": {
+        "label": "Animage 1993-01 — Yadamon Digital Archive",
+        "url": "https://yadamon-archive.jpn.org/img/ZIN19.webp",
+        "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
+        "type": "scan"
+      }
+    },
+    {
+      "month": "1993-04",
+      "status": "no-ranma-in-top-20",
+      "source": {
+        "label": "Animage — official results (1993-04)",
+        "url": "https://web.archive.org/web/20090914195219/http://animage.jp:80/old/chara/chara_199304.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1993-06",
+      "status": "ranma-present",
+      "source": {
+        "label": "Animage 1993-06 — Yadamon Digital Archive",
+        "url": "https://yadamon-archive.jpn.org/img/ZIN32.webp",
+        "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
+        "type": "scan"
+      }
+    },
+    {
+      "month": "1993-09",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1993-09)",
+        "url": "https://animarchive.tumblr.com/post/626622251939364865",
+        "type": "scan"
+      },
+      "publishedTop": 30
+    },
+    {
+      "month": "1993-11",
+      "status": "ranma-present",
+      "source": {
+        "label": "Animage — official results (1993-11)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199311.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1993-12",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1993-12)",
+        "url": "https://animarchive.tumblr.com/post/159943114983",
+        "type": "scan"
+      },
+      "publishedTop": 30
+    },
+    {
+      "month": "1994-01",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1994-01)",
+        "url": "https://animarchive.tumblr.com/post/190983819808",
+        "type": "scan"
+      },
+      "publishedTop": 30
+    },
+    {
+      "month": "1994-05",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1994-05)",
+        "url": "https://animarchive.tumblr.com/post/617034119870824448",
+        "type": "scan"
+      },
+      "publishedTop": 30
+    },
+    {
+      "month": "1994-06",
+      "status": "ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage (1994-06)",
+        "url": "https://animarchive.tumblr.com/post/124846295308",
+        "type": "scan"
+      },
+      "publishedTop": 30
+    },
+    {
+      "month": "1994-07",
+      "status": "no-ranma-in-top-30",
+      "source": {
+        "label": "Anim'Archive — Animage (1994-07)",
+        "url": "https://animarchive.tumblr.com/post/151835802328",
+        "type": "scan"
+      },
+      "publishedTop": 30
+    },
+    {
+      "month": "1994-11",
+      "status": "no-ranma-in-top-30",
+      "source": {
+        "label": "Anim'Archive — Animage (1994-11)",
+        "url": "https://animarchive.tumblr.com/post/174339582088",
+        "type": "scan"
+      },
+      "publishedTop": 30
+    },
+    {
+      "month": "1995-01",
+      "status": "no-ranma-in-top-20",
+      "source": {
+        "label": "Animage — official results (1995-01)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199501.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1995-02",
+      "status": "no-ranma-in-top-20",
+      "source": {
+        "label": "Animage — official results (1995-02)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199502.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1995-04",
+      "status": "no-ranma-in-top-30",
+      "source": {
+        "label": "Anim'Archive — Animage (1995-04)",
+        "url": "https://animarchive.tumblr.com/post/180073565378",
+        "type": "scan"
+      },
+      "publishedTop": 30
+    },
+    {
+      "month": "1995-05",
+      "status": "no-ranma-in-top-20",
+      "source": {
+        "label": "Animage — official results (1995-05)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199505.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1995-06",
+      "status": "no-ranma-in-top-20",
+      "source": {
+        "label": "Animage — official results (1995-06)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199506.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1995-07",
+      "status": "no-ranma-in-top-30",
+      "source": {
+        "label": "Anim'Archive — Animage (1995-07)",
+        "url": "https://animarchive.tumblr.com/post/135258288363",
+        "type": "scan"
+      },
+      "publishedTop": 30
+    },
+    {
+      "month": "1995-09",
+      "status": "no-ranma-in-top-30",
+      "source": {
+        "label": "Anim'Archive — Animage (1995-09)",
+        "url": "https://animarchive.tumblr.com/post/150821753398",
+        "type": "scan"
+      },
+      "publishedTop": 30
+    },
+    {
+      "month": "1996-01",
+      "status": "no-ranma-in-top-20",
+      "source": {
+        "label": "Animage — official results (1996-01)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199601.html",
+        "type": "official"
+      }
+    },
+    {
+      "month": "1996-08",
+      "status": "no-ranma-in-top-20",
+      "source": {
+        "label": "Animage — official results (1996-08)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199608.html",
+        "type": "official"
+      }
+    }
+  ],
+  "unverifiedMonths": [
+    "1989-01",
+    "1989-02",
+    "1989-03",
+    "1989-06",
+    "1989-08",
+    "1989-11",
+    "1990-01",
+    "1990-02",
+    "1990-04",
+    "1990-10",
+    "1990-11",
+    "1991-01",
+    "1991-03",
+    "1991-04",
+    "1991-08",
+    "1991-09",
+    "1991-10",
+    "1991-11",
+    "1991-12",
+    "1992-01",
+    "1992-02",
+    "1992-04",
+    "1992-06",
+    "1992-09",
+    "1993-02",
+    "1993-03",
+    "1993-05",
+    "1993-07",
+    "1993-08",
+    "1993-10",
+    "1994-02",
+    "1994-03",
+    "1994-04",
+    "1994-08",
+    "1994-09",
+    "1994-10",
+    "1994-12",
+    "1995-03",
+    "1995-08",
+    "1995-10",
+    "1995-11",
+    "1995-12",
+    "1996-02",
+    "1996-03",
+    "1996-04",
+    "1996-05",
+    "1996-06",
+    "1996-07",
+    "1996-09",
+    "1996-10",
+    "1996-11",
+    "1996-12"
+  ],
+  "excludedSources": [
+    {
+      "url": "https://yadamon-archive.jpn.org/img/ZIN41.webp",
+      "reason": "The archive labels both this scan and ZIN32 as June 1993, but they show different rankings. This scan has not been assigned a publication month."
+    }
+  ],
+  "researchNotes": [
+    {
+      "url": "https://animagarchive.com/animage-july-1990/",
+      "reason": "The lower rows repeat the August 1990 transcription. Replaced with the July 1990 magazine scan on Anim'Archive, which confirms Shampoo at #20 (49 votes) and Kyoko at #11 (112 votes)."
+    },
+    {
+      "url": "https://animarchive.tumblr.com/tagged/animage-ranking",
+      "reason": "The public 'animage ranking' tag contains 31 issue posts within 1989–1996. Verified scans are linked per issue; this tag is not a complete run of the magazine."
+    }
+  ],
+  "recent": {
+    "from": "2024-10",
+    "to": "2026-12",
+    "checked": [
+      {
+        "month": "2024-10",
+        "status": "partial-no-ranma-observed",
+        "source": {
+          "label": "pochqmqri — October 2024 cropped scan",
+          "url": "https://pochqmqri.tumblr.com/post/761828511360122880",
+          "type": "scan"
+        },
+        "reason": "Only positions 8–30 are visible; positions 1–7 have not been verified."
+      },
+      {
+        "month": "2024-11",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "pochqmqri — Animage magazine scans",
+          "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
+          "type": "scan"
+        }
+      },
+      {
+        "month": "2025-01",
+        "status": "ranma-present",
+        "publishedTop": 30,
+        "source": {
+          "label": "pochqmqri — Animage magazine scans",
+          "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
+          "type": "scan"
+        }
+      },
+      {
+        "month": "2025-05",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "pochqmqri — Animage magazine scans",
+          "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
+          "type": "scan"
+        }
+      },
+      {
+        "month": "2025-06",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "pochqmqri — Animage magazine scans",
+          "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
+          "type": "scan"
+        }
+      },
+      {
+        "month": "2026-05",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "pochqmqri — May 2026 magazine scan",
+          "url": "https://pochqmqri.tumblr.com/post/813840914892177408",
+          "type": "scan"
+        }
+      }
+    ],
+    "specials": [
+      {
+        "month": "2025-02",
+        "pollType": "top-100",
+        "source": {
+          "label": "pochqmqri — Animage magazine scans",
+          "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
+          "type": "scan"
+        }
+      }
+    ],
+    "notes": [
+      "The February 2025 Top 100 is a New Year special, not the Anime Grand Prix.",
+      "A ranking of Akane Kurokawa from Oshi no Ko is not a result for Akane Tendo."
+    ],
+    "unverifiedMonths": [
+      "2024-12",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ]
+  }
+}

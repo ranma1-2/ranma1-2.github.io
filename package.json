@@ -5,7 +5,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "node scripts/serve.mjs",
-    "test": "node --test scripts/build.test.mjs scripts/comparison.test.mjs scripts/trending.test.mjs"
+    "test": "node --test scripts/build.test.mjs scripts/comparison.test.mjs scripts/trending.test.mjs scripts/animage.test.mjs"
   },
   "engines": { "node": ">=22" }
 }

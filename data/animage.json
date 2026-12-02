@@ -1,0 +1,1345 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-02",
+  "characters": [
+    {
+      "id": "ranma",
+      "name": "Ranma",
+      "image": "/images/characters/ranma.png"
+    },
+    {
+      "id": "akane",
+      "name": "Akane Tendo",
+      "image": "/images/characters/akane.png"
+    },
+    {
+      "id": "ryoga",
+      "name": "Ryoga Hibiki",
+      "image": "/images/characters/ryoga.png"
+    },
+    {
+      "id": "shampoo",
+      "name": "Shampoo",
+      "image": "/images/characters/shampoo.png"
+    },
+    {
+      "id": "kasumi",
+      "name": "Kasumi Tendo",
+      "image": "/images/characters/kasumi.png"
+    },
+    {
+      "id": "lum",
+      "name": "Lum",
+      "series": "Urusei Yatsura"
+    },
+    {
+      "id": "kyoko",
+      "name": "Kyoko Otonashi",
+      "series": "Maison Ikkoku"
+    }
+  ],
+  "issues": [
+    {
+      "id": "animage-1989-07",
+      "month": "1989-07",
+      "number": 133,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1989-07)",
+        "url": "https://animarchive.tumblr.com/post/147811220973",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 2,
+          "votes": 287
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 9,
+          "votes": 146
+        },
+        "kyoko": {
+          "rank": 5,
+          "votes": 182
+        }
+      }
+    },
+    {
+      "id": "animage-1989-09",
+      "month": "1989-09",
+      "number": 135,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1989-09)",
+        "url": "https://animarchive.tumblr.com/post/141264270978",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 2,
+          "votes": 287
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 14,
+          "votes": 109
+        },
+        "kyoko": {
+          "rank": 7,
+          "votes": 159
+        }
+      },
+      "additionalSources": [
+        {
+          "label": "Animage — official results (1989-09)",
+          "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_198909.html",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "animage-1989-10",
+      "month": "1989-10",
+      "number": 136,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1989-10)",
+        "url": "https://animarchive.tumblr.com/post/112879838748",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 3,
+          "votes": 224
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 15,
+          "votes": 101
+        },
+        "kyoko": {
+          "rank": 12,
+          "votes": 135
+        }
+      }
+    },
+    {
+      "id": "animage-1989-12",
+      "month": "1989-12",
+      "number": 138,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1989-12)",
+        "url": "https://animarchive.tumblr.com/post/131024951008",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 4,
+          "votes": 203
+        },
+        "akane": {
+          "rank": 18,
+          "votes": 64
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 14,
+          "votes": 115
+        },
+        "kyoko": {
+          "rank": 9,
+          "votes": 161
+        }
+      }
+    },
+    {
+      "id": "animage-1990-03",
+      "month": "1990-03",
+      "number": 141,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Animage — official results (1990-03)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199003.html",
+        "type": "official"
+      },
+      "results": {
+        "ranma": {
+          "rank": 6,
+          "votes": 196
+        },
+        "akane": {
+          "rank": 15,
+          "votes": 98
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "lum": {
+          "rank": 11,
+          "votes": 137
+        },
+        "kyoko": {
+          "rank": 10,
+          "votes": 141
+        },
+        "kasumi": null
+      }
+    },
+    {
+      "id": "animage-1990-05",
+      "month": "1990-05",
+      "number": 143,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1990-05)",
+        "url": "https://animarchive.tumblr.com/post/173160249023",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 6,
+          "votes": 148
+        },
+        "akane": {
+          "rank": 18,
+          "votes": 72
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 9,
+          "votes": 120
+        },
+        "kyoko": {
+          "rank": 10,
+          "votes": 103
+        }
+      }
+    },
+    {
+      "id": "animage-grand-prix-1989-boys",
+      "month": "1990-05",
+      "pollType": "grand-prix",
+      "awardYear": 1989,
+      "category": "boys",
+      "publishedTop": 5,
+      "source": {
+        "label": "Rumic World — Anime Grand Prix 1989 (male Top 5)",
+        "url": "https://www.furinkan.com/features/articles/charactersmale.html",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 2
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "lum": null,
+        "kyoko": null,
+        "kasumi": null
+      }
+    },
+    {
+      "id": "animage-grand-prix-1989-girls",
+      "month": "1990-05",
+      "pollType": "grand-prix",
+      "awardYear": 1989,
+      "category": "girls",
+      "publishedTop": 5,
+      "source": {
+        "label": "Rumic World — Anime Grand Prix 1989 (female Top 5)",
+        "url": "https://www.furinkan.com/features/articles/charactersfemale.html",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 4
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "lum": null,
+        "kyoko": null,
+        "kasumi": null
+      }
+    },
+    {
+      "id": "animage-1990-06",
+      "month": "1990-06",
+      "number": 144,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1990-06)",
+        "url": "https://animarchive.tumblr.com/post/161172459578",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 6,
+          "votes": 181
+        },
+        "akane": {
+          "rank": 18,
+          "votes": 70
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 9,
+          "votes": 143
+        },
+        "kyoko": {
+          "rank": 12,
+          "votes": 104
+        }
+      }
+    },
+    {
+      "id": "animage-1990-07",
+      "month": "1990-07",
+      "number": 145,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1990-07)",
+        "url": "https://animarchive.tumblr.com/post/142801678373",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 7,
+          "votes": 164
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": {
+          "rank": 20,
+          "votes": 49
+        },
+        "kasumi": null,
+        "lum": {
+          "rank": 10,
+          "votes": 117
+        },
+        "kyoko": {
+          "rank": 11,
+          "votes": 112
+        }
+      },
+      "additionalSources": [
+        {
+          "label": "Anime Magazine Archive — Animage #145 (July 1990), verified Top 10 only",
+          "url": "https://animagarchive.com/animage-july-1990/",
+          "type": "transcription"
+        }
+      ]
+    },
+    {
+      "id": "animage-1990-08",
+      "month": "1990-08",
+      "number": 146,
+      "category": "combined",
+      "publishedTop": 20,
+      "source": {
+        "label": "Anime Magazine Archive — Animage #146 (August 1990)",
+        "url": "https://animagarchive.com/animage-august-1990/",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 5,
+          "votes": 160
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": {
+          "rank": 18,
+          "votes": 64
+        },
+        "lum": {
+          "rank": 11,
+          "votes": 97
+        },
+        "kyoko": {
+          "rank": 12,
+          "votes": 95
+        },
+        "kasumi": null
+      }
+    },
+    {
+      "id": "animage-1990-09",
+      "month": "1990-09",
+      "number": 147,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Animage — official results (1990-09)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199009.html",
+        "type": "official"
+      },
+      "results": {
+        "ranma": {
+          "rank": 10,
+          "votes": 120
+        },
+        "akane": {
+          "rank": 17,
+          "votes": 75
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "lum": {
+          "rank": 13,
+          "votes": 101
+        },
+        "kyoko": {
+          "rank": 12,
+          "votes": 112
+        },
+        "kasumi": null
+      }
+    },
+    {
+      "id": "animage-1990-12",
+      "month": "1990-12",
+      "number": 150,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1990-12)",
+        "url": "https://animarchive.tumblr.com/post/165584787163",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 5,
+          "votes": 96
+        },
+        "akane": {
+          "rank": 14,
+          "votes": 69
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 16,
+          "votes": 62
+        },
+        "kyoko": {
+          "rank": 12,
+          "votes": 73
+        }
+      }
+    },
+    {
+      "id": "animage-1991-02",
+      "month": "1991-02",
+      "number": 152,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Animage — official results (1991-02)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199102.html",
+        "type": "official"
+      },
+      "results": {
+        "ranma": {
+          "rank": 4,
+          "votes": 264
+        },
+        "akane": {
+          "rank": 14,
+          "votes": 119
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "lum": {
+          "rank": 12,
+          "votes": 134
+        },
+        "kyoko": {
+          "rank": 17,
+          "votes": 101
+        },
+        "kasumi": null
+      }
+    },
+    {
+      "id": "animage-1991-05",
+      "month": "1991-05",
+      "number": 155,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Animage — official results (1991-05)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199105.html",
+        "type": "official"
+      },
+      "results": {
+        "ranma": {
+          "rank": 5,
+          "votes": 167
+        },
+        "akane": {
+          "rank": 14,
+          "votes": 66
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "lum": {
+          "rank": 18,
+          "votes": 48
+        },
+        "kyoko": {
+          "rank": 17,
+          "votes": 59
+        },
+        "kasumi": null
+      }
+    },
+    {
+      "id": "animage-grand-prix-1990-boys",
+      "month": "1991-05",
+      "pollType": "grand-prix",
+      "awardYear": 1990,
+      "category": "boys",
+      "publishedTop": 5,
+      "source": {
+        "label": "Rumic World — Anime Grand Prix 1990 (male Top 5)",
+        "url": "https://www.furinkan.com/features/articles/charactersmale.html",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 2
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "lum": null,
+        "kyoko": null
+      }
+    },
+    {
+      "id": "animage-grand-prix-1990-girls",
+      "month": "1991-05",
+      "pollType": "grand-prix",
+      "awardYear": 1990,
+      "category": "girls",
+      "publishedTop": 5,
+      "source": {
+        "label": "Rumic World — Anime Grand Prix 1990 (female Top 5)",
+        "url": "https://www.furinkan.com/features/articles/charactersfemale.html",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 4
+        },
+        "akane": {
+          "rank": 5
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "lum": null,
+        "kyoko": null
+      }
+    },
+    {
+      "id": "animage-1991-06",
+      "month": "1991-06",
+      "number": 156,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Animage — official results (1991-06)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199106.html",
+        "type": "official"
+      },
+      "results": {
+        "ranma": {
+          "rank": 7,
+          "votes": 128
+        },
+        "akane": {
+          "rank": 16,
+          "votes": 59
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "lum": null,
+        "kyoko": {
+          "rank": 14,
+          "votes": 79
+        },
+        "kasumi": null
+      }
+    },
+    {
+      "id": "animage-1991-07",
+      "month": "1991-07",
+      "number": 157,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1991-07)",
+        "url": "https://animarchive.tumblr.com/post/157361211033",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 7,
+          "votes": 132
+        },
+        "akane": {
+          "rank": 12,
+          "votes": 75
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 17,
+          "votes": 60
+        },
+        "kyoko": {
+          "rank": 20,
+          "votes": 34
+        }
+      }
+    },
+    {
+      "id": "animage-1992-03",
+      "month": "1992-03",
+      "number": 165,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Animage — official results (1992-03)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199203.html",
+        "type": "official"
+      },
+      "results": {
+        "ranma": {
+          "rank": 7,
+          "votes": 142
+        },
+        "akane": {
+          "rank": 10,
+          "votes": 98
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "lum": {
+          "rank": 8,
+          "votes": 121
+        },
+        "kyoko": {
+          "rank": 17,
+          "votes": 55
+        },
+        "kasumi": null
+      }
+    },
+    {
+      "id": "animage-1992-05",
+      "month": "1992-05",
+      "number": 167,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1992-05)",
+        "url": "https://animarchive.tumblr.com/post/189234704418",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 5,
+          "votes": 210
+        },
+        "akane": {
+          "rank": 15,
+          "votes": 78
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 10,
+          "votes": 126
+        },
+        "kyoko": {
+          "rank": 11,
+          "votes": 116
+        }
+      }
+    },
+    {
+      "id": "animage-grand-prix-1991-boys",
+      "month": "1992-05",
+      "pollType": "grand-prix",
+      "awardYear": 1991,
+      "category": "boys",
+      "publishedTop": 5,
+      "source": {
+        "label": "Rumic World — Anime Grand Prix 1991 (male Top 5)",
+        "url": "https://www.furinkan.com/features/articles/charactersmale.html",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 3
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "lum": null,
+        "kyoko": null
+      }
+    },
+    {
+      "id": "animage-grand-prix-1991-girls",
+      "month": "1992-05",
+      "pollType": "grand-prix",
+      "awardYear": 1991,
+      "category": "girls",
+      "publishedTop": 5,
+      "source": {
+        "label": "Rumic World — Anime Grand Prix 1991 (female Top 5)",
+        "url": "https://www.furinkan.com/features/articles/charactersfemale.html",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": null,
+        "akane": {
+          "rank": 4
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "lum": null,
+        "kyoko": null
+      }
+    },
+    {
+      "id": "animage-1992-07",
+      "month": "1992-07",
+      "number": 169,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1992-07)",
+        "url": "https://animarchive.tumblr.com/post/172205770468",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 5,
+          "votes": 209
+        },
+        "akane": {
+          "rank": 14,
+          "votes": 98
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 17,
+          "votes": 70
+        },
+        "kyoko": {
+          "rank": 20,
+          "votes": 54
+        }
+      }
+    },
+    {
+      "id": "animage-1992-08",
+      "month": "1992-08",
+      "number": 170,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1992-08)",
+        "url": "https://animarchive.tumblr.com/post/149515479383",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 5,
+          "votes": 163
+        },
+        "akane": {
+          "rank": 10,
+          "votes": 129
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 15,
+          "votes": 94
+        },
+        "kyoko": {
+          "rank": 17,
+          "votes": 77
+        }
+      }
+    },
+    {
+      "id": "animage-1992-10",
+      "month": "1992-10",
+      "number": 172,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1992-10)",
+        "url": "https://animarchive.tumblr.com/post/176916497258",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 6,
+          "votes": 154
+        },
+        "akane": {
+          "rank": 14,
+          "votes": 80
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 19,
+          "votes": 58
+        },
+        "kyoko": {
+          "rank": 18,
+          "votes": 61
+        }
+      }
+    },
+    {
+      "id": "animage-1992-11",
+      "month": "1992-11",
+      "number": 173,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Animage — official results (1992-11)",
+        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199211.html",
+        "type": "official"
+      },
+      "results": {
+        "ranma": {
+          "rank": 7,
+          "votes": 167
+        },
+        "akane": {
+          "rank": 13,
+          "votes": 87
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "lum": null,
+        "kyoko": null,
+        "kasumi": null
+      },
+      "additionalSources": [
+        {
+          "label": "Animage 1992-11 — Yadamon Digital Archive",
+          "url": "https://yadamon-archive.jpn.org/img/ZIN10.webp",
+          "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
+          "type": "scan"
+        }
+      ]
+    },
+    {
+      "id": "animage-1992-12",
+      "month": "1992-12",
+      "number": 174,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Animage — official results (1992-12)",
+        "url": "https://web.archive.org/web/20100917201105/http://animage.jp/old/chara/chara_199212.html",
+        "type": "official"
+      },
+      "results": {
+        "ranma": {
+          "rank": 13,
+          "votes": 92
+        },
+        "akane": {
+          "rank": 16,
+          "votes": 75
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "lum": null,
+        "kyoko": null,
+        "kasumi": null
+      },
+      "additionalSources": [
+        {
+          "label": "Animage 1992-12 — Yadamon Digital Archive",
+          "url": "https://yadamon-archive.jpn.org/img/ZIN14.webp",
+          "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
+          "type": "scan"
+        }
+      ]
+    },
+    {
+      "id": "animage-1993-01",
+      "month": "1993-01",
+      "number": 175,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Animage 1993-01 — Yadamon Digital Archive",
+        "url": "https://yadamon-archive.jpn.org/img/ZIN19.webp",
+        "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 12,
+          "votes": 102
+        },
+        "akane": {
+          "rank": 19,
+          "votes": 60
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "lum": null,
+        "kyoko": null,
+        "kasumi": null
+      }
+    },
+    {
+      "id": "animage-1993-02",
+      "month": "1993-02",
+      "number": 176,
+      "pollType": "top-100",
+      "category": "combined",
+      "publishedTop": 100,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1993-02)",
+        "url": "https://animarchive.tumblr.com/post/188300468823",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 9,
+          "votes": 120
+        },
+        "akane": {
+          "rank": 18,
+          "votes": 83
+        },
+        "ryoga": {
+          "rank": 63,
+          "votes": 15
+        },
+        "shampoo": {
+          "rank": 82,
+          "votes": 7
+        },
+        "kasumi": {
+          "rank": 36,
+          "votes": 36
+        },
+        "lum": {
+          "rank": 25,
+          "votes": 56
+        },
+        "kyoko": {
+          "rank": 24,
+          "votes": 59
+        }
+      },
+      "additionalSources": [
+        {
+          "label": "Animage 1993-02 — Yadamon Digital Archive",
+          "url": "https://yadamon-archive.jpn.org/img/ZIN22.webp",
+          "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
+          "type": "scan"
+        }
+      ]
+    },
+    {
+      "id": "animage-grand-prix-1992-boys",
+      "month": "1993-05",
+      "pollType": "grand-prix",
+      "awardYear": 1992,
+      "category": "boys",
+      "publishedTop": 5,
+      "source": {
+        "label": "Rumic World — Anime Grand Prix 1992 (male Top 5)",
+        "url": "https://www.furinkan.com/features/articles/charactersmale.html",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 2
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "lum": null,
+        "kyoko": null,
+        "kasumi": null
+      }
+    },
+    {
+      "id": "animage-1993-06",
+      "month": "1993-06",
+      "number": 180,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Animage 1993-06 — Yadamon Digital Archive",
+        "url": "https://yadamon-archive.jpn.org/img/ZIN32.webp",
+        "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 18,
+          "votes": 65
+        },
+        "akane": {
+          "rank": 24,
+          "votes": 51
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "lum": null,
+        "kyoko": null,
+        "kasumi": null
+      }
+    },
+    {
+      "id": "animage-1993-09",
+      "month": "1993-09",
+      "number": 183,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1993-09)",
+        "url": "https://animarchive.tumblr.com/post/626622251939364865",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 24,
+          "votes": 44
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null
+      },
+      "additionalSources": [
+        {
+          "label": "Animage 1993-09 — Yadamon Digital Archive",
+          "url": "https://yadamon-archive.jpn.org/img/ZIN35.webp",
+          "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
+          "type": "scan"
+        }
+      ]
+    },
+    {
+      "id": "animage-1993-11",
+      "month": "1993-11",
+      "number": 185,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Animage 1993-11 — Yadamon Digital Archive",
+        "url": "https://yadamon-archive.jpn.org/img/ZIN39.webp",
+        "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 20,
+          "votes": 57
+        },
+        "akane": {
+          "rank": 26,
+          "votes": 50
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "lum": null,
+        "kyoko": null,
+        "kasumi": null
+      },
+      "additionalSources": [
+        {
+          "label": "Animage — official results (1993-11)",
+          "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199311.html",
+          "type": "official"
+        }
+      ]
+    },
+    {
+      "id": "animage-1993-12",
+      "month": "1993-12",
+      "number": 186,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1993-12)",
+        "url": "https://animarchive.tumblr.com/post/159943114983",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 20,
+          "votes": 78
+        },
+        "akane": {
+          "rank": 29,
+          "votes": 42
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null
+      }
+    },
+    {
+      "id": "animage-1994-01",
+      "month": "1994-01",
+      "number": 187,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1994-01)",
+        "url": "https://animarchive.tumblr.com/post/190983819808",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 17,
+          "votes": 101
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null
+      }
+    },
+    {
+      "id": "animage-1994-05",
+      "month": "1994-05",
+      "number": 191,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1994-05)",
+        "url": "https://animarchive.tumblr.com/post/617034119870824448",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 21,
+          "votes": 85
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null
+      }
+    },
+    {
+      "id": "animage-1994-06",
+      "month": "1994-06",
+      "number": 192,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Anim'Archive — Animage (1994-06)",
+        "url": "https://animarchive.tumblr.com/post/124846295308",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 28,
+          "votes": 44
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null
+      }
+    },
+    {
+      "id": "animage-2025-01",
+      "month": "2025-01",
+      "number": 559,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "pochqmqri — Animage magazine scans",
+        "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 11,
+          "votes": 52
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null
+      }
+    },
+    {
+      "id": "animage-2025-02",
+      "month": "2025-02",
+      "number": 560,
+      "pollType": "top-100",
+      "category": "combined",
+      "publishedTop": 100,
+      "coverage": "complete",
+      "source": {
+        "label": "pochqmqri — Animage magazine scans",
+        "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 21,
+          "votes": 34
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 79,
+          "votes": 4
+        },
+        "kyoko": null
+      }
+    }
+  ],
+  "coverage": {
+    "from": "1989-01",
+    "to": "1996-12",
+    "complete": false,
+    "checkedMonths": 44,
+    "partialMonths": 0,
+    "unverifiedMonths": 52
+  },
+  "recentCoverage": {
+    "from": "2024-10",
+    "to": "2026-12",
+    "complete": false,
+    "totalMonths": 27,
+    "checkedMonths": 6,
+    "partialMonths": 1,
+    "unverifiedMonths": 21
+  }
+}
