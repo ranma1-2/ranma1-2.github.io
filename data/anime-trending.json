@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source": {
     "workbook": "RANMA - AnimeTrending.xlsx",
     "sheet": "S1"
@@ -76,6 +76,7 @@
       "id": "boys-ranma-saotome",
       "category": "boys",
       "name": "Ranma Saotome",
+      "image": "/images/characters/ranma.png",
       "positions": {
         "s1": [null, null, 3, 1, 3, 5, 6, 3, 2, 2, 1],
         "s2": [null, null, 4, 3, 6, 6, 4, 5, 8, 9, 6],
@@ -176,6 +177,7 @@
       "id": "girls-akane-tendo",
       "category": "girls",
       "name": "Akane Tendo",
+      "image": "/images/characters/akane.png",
       "positions": {
         "s1": [null, null, 2, 1, 2, 5, 2, 1, 5, 4, 1],
         "s2": [null, null, 4, 1, 3, 8, 2, 5, 6, 9, 10],
@@ -187,6 +189,7 @@
       "id": "girls-ranma",
       "category": "girls",
       "name": "Ranma",
+      "image": "/images/characters/ranma_girl.png",
       "positions": {
         "s1": [null, null, 9, 5, 7, 11, 11, 8, 8, 5, 9],
         "s2": [null, null, 6, 5, 8, 13, 5, 14, 15, 15, null],
@@ -255,6 +258,7 @@
       "id": "ships-ranma-x-akane",
       "category": "ships",
       "name": "Ranma x Akane",
+      "images": ["/images/characters/ranma.png", "/images/characters/akane.png"],
       "positions": {
         "s1": [null, null, 2, 1, 4, 5, 3, 3, 2, 3, 2],
         "s2": [null, null, 1, 1, 1, 4, 2, 4, 3, 4, 4],
@@ -266,6 +270,7 @@
       "id": "ships-ranma-x-shampoo",
       "category": "ships",
       "name": "Ranma x Shampoo",
+      "image": "/images/characters/ranma.png",
       "positions": {
         "s1": [null, null, null, null, null, null, null, null, 10, 9, 14],
         "s2": [null, null, 3, 5, 12, 14, 17, 17, null, null, null],
@@ -277,6 +282,7 @@
       "id": "ships-ryoga-x-akane",
       "category": "ships",
       "name": "Ryoga x Akane",
+      "image": "/images/characters/akane.png",
       "positions": {
         "s1": [null, null, null, null, 20, 20, null, null, null, 19, null],
         "s2": [null, null, 16, 12, 13, 16, 19, 18, 15, 13, null],
@@ -288,6 +294,7 @@
       "id": "ships-ranma-x-ukyo",
       "category": "ships",
       "name": "Ranma x Ukyo",
+      "image": "/images/characters/ranma.png",
       "positions": {
         "s2": [null, null, null, null, null, null, null, 19, null, null, null],
         "s3": [null, null, null, null, null, null, null, null, null, null, null]
@@ -308,6 +315,7 @@
       "id": "ships-tatewaki-x-ranma",
       "category": "ships",
       "name": "Tatewaki x Ranma",
+      "image": "/images/characters/ranma.png",
       "positions": {
         "s2": [null, null, 18, null, null, null, null, null, null, null, null],
         "s3": [null, null, null, null, null, null, null, null, null, null, null]
@@ -318,6 +326,7 @@
       "id": "ships-ranma-x-kodachi",
       "category": "ships",
       "name": "Ranma x Kodachi",
+      "image": "/images/characters/ranma.png",
       "positions": {
         "s2": [null, null, 19, null, null, null, null, null, null, null, null],
         "s3": [null, null, null, 25, 14, 15, 20, null, null, null, null]

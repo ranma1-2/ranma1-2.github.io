@@ -126,6 +126,10 @@ Each season defines its `weeks`; each entry's `positions` array follows that
 order. Use positive integers for recorded ranks and `null` for missing values.
 Positions 1, 2 and 3 automatically receive gold, silver and bronze backgrounds.
 
+Optional entry icons use `image: "/images/characters/filename.png"` in the JSON.
+For multiple icons on a ship, use an `images` array of paths instead. Store the
+files in `public/images/characters/`; the same icons appear in every language.
+
 `categoryStartWeeks` defines when a category begins. Currently, anime rankings
 start in week 1, and character and couple rankings start in week 3. Earlier cells
 are shaded automatically and must not contain recorded ranks.

@@ -65,6 +65,12 @@ export function rankClass(rank) {
   return rank === 1 ? ' rank-gold' : rank === 2 ? ' rank-silver' : rank === 3 ? ' rank-bronze' : '';
 }
 
+function entryLabel(entry) {
+  const images = entry.images || (entry.image ? [entry.image] : []);
+  const icons = images.map(src => `<img class="trending-icon" src="${escape(src)}" alt="" width="24" height="24" loading="lazy">`).join('');
+  return `<span class="trending-entry-label">${icons}${escape(entry.name)}</span>`;
+}
+
 export function renderTrending(data, lang) {
   const t = messages[lang] || messages.en;
   const updated = data.updated ? `<p class="trending-legend">${escape(t.updated)}: <time datetime="${escape(data.updated)}">${escape(new Intl.DateTimeFormat(messages[lang] ? lang : 'en', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${data.updated}T00:00:00Z`)))}</time></p>` : '';
@@ -81,7 +87,7 @@ export function renderTrending(data, lang) {
     const incomplete = (season.incompleteWeeks || []).includes(week);
     return `<th scope="col" id="trending-${escape(season.id)}-week-${week}"${incomplete ? ` class="incomplete-week" aria-describedby="${escape(noteId(season, week))}"` : ''}><span class="sr-only">${t.season} ${season.number}, ${t.week} </span>${week}${incomplete ? ' *' : ''}</th>`;
   }).join('')).join('');
-  const rows = data.categories.map(category => `<tbody><tr class="trending-category category-${escape(category)}"><th colspan="${columns}" scope="rowgroup"><span class="trending-category-label">${escape(t.categories[category] || category)}</span></th></tr>${data.entries.filter(entry => entry.category === category).map(entry => `<tr class="trending-entry" id="trending-${escape(entry.id)}"><th scope="row">${escape(entry.name)}</th>${data.seasons.map(season => season.weeks.map((week, index) => {
+  const rows = data.categories.map(category => `<tbody><tr class="trending-category category-${escape(category)}"><th colspan="${columns}" scope="rowgroup"><span class="trending-category-label">${escape(t.categories[category] || category)}</span></th></tr>${data.entries.filter(entry => entry.category === category).map(entry => `<tr class="trending-entry" id="trending-${escape(entry.id)}"><th scope="row">${entryLabel(entry)}</th>${data.seasons.map(season => season.weeks.map((week, index) => {
     const rank = entry.positions[season.id]?.[index] ?? null;
     const matchingNotes = resultNotes.flatMap((note, noteIndex) => (note.entryIds || [note.entryId]).includes(entry.id) && note.seasonId === season.id && note.week === week ? [noteIndex] : []);
     const references = matchingNotes.map(noteIndex => `<sup><a href="#${resultNoteId(noteIndex)}" title="${escape(resultNoteText(resultNotes[noteIndex]))}">${noteIndex + 1}</a></sup>`).join('');
