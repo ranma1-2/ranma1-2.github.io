@@ -274,7 +274,10 @@
       "id": "ships-ranma-x-akane",
       "category": "ships",
       "name": "Ranma x Akane",
-      "images": ["/images/characters/ranma.png", "/images/characters/akane.png"],
+      "images": [
+        "/images/characters/ranma.png",
+        "/images/characters/akane.png"
+      ],
       "positions": {
         "s1": [null, null, 2, 1, 4, 5, 3, 3, 2, 3, 2],
         "s2": [null, null, 1, 1, 1, 4, 2, 4, 3, 4, 4],
@@ -286,7 +289,10 @@
       "id": "ships-ranma-x-shampoo",
       "category": "ships",
       "name": "Ranma x Shampoo",
-      "images": ["/images/characters/ranma.png", "/images/characters/shampoo.png"],
+      "images": [
+        "/images/characters/ranma.png",
+        "/images/characters/shampoo.png"
+      ],
       "positions": {
         "s1": [null, null, null, null, null, null, null, null, 10, 9, 14],
         "s2": [null, null, 3, 5, 12, 14, 17, 17, null, null, null],
@@ -298,7 +304,10 @@
       "id": "ships-ryoga-x-akane",
       "category": "ships",
       "name": "Ryoga x Akane",
-      "images": ["/images/characters/ryoga.png", "/images/characters/akane.png"],
+      "images": [
+        "/images/characters/ryoga.png",
+        "/images/characters/akane.png"
+      ],
       "positions": {
         "s1": [null, null, null, null, 20, 20, null, null, null, 19, null],
         "s2": [null, null, 16, 12, 13, 16, 19, 18, 15, 13, null],
@@ -310,7 +319,10 @@
       "id": "ships-ranma-x-ukyo",
       "category": "ships",
       "name": "Ranma x Ukyo",
-      "images": ["/images/characters/ranma.png", "/images/characters/ukyo.png"],
+      "images": [
+        "/images/characters/ranma.png",
+        "/images/characters/ukyo.png"
+      ],
       "positions": {
         "s2": [null, null, null, null, null, null, null, 19, null, null, null],
         "s3": [null, null, null, null, null, null, null, null, null, null, null]
@@ -321,7 +333,10 @@
       "id": "ships-tofu-x-kasumi",
       "category": "ships",
       "name": "Tofu x Kasumi",
-      "images": ["/images/characters/tofu.png", "/images/characters/kasumi.png"],
+      "images": [
+        "/images/characters/tofu.png",
+        "/images/characters/kasumi.png"
+      ],
       "positions": {
         "s1": [null, null, 17, 15, null, null, null, null, null, null, null],
         "s3": [null, null, null, null, null, null, null, null, null, null, null]
@@ -332,7 +347,10 @@
       "id": "ships-tatewaki-x-ranma",
       "category": "ships",
       "name": "Tatewaki x Ranma",
-      "images": ["/images/characters/tatewaki.png", "/images/characters/ranma.png"],
+      "images": [
+        "/images/characters/tatewaki.png",
+        "/images/characters/ranma_girl.png"
+      ],
       "positions": {
         "s2": [null, null, 18, null, null, null, null, null, null, null, null],
         "s3": [null, null, null, null, null, null, null, null, null, null, null]
@@ -343,7 +361,10 @@
       "id": "ships-ranma-x-kodachi",
       "category": "ships",
       "name": "Ranma x Kodachi",
-      "images": ["/images/characters/ranma.png", "/images/characters/kodachi.png"],
+      "images": [
+        "/images/characters/ranma.png",
+        "/images/characters/kodachi.png"
+      ],
       "positions": {
         "s2": [null, null, 19, null, null, null, null, null, null, null, null],
         "s3": [null, null, null, 25, 14, 15, 20, null, null, null, null]
