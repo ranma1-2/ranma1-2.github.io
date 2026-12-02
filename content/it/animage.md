@@ -19,3 +19,5 @@ Le fonti sono indicate per ogni riga: risultati del sito ufficiale conservati su
 Le mensili usano una classifica mista. Quando la fonte non distingue le due forme di Ranma, manteniamo una sola voce, senza ricostruire risultati maschili e femminili separati.
 
 La ricerca comprende anche i numeri da **ottobre 2024 in avanti**. Lo storico recente è incompleto. La Top 100 di febbraio 2025 è uno speciale di inizio anno, distinto dall’Anime Grand Prix.
+
+Alcune righe mensili parziali usano le posizioni del mese precedente riportate esplicitamente nel numero successivo. Queste righe indicano il numero consultato; i voti e gli altri personaggi restano da verificare.

@@ -19,3 +19,5 @@ Each row identifies its source: official results preserved on Wayback, magazine 
 Monthly rankings combine male and female characters. When the source does not distinguish Ranma's two forms, we keep one entry rather than reconstructing separate male and female results.
 
 Research also covers issues from **October 2024 onward**. The recent archive is incomplete. The February 2025 Top 100 is a New Year special, separate from the Anime Grand Prix.
+
+Some partial monthly rows use the previous-month positions explicitly printed in the following issue. These rows identify the issue consulted; vote totals and other characters remain unverified.

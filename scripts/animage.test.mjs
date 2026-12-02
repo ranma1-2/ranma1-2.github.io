@@ -136,12 +136,50 @@ test('recent scans preserve January 2025 and distinguish the New Year special fr
   const months = [...audit.recent.checked.map(i => i.month), ...audit.recent.unverifiedMonths];
   assert.equal(months.length, 27);
   assert.equal(new Set(months).size, 27);
-  assert.equal(audit.recent.checked.find(i => i.month === '2024-10').status, 'partial-no-ranma-observed');
+  assert.equal(audit.recent.checked.find(i => i.month === '2024-10').status, 'no-ranma-in-top-30');
   for (const lang of ['en', 'it']) {
     const html = renderAnimage(data, lang);
     assert.ok(html.includes('2024-10–2026-12'));
     assert.doesNotMatch(html, /\{total\}/);
   }
+});
+
+test('recent autumn and winter research preserves Ranma results without treating partial lists as absences', async () => {
+  const january = data.issues.find(issue => issue.id === 'animage-2026-01');
+  assert.deepEqual(january.results.ranma, { rank: 17, votes: 47 });
+  assert.equal(january.source.type, 'transcription');
+  const december = data.issues.find(issue => issue.id === 'animage-2026-12');
+  assert.deepEqual(december.results.ranma, { rank: 12, votes: 53 });
+  assert.equal(december.coverage, 'partial');
+  assert.equal(december.results.akane, undefined);
+  const audit = JSON.parse(await readFile(new URL('../data/animage-coverage.json', import.meta.url), 'utf8'));
+  assert.equal(audit.recent.checked.find(i => i.month === '2026-11').status, 'partial-no-ranma-observed');
+  assert.equal(data.recentCoverage.checkedMonths, audit.recent.checked.length);
+  assert.equal(data.recentCoverage.partialMonths, audit.recent.checked.filter(i => i.status.startsWith('partial')).length);
+  assert.equal(data.recentCoverage.unverifiedMonths, audit.recent.unverifiedMonths.length);
+});
+
+test('historical research preserves full scans and explicitly sourced previous-month ranks', () => {
+  const november = data.issues.find(issue => issue.id === 'animage-1989-11');
+  assert.deepEqual(november.results.ranma, { rank: 3, votes: 231 });
+  assert.deepEqual(november.results.akane, { rank: 16, votes: 86 });
+  assert.equal(november.coverage, 'complete');
+  const april = data.issues.find(issue => issue.id === 'animage-1990-04');
+  assert.deepEqual(april.results.ranma, { rank: 3 });
+  assert.deepEqual(april.results.akane, { rank: 16 });
+  assert.deepEqual(april.evidence, { type: 'previous-month', issueMonth: '1990-05' });
+  assert.equal(april.results.shampoo, undefined);
+  assert.equal(april.coverage, 'partial');
+  const changed = structuredClone(data);
+  const issue = changed.issues.find(issue => issue.id === april.id);
+  issue.evidence.issueMonth = '1990-06';
+  assert.throws(() => validateAnimage(changed), /previous-month ranking evidence/);
+  issue.evidence.issueMonth = '1990-05';
+  issue.results.ranma.votes = 148;
+  assert.throws(() => validateAnimage(changed), /vote totals/);
+  delete issue.results.ranma.votes;
+  issue.results.shampoo = null;
+  assert.throws(() => validateAnimage(changed), /absences/);
 });
 
 test('summary counts recorded monthly and annual results separately, excluding Top 100 specials', () => {

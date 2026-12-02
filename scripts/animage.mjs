@@ -48,6 +48,12 @@ export function validateAnimage(data) {
     issues.add(issue.id);
     if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(issue.month) || !['combined', 'boys', 'girls'].includes(issue.category)) throw new Error('Invalid Animage issue metadata');
     const annual = issue.pollType === 'grand-prix';
+    if (issue.evidence) {
+      const nextMonth = new Date(`${issue.month}-01T00:00:00Z`);
+      nextMonth.setUTCMonth(nextMonth.getUTCMonth() + 1);
+      if (issue.evidence.type !== 'previous-month' || issue.evidence.issueMonth !== nextMonth.toISOString().slice(0, 7) || issue.coverage !== 'partial' || annual) throw new Error('Invalid previous-month ranking evidence');
+      if (Object.values(issue.results).some(result => result === null || result.votes !== undefined)) throw new Error('Previous-month comparisons cannot establish absences or vote totals');
+    }
     if (issue.pollType !== undefined && !['monthly', 'grand-prix', 'top-100'].includes(issue.pollType)) throw new Error('Invalid Animage poll type');
     if (annual && (!Number.isInteger(issue.awardYear) || issue.awardYear < 1979)) throw new Error('Invalid Anime Grand Prix year');
     if ((!annual || issue.number !== undefined) && (!Number.isInteger(issue.number) || issue.number < 1) || !Number.isInteger(issue.publishedTop) || issue.publishedTop < 1) throw new Error('Invalid Animage issue number or ranking size');

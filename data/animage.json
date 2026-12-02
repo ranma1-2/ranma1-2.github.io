@@ -41,6 +41,35 @@
   ],
   "issues": [
     {
+      "id": "animage-1989-06",
+      "month": "1989-06",
+      "number": 132,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "partial",
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1989-07"
+      },
+      "source": {
+        "label": "Anim'Archive — Animage 1989-07 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/147811220973",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 20
+        },
+        "lum": {
+          "rank": 9
+        },
+        "kyoko": {
+          "rank": 2
+        }
+      }
+    },
+    {
       "id": "animage-1989-07",
       "month": "1989-07",
       "number": 133,
@@ -69,6 +98,35 @@
         "kyoko": {
           "rank": 5,
           "votes": 182
+        }
+      }
+    },
+    {
+      "id": "animage-1989-08",
+      "month": "1989-08",
+      "number": 134,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "partial",
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1989-09"
+      },
+      "source": {
+        "label": "Anim'Archive — Animage 1989-09 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/141264270978",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 2
+        },
+        "lum": {
+          "rank": 7
+        },
+        "kyoko": {
+          "rank": 9
         }
       }
     },
@@ -144,6 +202,41 @@
       }
     },
     {
+      "id": "animage-1989-11",
+      "month": "1989-11",
+      "number": 137,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Cyborg MSX — Animage November 1989 magazine scan",
+        "url": "https://note.com/cyborgmsx/n/n456a4f220721",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 3,
+          "votes": 231
+        },
+        "akane": {
+          "rank": 16,
+          "votes": 86
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 13,
+          "votes": 124
+        },
+        "kyoko": {
+          "rank": 8,
+          "votes": 162
+        }
+      }
+    },
+    {
       "id": "animage-1989-12",
       "month": "1989-12",
       "number": 138,
@@ -211,6 +304,38 @@
           "votes": 141
         },
         "kasumi": null
+      }
+    },
+    {
+      "id": "animage-1990-04",
+      "month": "1990-04",
+      "number": 142,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "partial",
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1990-05"
+      },
+      "source": {
+        "label": "Anim'Archive — Animage 1990-05 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/173160249023",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 3
+        },
+        "akane": {
+          "rank": 16
+        },
+        "lum": {
+          "rank": 10
+        },
+        "kyoko": {
+          "rank": 11
+        }
       }
     },
     {
@@ -439,6 +564,38 @@
           "votes": 112
         },
         "kasumi": null
+      }
+    },
+    {
+      "id": "animage-1990-11",
+      "month": "1990-11",
+      "number": 149,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "partial",
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1990-12"
+      },
+      "source": {
+        "label": "Anim'Archive — Animage 1990-12 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/165584787163",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 7
+        },
+        "akane": {
+          "rank": 16
+        },
+        "lum": {
+          "rank": 12
+        },
+        "kyoko": {
+          "rank": 15
+        }
       }
     },
     {
@@ -697,6 +854,38 @@
       }
     },
     {
+      "id": "animage-1992-04",
+      "month": "1992-04",
+      "number": 166,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "partial",
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1992-05"
+      },
+      "source": {
+        "label": "Anim'Archive — Animage 1992-05 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/189234704418",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 8
+        },
+        "akane": {
+          "rank": 12
+        },
+        "lum": {
+          "rank": 8
+        },
+        "kyoko": {
+          "rank": 13
+        }
+      }
+    },
+    {
       "id": "animage-1992-05",
       "month": "1992-05",
       "number": 167,
@@ -778,6 +967,35 @@
       }
     },
     {
+      "id": "animage-1992-06",
+      "month": "1992-06",
+      "number": 168,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "partial",
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1992-07"
+      },
+      "source": {
+        "label": "Anim'Archive — Animage 1992-07 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/172205770468",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 7
+        },
+        "akane": {
+          "rank": 13
+        },
+        "kyoko": {
+          "rank": 16
+        }
+      }
+    },
+    {
       "id": "animage-1992-07",
       "month": "1992-07",
       "number": 169,
@@ -844,6 +1062,38 @@
         "kyoko": {
           "rank": 17,
           "votes": 77
+        }
+      }
+    },
+    {
+      "id": "animage-1992-09",
+      "month": "1992-09",
+      "number": 171,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "partial",
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1992-10"
+      },
+      "source": {
+        "label": "Anim'Archive — Animage 1992-10 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/176916497258",
+        "type": "scan"
+      },
+      "results": {
+        "ranma": {
+          "rank": 13
+        },
+        "akane": {
+          "rank": 12
+        },
+        "lum": {
+          "rank": 19
+        },
+        "kyoko": {
+          "rank": 16
         }
       }
     },
@@ -1324,23 +1574,69 @@
         },
         "kyoko": null
       }
+    },
+    {
+      "id": "animage-2026-01",
+      "month": "2026-01",
+      "number": 571,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "pakugyu — Animage ranking transcription",
+        "url": "https://ameblo.jp/pakugyuneo/entry-12949645235.html",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 17,
+          "votes": 47
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null
+      }
+    },
+    {
+      "id": "animage-2026-12",
+      "month": "2026-12",
+      "number": 582,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "partial",
+      "source": {
+        "label": "pakugyu — Animage ranking transcription",
+        "url": "https://ameblo.jp/pakugyuneo/entry-12984140768.html",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 12,
+          "votes": 53
+        }
+      }
     }
   ],
   "coverage": {
     "from": "1989-01",
     "to": "1996-12",
     "complete": false,
-    "checkedMonths": 44,
-    "partialMonths": 0,
-    "unverifiedMonths": 52
+    "checkedMonths": 52,
+    "partialMonths": 7,
+    "unverifiedMonths": 44
   },
   "recentCoverage": {
     "from": "2024-10",
     "to": "2026-12",
     "complete": false,
     "totalMonths": 27,
-    "checkedMonths": 6,
-    "partialMonths": 1,
-    "unverifiedMonths": 21
+    "checkedMonths": 14,
+    "partialMonths": 2,
+    "unverifiedMonths": 13
   }
 }

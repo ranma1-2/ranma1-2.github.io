@@ -23,6 +23,19 @@
       "publishedTop": 20
     },
     {
+      "month": "1989-06",
+      "status": "partial-ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage 1989-07 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/147811220973",
+        "type": "scan"
+      },
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1989-07"
+      }
+    },
+    {
       "month": "1989-07",
       "status": "ranma-present",
       "source": {
@@ -31,6 +44,19 @@
         "type": "scan"
       },
       "publishedTop": 20
+    },
+    {
+      "month": "1989-08",
+      "status": "partial-ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage 1989-09 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/141264270978",
+        "type": "scan"
+      },
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1989-09"
+      }
     },
     {
       "month": "1989-09",
@@ -53,6 +79,15 @@
       "publishedTop": 20
     },
     {
+      "month": "1989-11",
+      "status": "ranma-present",
+      "source": {
+        "label": "Cyborg MSX — Animage November 1989 magazine scan",
+        "url": "https://note.com/cyborgmsx/n/n456a4f220721",
+        "type": "scan"
+      }
+    },
+    {
       "month": "1989-12",
       "status": "ranma-present",
       "source": {
@@ -69,6 +104,19 @@
         "label": "Animage — official results (1990-03)",
         "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199003.html",
         "type": "official"
+      }
+    },
+    {
+      "month": "1990-04",
+      "status": "partial-ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage 1990-05 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/173160249023",
+        "type": "scan"
+      },
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1990-05"
       }
     },
     {
@@ -117,6 +165,19 @@
         "label": "Animage — official results (1990-09)",
         "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199009.html",
         "type": "official"
+      }
+    },
+    {
+      "month": "1990-11",
+      "status": "partial-ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage 1990-12 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/165584787163",
+        "type": "scan"
+      },
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1990-12"
       }
     },
     {
@@ -176,6 +237,19 @@
       }
     },
     {
+      "month": "1992-04",
+      "status": "partial-ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage 1992-05 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/189234704418",
+        "type": "scan"
+      },
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1992-05"
+      }
+    },
+    {
       "month": "1992-05",
       "status": "ranma-present",
       "source": {
@@ -184,6 +258,19 @@
         "type": "scan"
       },
       "publishedTop": 20
+    },
+    {
+      "month": "1992-06",
+      "status": "partial-ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage 1992-07 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/172205770468",
+        "type": "scan"
+      },
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1992-07"
+      }
     },
     {
       "month": "1992-07",
@@ -204,6 +291,19 @@
         "type": "scan"
       },
       "publishedTop": 20
+    },
+    {
+      "month": "1992-09",
+      "status": "partial-ranma-present",
+      "source": {
+        "label": "Anim'Archive — Animage 1992-10 (previous-month positions)",
+        "url": "https://animarchive.tumblr.com/post/176916497258",
+        "type": "scan"
+      },
+      "evidence": {
+        "type": "previous-month",
+        "issueMonth": "1992-10"
+      }
     },
     {
       "month": "1992-10",
@@ -430,14 +530,9 @@
     "1989-01",
     "1989-02",
     "1989-03",
-    "1989-06",
-    "1989-08",
-    "1989-11",
     "1990-01",
     "1990-02",
-    "1990-04",
     "1990-10",
-    "1990-11",
     "1991-01",
     "1991-03",
     "1991-04",
@@ -448,9 +543,6 @@
     "1991-12",
     "1992-01",
     "1992-02",
-    "1992-04",
-    "1992-06",
-    "1992-09",
     "1993-02",
     "1993-03",
     "1993-05",
@@ -494,6 +586,17 @@
     {
       "url": "https://animarchive.tumblr.com/tagged/animage-ranking",
       "reason": "The public 'animage ranking' tag contains 31 issue posts within 1989–1996. Verified scans are linked per issue; this tag is not a complete run of the magazine."
+    },
+    {
+      "checkedOn": "2026-12-02",
+      "from": "1989-01",
+      "to": "1992-12",
+      "reason": "Japanese searches by year and missing cover month recovered November 1989. Previous-month positions printed in identified subsequent issues document seven further partial months; their vote totals and unmentioned characters remain unverified."
+    },
+    {
+      "month": "1990-10",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q11140458211",
+      "reason": "A reader identifies the October 1990 issue and lists Ranma fourth in its Top 10. Kept as a research lead pending a scan or independent corroboration; not imported as a verified result."
     }
   ],
   "recent": {
@@ -502,21 +605,31 @@
     "checked": [
       {
         "month": "2024-10",
-        "status": "partial-no-ranma-observed",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
         "source": {
-          "label": "pochqmqri — October 2024 cropped scan",
-          "url": "https://pochqmqri.tumblr.com/post/761828511360122880",
+          "label": "pakugyu — Animage magazine scan",
+          "url": "https://ameblo.jp/pakugyuneo/entry-12867064138.html",
           "type": "scan"
-        },
-        "reason": "Only positions 8–30 are visible; positions 1–7 have not been verified."
+        }
       },
       {
         "month": "2024-11",
         "status": "no-ranma-in-top-30",
         "publishedTop": 30,
         "source": {
-          "label": "pochqmqri — Animage magazine scans",
-          "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
+          "label": "pakugyu — Animage magazine scan",
+          "url": "https://ameblo.jp/pakugyuneo/entry-12870754538.html",
+          "type": "scan"
+        }
+      },
+      {
+        "month": "2024-12",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "pakugyu — Animage magazine scan",
+          "url": "https://ameblo.jp/pakugyuneo/entry-12874408833.html",
           "type": "scan"
         }
       },
@@ -551,6 +664,46 @@
         }
       },
       {
+        "month": "2025-10",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "pakugyu — Animage ranking transcription",
+          "url": "https://ameblo.jp/pakugyuneo/entry-12929118444.html",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2025-11",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "pakugyu — Animage ranking transcription",
+          "url": "https://ameblo.jp/pakugyuneo/entry-12937638140.html",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2025-12",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "pakugyu — Animage ranking transcription",
+          "url": "https://ameblo.jp/pakugyuneo/entry-12944574707.html",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2026-01",
+        "status": "ranma-present",
+        "publishedTop": 30,
+        "source": {
+          "label": "pakugyu — Animage ranking transcription",
+          "url": "https://ameblo.jp/pakugyuneo/entry-12949645235.html",
+          "type": "transcription"
+        }
+      },
+      {
         "month": "2026-05",
         "status": "no-ranma-in-top-30",
         "publishedTop": 30,
@@ -559,6 +712,38 @@
           "url": "https://pochqmqri.tumblr.com/post/813840914892177408",
           "type": "scan"
         }
+      },
+      {
+        "month": "2026-10",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "pakugyu — Animage ranking transcription",
+          "url": "https://ameblo.jp/pakugyuneo/entry-12978342813.html",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2026-11",
+        "status": "partial-no-ranma-observed",
+        "publishedTop": 30,
+        "source": {
+          "label": "pakugyu — Animage ranking transcription",
+          "url": "https://ameblo.jp/pakugyuneo/entry-12981101933.html",
+          "type": "transcription"
+        },
+        "reason": "The author publishes selected results only; unmentioned characters remain unverified."
+      },
+      {
+        "month": "2026-12",
+        "status": "partial-ranma-present",
+        "publishedTop": 30,
+        "source": {
+          "label": "pakugyu — Animage ranking transcription",
+          "url": "https://ameblo.jp/pakugyuneo/entry-12984140768.html",
+          "type": "transcription"
+        },
+        "reason": "The author publishes selected results only; unmentioned characters remain unverified."
       }
     ],
     "specials": [
@@ -577,27 +762,36 @@
       "A ranking of Akane Kurokawa from Oshi no Ko is not a result for Akane Tendo."
     ],
     "unverifiedMonths": [
-      "2024-12",
       "2025-02",
       "2025-03",
       "2025-04",
       "2025-07",
       "2025-08",
       "2025-09",
-      "2025-10",
-      "2025-11",
-      "2025-12",
-      "2026-01",
       "2026-02",
       "2026-03",
       "2026-04",
       "2026-06",
       "2026-07",
       "2026-08",
-      "2026-09",
-      "2026-10",
-      "2026-11",
-      "2026-12"
+      "2026-09"
+    ],
+    "researchNotes": [
+      {
+        "checkedOn": "2026-12-02",
+        "priorityMonths": [
+          10,
+          11,
+          12,
+          1
+        ],
+        "years": [
+          2024,
+          2025,
+          2026
+        ],
+        "reason": "Targeted Japanese searches by cover month, followed by the publication-day archive of pakugyu. Cover months differ from release months: January 2026 was released in December 2025. November and December 2026 transcriptions are partial."
+      }
     ]
   }
 }
