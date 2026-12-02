@@ -29,6 +29,18 @@
       "noteOnly": true
     },
     {
+      "id": "nabiki",
+      "name": "Nabiki Tendo",
+      "image": "/images/characters/nabiki.png",
+      "noteOnly": true
+    },
+    {
+      "id": "ukyo",
+      "name": "Ukyo Kuonji",
+      "image": "/images/characters/ukyo.png",
+      "noteOnly": true
+    },
+    {
       "id": "lum",
       "name": "Lum",
       "series": "Urusei Yatsura"
@@ -47,26 +59,31 @@
       "pollType": "monthly",
       "category": "combined",
       "publishedTop": 20,
-      "coverage": "partial",
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1989-07"
-      },
+      "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage 1989-07 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/147811220973",
-        "type": "scan"
+        "label": "Chikimato — Animage 1989-06",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
-          "rank": 20
+          "rank": 20,
+          "votes": 56
         },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
         "lum": {
-          "rank": 9
+          "rank": 9,
+          "votes": 172
         },
         "kyoko": {
-          "rank": 2
-        }
+          "rank": 2,
+          "votes": 231
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -78,9 +95,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1989-07)",
-        "url": "https://animarchive.tumblr.com/post/147811220973",
-        "type": "scan"
+        "label": "Chikimato — Animage 1989-07",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -98,7 +115,9 @@
         "kyoko": {
           "rank": 5,
           "votes": 182
-        }
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -108,26 +127,31 @@
       "pollType": "monthly",
       "category": "combined",
       "publishedTop": 20,
-      "coverage": "partial",
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1989-09"
-      },
+      "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage 1989-09 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/141264270978",
-        "type": "scan"
+        "label": "Chikimato — Animage 1989-08",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
-          "rank": 2
+          "rank": 2,
+          "votes": 312
         },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
         "lum": {
-          "rank": 7
+          "rank": 7,
+          "votes": 147
         },
         "kyoko": {
-          "rank": 9
-        }
+          "rank": 9,
+          "votes": 132
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -139,9 +163,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1989-09)",
-        "url": "https://animarchive.tumblr.com/post/141264270978",
-        "type": "scan"
+        "label": "Chikimato — Animage 1989-09",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -159,15 +183,10 @@
         "kyoko": {
           "rank": 7,
           "votes": 159
-        }
-      },
-      "additionalSources": [
-        {
-          "label": "Animage — official results (1989-09)",
-          "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_198909.html",
-          "type": "official"
-        }
-      ]
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
     },
     {
       "id": "animage-1989-10",
@@ -178,9 +197,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1989-10)",
-        "url": "https://animarchive.tumblr.com/post/112879838748",
-        "type": "scan"
+        "label": "Chikimato — Animage 1989-10",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -198,7 +217,9 @@
         "kyoko": {
           "rank": 12,
           "votes": 135
-        }
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -210,9 +231,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Cyborg MSX — Animage November 1989 magazine scan",
-        "url": "https://note.com/cyborgmsx/n/n456a4f220721",
-        "type": "scan"
+        "label": "Chikimato — Animage 1989-11",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -233,7 +254,9 @@
         "kyoko": {
           "rank": 8,
           "votes": 162
-        }
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -245,9 +268,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1989-12)",
-        "url": "https://animarchive.tumblr.com/post/131024951008",
-        "type": "scan"
+        "label": "Chikimato — Animage 1989-12",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -268,7 +291,92 @@
         "kyoko": {
           "rank": 9,
           "votes": 161
-        }
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1990-01",
+      "month": "1990-01",
+      "number": 139,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1990-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 4,
+          "votes": 211
+        },
+        "akane": {
+          "rank": 20,
+          "votes": 57
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 18,
+          "votes": 74
+        },
+        "kyoko": {
+          "rank": 9,
+          "votes": 154
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1990-02",
+      "month": "1990-02",
+      "number": 140,
+      "pollType": "top-100",
+      "category": "combined",
+      "publishedTop": 100,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1990-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/1990.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 4,
+          "votes": 208
+        },
+        "akane": {
+          "rank": 19,
+          "votes": 59
+        },
+        "ryoga": {
+          "rank": 33,
+          "votes": 37
+        },
+        "shampoo": {
+          "rank": 22,
+          "votes": 50
+        },
+        "kasumi": null,
+        "lum": {
+          "rank": 20,
+          "votes": 58
+        },
+        "kyoko": {
+          "rank": 11,
+          "votes": 123
+        },
+        "nabiki": {
+          "rank": 70,
+          "votes": 13
+        },
+        "ukyo": null
       }
     },
     {
@@ -280,9 +388,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Animage — official results (1990-03)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199003.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1990-03",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -303,7 +411,9 @@
           "rank": 10,
           "votes": 141
         },
-        "kasumi": null
+        "kasumi": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -313,29 +423,34 @@
       "pollType": "monthly",
       "category": "combined",
       "publishedTop": 20,
-      "coverage": "partial",
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1990-05"
-      },
+      "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage 1990-05 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/173160249023",
-        "type": "scan"
+        "label": "Chikimato — Animage 1990-04",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
-          "rank": 3
+          "rank": 3,
+          "votes": 197
         },
         "akane": {
-          "rank": 16
+          "rank": 16,
+          "votes": 86
         },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
         "lum": {
-          "rank": 10
+          "rank": 10,
+          "votes": 136
         },
         "kyoko": {
-          "rank": 11
-        }
+          "rank": 11,
+          "votes": 124
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -347,9 +462,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1990-05)",
-        "url": "https://animarchive.tumblr.com/post/173160249023",
-        "type": "scan"
+        "label": "Chikimato — Animage 1990-05",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -370,7 +485,9 @@
         "kyoko": {
           "rank": 10,
           "votes": 103
-        }
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -394,7 +511,9 @@
         "shampoo": null,
         "lum": null,
         "kyoko": null,
-        "kasumi": null
+        "kasumi": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -418,7 +537,9 @@
         "shampoo": null,
         "lum": null,
         "kyoko": null,
-        "kasumi": null
+        "kasumi": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -430,9 +551,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1990-06)",
-        "url": "https://animarchive.tumblr.com/post/161172459578",
-        "type": "scan"
+        "label": "Chikimato — Animage 1990-06",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -453,7 +574,9 @@
         "kyoko": {
           "rank": 12,
           "votes": 104
-        }
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -465,9 +588,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1990-07)",
-        "url": "https://animarchive.tumblr.com/post/142801678373",
-        "type": "scan"
+        "label": "Chikimato — Animage 1990-07",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -488,15 +611,10 @@
         "kyoko": {
           "rank": 11,
           "votes": 112
-        }
-      },
-      "additionalSources": [
-        {
-          "label": "Anime Magazine Archive — Animage #145 (July 1990), verified Top 10 only",
-          "url": "https://animagarchive.com/animage-july-1990/",
-          "type": "transcription"
-        }
-      ]
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
     },
     {
       "id": "animage-1990-08",
@@ -505,8 +623,8 @@
       "category": "combined",
       "publishedTop": 20,
       "source": {
-        "label": "Anime Magazine Archive — Animage #146 (August 1990)",
-        "url": "https://animagarchive.com/animage-august-1990/",
+        "label": "Chikimato — Animage 1990-08",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
         "type": "transcription"
       },
       "results": {
@@ -528,8 +646,11 @@
           "rank": 12,
           "votes": 95
         },
-        "kasumi": null
-      }
+        "kasumi": null,
+        "nabiki": null,
+        "ukyo": null
+      },
+      "coverage": "complete"
     },
     {
       "id": "animage-1990-09",
@@ -540,9 +661,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Animage — official results (1990-09)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199009.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1990-09",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -563,7 +684,46 @@
           "rank": 12,
           "votes": 112
         },
-        "kasumi": null
+        "kasumi": null,
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1990-10",
+      "month": "1990-10",
+      "number": 148,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1990-10",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 4,
+          "votes": 191
+        },
+        "akane": {
+          "rank": 16,
+          "votes": 62
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 15,
+          "votes": 71
+        },
+        "kyoko": {
+          "rank": 17,
+          "votes": 60
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -573,29 +733,34 @@
       "pollType": "monthly",
       "category": "combined",
       "publishedTop": 20,
-      "coverage": "partial",
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1990-12"
-      },
+      "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage 1990-12 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/165584787163",
-        "type": "scan"
+        "label": "Chikimato — Animage 1990-11",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
-          "rank": 7
+          "rank": 7,
+          "votes": 113
         },
         "akane": {
-          "rank": 16
+          "rank": 20,
+          "votes": 66
         },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
         "lum": {
-          "rank": 12
+          "rank": 12,
+          "votes": 97
         },
         "kyoko": {
-          "rank": 15
-        }
+          "rank": 9,
+          "votes": 104
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -607,9 +772,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1990-12)",
-        "url": "https://animarchive.tumblr.com/post/165584787163",
-        "type": "scan"
+        "label": "Chikimato — Animage 1990-12",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -630,21 +795,60 @@
         "kyoko": {
           "rank": 12,
           "votes": 73
-        }
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1991-01",
+      "month": "1991-01",
+      "number": 151,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1991-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 3,
+          "votes": 164
+        },
+        "akane": {
+          "rank": 14,
+          "votes": 69
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 12,
+          "votes": 75
+        },
+        "kyoko": {
+          "rank": 16,
+          "votes": 54
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
       "id": "animage-1991-02",
       "month": "1991-02",
       "number": 152,
-      "pollType": "monthly",
+      "pollType": "top-100",
       "category": "combined",
-      "publishedTop": 20,
+      "publishedTop": 100,
       "coverage": "complete",
       "source": {
-        "label": "Animage — official results (1991-02)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199102.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1991-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/1991.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -655,8 +859,18 @@
           "rank": 14,
           "votes": 119
         },
-        "ryoga": null,
-        "shampoo": null,
+        "ryoga": {
+          "rank": 59,
+          "votes": 13
+        },
+        "shampoo": {
+          "rank": 21,
+          "votes": 81
+        },
+        "kasumi": {
+          "rank": 52,
+          "votes": 15
+        },
         "lum": {
           "rank": 12,
           "votes": 134
@@ -665,7 +879,85 @@
           "rank": 17,
           "votes": 101
         },
-        "kasumi": null
+        "nabiki": {
+          "rank": 59,
+          "votes": 13
+        },
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1991-03",
+      "month": "1991-03",
+      "number": 153,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1991-03",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 3,
+          "votes": 287
+        },
+        "akane": {
+          "rank": 14,
+          "votes": 121
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 17,
+          "votes": 94
+        },
+        "kyoko": {
+          "rank": 13,
+          "votes": 143
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1991-04",
+      "month": "1991-04",
+      "number": 154,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1991-04",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 12,
+          "votes": 67
+        },
+        "akane": {
+          "rank": 5,
+          "votes": 159
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 12,
+          "votes": 67
+        },
+        "kyoko": {
+          "rank": 17,
+          "votes": 42
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -677,9 +969,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Animage — official results (1991-05)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199105.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1991-05",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -700,8 +992,17 @@
           "rank": 17,
           "votes": 59
         },
-        "kasumi": null
-      }
+        "kasumi": null,
+        "nabiki": null,
+        "ukyo": null
+      },
+      "additionalSources": [
+        {
+          "label": "Animage — official results (1991-05)",
+          "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199105.html",
+          "type": "official"
+        }
+      ]
     },
     {
       "id": "animage-grand-prix-1990-boys",
@@ -723,7 +1024,9 @@
         "ryoga": null,
         "shampoo": null,
         "lum": null,
-        "kyoko": null
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -748,7 +1051,9 @@
         "ryoga": null,
         "shampoo": null,
         "lum": null,
-        "kyoko": null
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -760,9 +1065,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Animage — official results (1991-06)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199106.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1991-06",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -780,7 +1085,9 @@
           "rank": 14,
           "votes": 79
         },
-        "kasumi": null
+        "kasumi": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -792,9 +1099,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1991-07)",
-        "url": "https://animarchive.tumblr.com/post/157361211033",
-        "type": "scan"
+        "label": "Chikimato — Animage 1991-07",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -815,6 +1122,273 @@
         "kyoko": {
           "rank": 20,
           "votes": 34
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1991-08",
+      "month": "1991-08",
+      "number": 158,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1991-08",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 9,
+          "votes": 115
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": {
+          "rank": 14,
+          "votes": 67
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1991-09",
+      "month": "1991-09",
+      "number": 159,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1991-09",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 7,
+          "votes": 162
+        },
+        "akane": {
+          "rank": 18,
+          "votes": 68
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 10,
+          "votes": 120
+        },
+        "kyoko": {
+          "rank": 17,
+          "votes": 70
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1991-10",
+      "month": "1991-10",
+      "number": 160,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1991-10",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 5,
+          "votes": 173
+        },
+        "akane": {
+          "rank": 15,
+          "votes": 75
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 7,
+          "votes": 145
+        },
+        "kyoko": {
+          "rank": 17,
+          "votes": 63
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1991-11",
+      "month": "1991-11",
+      "number": 161,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1991-11",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 3,
+          "votes": 312
+        },
+        "akane": {
+          "rank": 9,
+          "votes": 167
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 4,
+          "votes": 278
+        },
+        "kyoko": {
+          "rank": 19,
+          "votes": 69
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1991-12",
+      "month": "1991-12",
+      "number": 162,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1991-12",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 3,
+          "votes": 307
+        },
+        "akane": {
+          "rank": 9,
+          "votes": 124
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 4,
+          "votes": 273
+        },
+        "kyoko": {
+          "rank": 14,
+          "votes": 94
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1992-01",
+      "month": "1992-01",
+      "number": 163,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 20,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1992-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 7,
+          "votes": 148
+        },
+        "akane": {
+          "rank": 12,
+          "votes": 92
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 6,
+          "votes": 153
+        },
+        "kyoko": {
+          "rank": 15,
+          "votes": 72
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1992-02",
+      "month": "1992-02",
+      "number": 164,
+      "pollType": "top-100",
+      "category": "combined",
+      "publishedTop": 100,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1992-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/1992.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 3,
+          "votes": 257
+        },
+        "akane": {
+          "rank": 12,
+          "votes": 95
+        },
+        "ryoga": {
+          "rank": 82,
+          "votes": 8
+        },
+        "shampoo": {
+          "rank": 28,
+          "votes": 56
+        },
+        "kasumi": {
+          "rank": 36,
+          "votes": 45
+        },
+        "lum": {
+          "rank": 6,
+          "votes": 176
+        },
+        "kyoko": {
+          "rank": 15,
+          "votes": 88
+        },
+        "nabiki": null,
+        "ukyo": {
+          "rank": 64,
+          "votes": 19
         }
       }
     },
@@ -827,9 +1401,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Animage — official results (1992-03)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199203.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1992-03",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -850,7 +1424,9 @@
           "rank": 17,
           "votes": 55
         },
-        "kasumi": null
+        "kasumi": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -860,29 +1436,34 @@
       "pollType": "monthly",
       "category": "combined",
       "publishedTop": 20,
-      "coverage": "partial",
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1992-05"
-      },
+      "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage 1992-05 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/189234704418",
-        "type": "scan"
+        "label": "Chikimato — Animage 1992-04",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
-          "rank": 8
+          "rank": 8,
+          "votes": 178
         },
         "akane": {
-          "rank": 12
+          "rank": 12,
+          "votes": 107
         },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
         "lum": {
-          "rank": 8
+          "rank": 9,
+          "votes": 132
         },
         "kyoko": {
-          "rank": 13
-        }
+          "rank": 13,
+          "votes": 98
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -894,9 +1475,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1992-05)",
-        "url": "https://animarchive.tumblr.com/post/189234704418",
-        "type": "scan"
+        "label": "Chikimato — Animage 1992-05",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -912,13 +1493,22 @@
         "kasumi": null,
         "lum": {
           "rank": 10,
-          "votes": 126
+          "votes": 108
         },
         "kyoko": {
           "rank": 11,
           "votes": 116
+        },
+        "nabiki": null,
+        "ukyo": null
+      },
+      "additionalSources": [
+        {
+          "label": "Anim'Archive — Animage (1992-05)",
+          "url": "https://animarchive.tumblr.com/post/189234704418",
+          "type": "scan"
         }
-      }
+      ]
     },
     {
       "id": "animage-grand-prix-1991-boys",
@@ -940,7 +1530,9 @@
         "ryoga": null,
         "shampoo": null,
         "lum": null,
-        "kyoko": null
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -963,7 +1555,9 @@
         "ryoga": null,
         "shampoo": null,
         "lum": null,
-        "kyoko": null
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -973,26 +1567,34 @@
       "pollType": "monthly",
       "category": "combined",
       "publishedTop": 20,
-      "coverage": "partial",
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1992-07"
-      },
+      "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage 1992-07 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/172205770468",
-        "type": "scan"
+        "label": "Chikimato — Animage 1992-06",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
-          "rank": 7
+          "rank": 7,
+          "votes": 219
         },
         "akane": {
-          "rank": 13
+          "rank": 13,
+          "votes": 91
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": {
+          "rank": 18,
+          "votes": 57
         },
         "kyoko": {
-          "rank": 16
-        }
+          "rank": 16,
+          "votes": 68
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1004,9 +1606,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1992-07)",
-        "url": "https://animarchive.tumblr.com/post/172205770468",
-        "type": "scan"
+        "label": "Chikimato — Animage 1992-07",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -1027,7 +1629,9 @@
         "kyoko": {
           "rank": 20,
           "votes": 54
-        }
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1039,9 +1643,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1992-08)",
-        "url": "https://animarchive.tumblr.com/post/149515479383",
-        "type": "scan"
+        "label": "Chikimato — Animage 1992-08",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -1062,7 +1666,9 @@
         "kyoko": {
           "rank": 17,
           "votes": 77
-        }
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1072,29 +1678,34 @@
       "pollType": "monthly",
       "category": "combined",
       "publishedTop": 20,
-      "coverage": "partial",
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1992-10"
-      },
+      "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage 1992-10 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/176916497258",
-        "type": "scan"
+        "label": "Chikimato — Animage 1992-09",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
-          "rank": 13
+          "rank": 13,
+          "votes": 97
         },
         "akane": {
-          "rank": 12
+          "rank": 12,
+          "votes": 102
         },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
         "lum": {
-          "rank": 19
+          "rank": 19,
+          "votes": 59
         },
         "kyoko": {
-          "rank": 16
-        }
+          "rank": 16,
+          "votes": 81
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1106,9 +1717,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1992-10)",
-        "url": "https://animarchive.tumblr.com/post/176916497258",
-        "type": "scan"
+        "label": "Chikimato — Animage 1992-10",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -1129,7 +1740,9 @@
         "kyoko": {
           "rank": 18,
           "votes": 61
-        }
+        },
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1141,9 +1754,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Animage — official results (1992-11)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199211.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1992-11",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -1158,16 +1771,10 @@
         "shampoo": null,
         "lum": null,
         "kyoko": null,
-        "kasumi": null
-      },
-      "additionalSources": [
-        {
-          "label": "Animage 1992-11 — Yadamon Digital Archive",
-          "url": "https://yadamon-archive.jpn.org/img/ZIN10.webp",
-          "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
-          "type": "scan"
-        }
-      ]
+        "kasumi": null,
+        "nabiki": null,
+        "ukyo": null
+      }
     },
     {
       "id": "animage-1992-12",
@@ -1178,9 +1785,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Animage — official results (1992-12)",
-        "url": "https://web.archive.org/web/20100917201105/http://animage.jp/old/chara/chara_199212.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1992-12",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -1195,16 +1802,10 @@
         "shampoo": null,
         "lum": null,
         "kyoko": null,
-        "kasumi": null
-      },
-      "additionalSources": [
-        {
-          "label": "Animage 1992-12 — Yadamon Digital Archive",
-          "url": "https://yadamon-archive.jpn.org/img/ZIN14.webp",
-          "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
-          "type": "scan"
-        }
-      ]
+        "kasumi": null,
+        "nabiki": null,
+        "ukyo": null
+      }
     },
     {
       "id": "animage-1993-01",
@@ -1215,10 +1816,9 @@
       "publishedTop": 20,
       "coverage": "complete",
       "source": {
-        "label": "Animage 1993-01 — Yadamon Digital Archive",
-        "url": "https://yadamon-archive.jpn.org/img/ZIN19.webp",
-        "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
-        "type": "scan"
+        "label": "Chikimato — Animage 1993-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -1227,13 +1827,15 @@
         },
         "akane": {
           "rank": 19,
-          "votes": 60
+          "votes": 62
         },
         "ryoga": null,
         "shampoo": null,
         "lum": null,
         "kyoko": null,
-        "kasumi": null
+        "kasumi": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1245,9 +1847,9 @@
       "publishedTop": 100,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1993-02)",
-        "url": "https://animarchive.tumblr.com/post/188300468823",
-        "type": "scan"
+        "label": "Chikimato — Animage 1993-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/1993.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -1277,16 +1879,72 @@
         "kyoko": {
           "rank": 24,
           "votes": 59
-        }
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1993-03",
+      "month": "1993-03",
+      "number": 177,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1993-03",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
       },
-      "additionalSources": [
-        {
-          "label": "Animage 1993-02 — Yadamon Digital Archive",
-          "url": "https://yadamon-archive.jpn.org/img/ZIN22.webp",
-          "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
-          "type": "scan"
-        }
-      ]
+      "results": {
+        "ranma": {
+          "rank": 11,
+          "votes": 104
+        },
+        "akane": {
+          "rank": 18,
+          "votes": 63
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1993-04",
+      "month": "1993-04",
+      "number": 178,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1993-04",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 23,
+          "votes": 55
+        },
+        "akane": {
+          "rank": 27,
+          "votes": 49
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
+      }
     },
     {
       "id": "animage-1993-05",
@@ -1295,21 +1953,36 @@
       "pollType": "monthly",
       "category": "combined",
       "publishedTop": 30,
-      "coverage": "partial",
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1993-06"
-      },
+      "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage 1993-06 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/183868982143",
-        "type": "scan"
+        "label": "Chikimato — Animage 1993-05",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
-          "rank": 26
+          "rank": 26,
+          "votes": 48
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": {
+          "rank": 29,
+          "votes": 41
+        },
+        "nabiki": null,
+        "ukyo": null
+      },
+      "additionalSources": [
+        {
+          "label": "Chikimato — Animage 1993-05 (continued)",
+          "url": "http://www.chikimato.net/maniacs/charabes/1993-2.htm",
+          "type": "transcription"
         }
-      }
+      ]
     },
     {
       "id": "animage-grand-prix-1992-boys",
@@ -1332,7 +2005,33 @@
         "shampoo": null,
         "lum": null,
         "kyoko": null,
-        "kasumi": null
+        "kasumi": null,
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-grand-prix-1992-girls",
+      "month": "1993-05",
+      "pollType": "grand-prix",
+      "awardYear": 1992,
+      "category": "girls",
+      "publishedTop": 5,
+      "source": {
+        "label": "Rumic World — Anime Grand Prix 1992 (female Top 5)",
+        "url": "https://www.furinkan.com/features/articles/charactersfemale.html",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": null,
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1344,25 +2043,79 @@
       "publishedTop": 30,
       "coverage": "complete",
       "source": {
-        "label": "Animage 1993-06 — Yadamon Digital Archive",
-        "url": "https://yadamon-archive.jpn.org/img/ZIN32.webp",
-        "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
-        "type": "scan"
+        "label": "Chikimato — Animage 1993-06",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
           "rank": 18,
           "votes": 65
         },
-        "akane": {
-          "rank": 24,
-          "votes": 51
-        },
+        "akane": null,
         "ryoga": null,
         "shampoo": null,
         "lum": null,
         "kyoko": null,
-        "kasumi": null
+        "kasumi": null,
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1993-07",
+      "month": "1993-07",
+      "number": 181,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1993-07",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 17,
+          "votes": 81
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1993-08",
+      "month": "1993-08",
+      "number": 182,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1993-08",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 24,
+          "votes": 53
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1374,9 +2127,9 @@
       "publishedTop": 30,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1993-09)",
-        "url": "https://animarchive.tumblr.com/post/626622251939364865",
-        "type": "scan"
+        "label": "Chikimato — Animage 1993-09",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -1388,16 +2141,10 @@
         "shampoo": null,
         "kasumi": null,
         "lum": null,
-        "kyoko": null
-      },
-      "additionalSources": [
-        {
-          "label": "Animage 1993-09 — Yadamon Digital Archive",
-          "url": "https://yadamon-archive.jpn.org/img/ZIN35.webp",
-          "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
-          "type": "scan"
-        }
-      ]
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
+      }
     },
     {
       "id": "animage-1993-10",
@@ -1406,20 +2153,25 @@
       "pollType": "monthly",
       "category": "combined",
       "publishedTop": 30,
-      "coverage": "partial",
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1993-11"
-      },
+      "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage 1993-11 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/631692476303998976",
-        "type": "scan"
+        "label": "Chikimato — Animage 1993-10",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
-          "rank": 21
-        }
+          "rank": 21,
+          "votes": 54
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1431,10 +2183,9 @@
       "publishedTop": 30,
       "coverage": "complete",
       "source": {
-        "label": "Animage 1993-11 — Yadamon Digital Archive",
-        "url": "https://yadamon-archive.jpn.org/img/ZIN39.webp",
-        "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
-        "type": "scan"
+        "label": "Chikimato — Animage 1993-11",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -1446,15 +2197,10 @@
         "shampoo": null,
         "lum": null,
         "kyoko": null,
-        "kasumi": null
-      },
-      "additionalSources": [
-        {
-          "label": "Animage — official results (1993-11)",
-          "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199311.html",
-          "type": "official"
-        }
-      ]
+        "kasumi": null,
+        "nabiki": null,
+        "ukyo": null
+      }
     },
     {
       "id": "animage-1993-12",
@@ -1465,24 +2211,23 @@
       "publishedTop": 30,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1993-12)",
-        "url": "https://animarchive.tumblr.com/post/159943114983",
-        "type": "scan"
+        "label": "Chikimato — Animage 1993-12",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
           "rank": 20,
           "votes": 78
         },
-        "akane": {
-          "rank": 29,
-          "votes": 42
-        },
+        "akane": null,
         "ryoga": null,
         "shampoo": null,
         "kasumi": null,
         "lum": null,
-        "kyoko": null
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1494,9 +2239,9 @@
       "publishedTop": 30,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1994-01)",
-        "url": "https://animarchive.tumblr.com/post/190983819808",
-        "type": "scan"
+        "label": "Chikimato — Animage 1994-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -1508,7 +2253,105 @@
         "shampoo": null,
         "kasumi": null,
         "lum": null,
-        "kyoko": null
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1994-02",
+      "month": "1994-02",
+      "number": 188,
+      "pollType": "top-100",
+      "category": "combined",
+      "publishedTop": 100,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1994-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/1994.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 20,
+          "votes": 74
+        },
+        "akane": {
+          "rank": 55,
+          "votes": 18
+        },
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": {
+          "rank": 75,
+          "votes": 9
+        },
+        "lum": {
+          "rank": 42,
+          "votes": 29
+        },
+        "kyoko": {
+          "rank": 48,
+          "votes": 24
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1994-03",
+      "month": "1994-03",
+      "number": 189,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1994-03",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 21,
+          "votes": 70
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1994-04",
+      "month": "1994-04",
+      "number": 190,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1994-04",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 27,
+          "votes": 45
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1520,9 +2363,9 @@
       "publishedTop": 30,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1994-05)",
-        "url": "https://animarchive.tumblr.com/post/617034119870824448",
-        "type": "scan"
+        "label": "Chikimato — Animage 1994-05",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -1534,7 +2377,9 @@
         "shampoo": null,
         "kasumi": null,
         "lum": null,
-        "kyoko": null
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1546,9 +2391,9 @@
       "publishedTop": 30,
       "coverage": "complete",
       "source": {
-        "label": "Anim'Archive — Animage (1994-06)",
-        "url": "https://animarchive.tumblr.com/post/124846295308",
-        "type": "scan"
+        "label": "Chikimato — Animage 1994-06",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -1560,7 +2405,126 @@
         "shampoo": null,
         "kasumi": null,
         "lum": null,
-        "kyoko": null
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1994-09",
+      "month": "1994-09",
+      "number": 195,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1994-09",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 21,
+          "votes": 67
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1994-10",
+      "month": "1994-10",
+      "number": 196,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1994-10",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 26,
+          "votes": 46
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1995-02",
+      "month": "1995-02",
+      "number": 200,
+      "pollType": "top-100",
+      "category": "combined",
+      "publishedTop": 100,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 1995-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/1995.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 44,
+          "votes": 26
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": {
+          "rank": 55,
+          "votes": 17
+        },
+        "kasumi": null,
+        "lum": {
+          "rank": 39,
+          "votes": 34
+        },
+        "kyoko": {
+          "rank": 55,
+          "votes": 17
+        },
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-1996-02",
+      "month": "1996-02",
+      "number": 212,
+      "pollType": "top-100",
+      "category": "combined",
+      "publishedTop": 100,
+      "coverage": "partial",
+      "source": {
+        "label": "Chikimato — Animage 1996-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/1996.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 76,
+          "votes": 8
+        },
+        "lum": {
+          "rank": 76,
+          "votes": 8
+        }
       }
     },
     {
@@ -1572,9 +2536,9 @@
       "publishedTop": 30,
       "coverage": "complete",
       "source": {
-        "label": "pochqmqri — Animage magazine scans",
-        "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
-        "type": "scan"
+        "label": "Chikimato — Animage 2025-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/2025-1.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -1586,7 +2550,9 @@
         "shampoo": null,
         "kasumi": null,
         "lum": null,
-        "kyoko": null
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1598,9 +2564,9 @@
       "publishedTop": 100,
       "coverage": "complete",
       "source": {
-        "label": "pochqmqri — Animage magazine scans",
-        "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
-        "type": "scan"
+        "label": "Chikimato — Animage 2025-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/2025.htm",
+        "type": "transcription"
       },
       "results": {
         "ranma": {
@@ -1615,7 +2581,44 @@
           "rank": 79,
           "votes": 4
         },
-        "kyoko": null
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
+      },
+      "additionalSources": [
+        {
+          "label": "pochqmqri — Animage magazine scans",
+          "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
+          "type": "scan"
+        }
+      ]
+    },
+    {
+      "id": "animage-2025-03",
+      "month": "2025-03",
+      "number": 561,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 2025-03",
+        "url": "http://www.chikimato.net/maniacs/charabes/2025-1.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 26,
+          "votes": 29
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1627,8 +2630,8 @@
       "publishedTop": 30,
       "coverage": "complete",
       "source": {
-        "label": "pakugyu — Animage ranking transcription",
-        "url": "https://ameblo.jp/pakugyuneo/entry-12949645235.html",
+        "label": "Chikimato — Animage 2026-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
         "type": "transcription"
       },
       "results": {
@@ -1641,7 +2644,92 @@
         "shampoo": null,
         "kasumi": null,
         "lum": null,
-        "kyoko": null
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-2026-02",
+      "month": "2026-02",
+      "number": 572,
+      "pollType": "top-100",
+      "category": "combined",
+      "publishedTop": 100,
+      "coverage": "partial",
+      "source": {
+        "label": "Chikimato — Animage 2026-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/2026.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 15,
+          "votes": 49
+        }
+      },
+      "additionalSources": [
+        {
+          "label": "Chikimato — Animage 2026-02 (Top 100 excerpt)",
+          "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
+          "type": "transcription"
+        }
+      ]
+    },
+    {
+      "id": "animage-2026-03",
+      "month": "2026-03",
+      "number": 573,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 2026-03",
+        "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 25,
+          "votes": 29
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
+      }
+    },
+    {
+      "id": "animage-2026-04",
+      "month": "2026-04",
+      "number": 574,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "source": {
+        "label": "Chikimato — Animage 2026-04",
+        "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
+        "type": "transcription"
+      },
+      "results": {
+        "ranma": {
+          "rank": 26,
+          "votes": 29
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
       }
     },
     {
@@ -1651,17 +2739,25 @@
       "pollType": "monthly",
       "category": "combined",
       "publishedTop": 30,
-      "coverage": "partial",
+      "coverage": "complete",
       "source": {
-        "label": "pakugyu — Animage ranking transcription",
-        "url": "https://ameblo.jp/pakugyuneo/entry-12984140768.html",
+        "label": "Chikimato — Animage 2026-12",
+        "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
         "type": "transcription"
       },
       "results": {
         "ranma": {
           "rank": 12,
           "votes": 53
-        }
+        },
+        "akane": null,
+        "ryoga": null,
+        "shampoo": null,
+        "kasumi": null,
+        "lum": null,
+        "kyoko": null,
+        "nabiki": null,
+        "ukyo": null
       }
     }
   ],
@@ -1669,17 +2765,20 @@
     "from": "1989-01",
     "to": "1996-12",
     "complete": false,
-    "checkedMonths": 54,
-    "partialMonths": 9,
-    "unverifiedMonths": 42
+    "checkedMonths": 96,
+    "partialMonths": 1,
+    "unverifiedMonths": 0,
+    "displayFrom": "1989-06",
+    "displayTo": "1994-06"
   },
   "recentCoverage": {
-    "from": "2024-10",
+    "from": "2025-01",
     "to": "2026-12",
     "complete": false,
-    "totalMonths": 27,
-    "checkedMonths": 14,
-    "partialMonths": 2,
-    "unverifiedMonths": 13
+    "totalMonths": 24,
+    "checkedMonths": 24,
+    "partialMonths": 1,
+    "unverifiedMonths": 0,
+    "onlyRanmaAppearances": true
   }
 }

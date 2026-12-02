@@ -6,18 +6,14 @@ updated: 2026-12-02
 edition: Archivio
 ---
 
-Ogni riga è un numero di **Animage**, ogni colonna un personaggio di Ranma ½ o del Rumic World. I numeri sono ordinati dal più vecchio al più recente; le date si riferiscono al mese di copertina, non al periodo di votazione.
+Questo archivio raccoglie le posizioni dei personaggi di **Ranma ½** nelle classifiche di **Animage**. Dove presenti nelle stesse classifiche, sono riportate anche Lum e Kyoko. Le altre presenze di Kasumi, Nabiki e Ukyo sono elencate nelle note sotto la tabella.
 
-Sono inclusi solo i numeri e le classifiche in cui è presente almeno un personaggio di **Ranma ½**. Gli altri personaggi del Rumic World vengono riportati solo nelle stesse classifiche. Le colonne dei personaggi di Ranma precedono quelle degli altri personaggi.
+La tabella è divisa per anno e mostra tutti i numeri da **giugno 1989 a giugno 1994**. Dal **2025 in avanti** sono mostrati solo i numeri con una presenza registrata di personaggi di Ranma, comprese le Top 100. Le date indicano il mese di copertina della rivista.
 
-Le righe **Anime Grand Prix** raccolgono i risultati annuali e vengono dopo le mensili dello stesso mese di pubblicazione. L’anno del premio è indicato nel titolo: per esempio, il Grand Prix 1990 fu pubblicato nel numero di maggio 1991. Le categorie erano miste fino al 1982, separate tra maschili e femminili dal 1983 al 2021 e nuovamente miste dal 2022. Nelle righe separate, la colonna Ranma indica la forma corrispondente alla categoria.
+I riepiloghi distinguono lo storico **giugno 1989–giugno 1994** dal periodo **2025–** e indicano presenze, migliori posizioni e quantità di numeri considerati. Il conteggio comprende anche i numeri verificati senza presenze, quando rientrano nel periodo considerato. Le mensili e gli **Anime Grand Prix** sono conteggiati separatamente; le categorie maschile e femminile contano come risultati distinti, ma appartengono alla stessa edizione del premio. Le Top 100 non rientrano nei conteggi mensili o annuali del riepilogo.
 
-Per il Grand Prix sono riportate le Top 5 disponibili su [Rumic World: personaggi maschili](https://www.furinkan.com/features/articles/charactersmale.html) e [personaggi femminili](https://www.furinkan.com/features/articles/charactersfemale.html). Un trattino indica l’assenza dalla Top 5 consultata, senza escludere un piazzamento più basso nella classifica completa.
+Da febbraio 1990, la **Top 100 di febbraio** sostituisce la mensile ordinaria e occupa una sola riga. È distinta dall’Anime Grand Prix. I **Grand Prix** sono collocati in fondo all’anno del premio, conservando nella riga la data effettiva di pubblicazione. Nelle categorie separate, la voce Ranma indica la forma corrispondente alla categoria.
 
-Le fonti sono indicate per ogni riga: risultati del sito ufficiale conservati su Wayback, scansioni della rivista (anche da [Anim’Archive](https://animarchive.tumblr.com/tagged/animage-ranking)) e trascrizioni d’archivio. Le righe **Fonte parziale** riportano solo le posizioni leggibili e verificabili; le altre celle restano da verificare. La **Top 100** di febbraio 1993 è indicata separatamente dalle mensili Top 20 o Top 30.
+Le righe attenuate indicano numeri consultati senza personaggi di Ranma nella classifica pubblicata. Un **trattino** indica l’assenza dalla Top consultata, senza escludere una posizione più bassa; **?** indica un dato non verificato. Le fonti parziali sono segnalate e i voti, quando disponibili, compaiono sotto la posizione.
 
-Le mensili usano una classifica mista. Quando la fonte non distingue le due forme di Ranma, manteniamo una sola voce, senza ricostruire risultati maschili e femminili separati.
-
-La ricerca comprende anche i numeri da **ottobre 2024 in avanti**. Lo storico recente è incompleto. La Top 100 di febbraio 2025 è uno speciale di inizio anno, distinto dall’Anime Grand Prix.
-
-Alcune righe mensili parziali usano le posizioni del mese precedente riportate esplicitamente nel numero successivo. Queste righe indicano il numero consultato; i voti e gli altri personaggi restano da verificare.
+La fonte principale è [Chikimato](http://www.chikimato.net/maniacs/charabes.htm). Quando copre tutti i dati della riga, è l’unica fonte riportata; altre fonti restano solo per informazioni aggiuntive, una copertura più completa o valori differenti verificati sulla rivista. I Grand Prix usano le Top 5 disponibili su [Rumic World: personaggi maschili](https://www.furinkan.com/features/articles/charactersmale.html) e [personaggi femminili](https://www.furinkan.com/features/articles/charactersfemale.html).

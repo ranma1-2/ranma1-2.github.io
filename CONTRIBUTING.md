@@ -145,35 +145,51 @@ and establish that the record is complete.
 
 ### Animage historical rankings
 
-Edit `data/animage.json` and update its `updated` date. Each `issues` entry becomes
-a row, sorted by cover month; each `characters` entry becomes a column. Preserve
-the magazine's ranking category (`combined`, `boys` or `girls`) and source URL.
-Do not treat the cover month as the voting period. Annual rows use
-`pollType: "grand-prix"` and an `awardYear`; their `month` is the publication month.
-They sort after all monthly rows in the same month. Use separate rows for male
-and female award categories where applicable, or `combined` for mixed rankings.
-The issue number may be omitted for annual rows when it has not been verified.
+Edit `data/animage.json` and update its `updated` date. Each issue records the
+cover month, ranking category (`combined`, `boys` or `girls`), consulted ranking
+size (`publishedTop`) and source. Cover dates are not voting periods.
+
+Use `pollType: "monthly"` for regular polls and `pollType: "top-100"` for February
+Top 100 specials. A Top 100 replaces that month's regular poll; do not add a
+second monthly row. Annual rows use `pollType: "grand-prix"`, an `awardYear` and
+the actual publication `month`. They appear at the end of their award year.
+Use separate male and female categories where applicable. The issue number may
+be omitted for annual results when it has not been verified.
 
 Results contain `rank` and optional `votes`. A `null` result means the character
-is absent from the published ranking; an omitted result means it has not yet been
-verified. Set `publishedTop` to the size of the ranking actually checked. Only use
-`null` after checking the whole published list. Keep Ranma's forms combined when
-the source does not distinguish them. Add other Rumic World characters when they
-appear, with an optional `series` label and local `image` path.
-Only include a ranking row when it contains a recorded Ranma character result.
-Other Rumic World characters may be included in that row, but do not add issues
-solely for their appearances. Keep all Ranma character columns before the others.
+is absent from the whole consulted list; an omitted result remains unverified.
+Use `coverage: "partial"` for incomplete sources and omit unverified results.
+Keep Ranma's forms combined when the source does not distinguish them.
 
-Use `source.type` values `official`, `scan` or `transcription`. For cropped or
-partially legible lists, set `coverage: "partial"` on the issue and omit unverified
-results instead of setting them to `null`. Use `pollType: "top-100"` for the Top
-100 feature rather than assuming it is the monthly Top 20 or the Grand Prix.
-The top-level `coverage` range describes the research scope, not a complete run:
-keep `complete: false` until every month in that range has been checked.
-`data/animage-coverage.json` records checked months, source URLs, unverified months
-and excluded sources. Keep its month lists and the summary in `animage.json`
-aligned when researching more issues. A checked Top 20 without Ranma is different
-from an issue whose ranking has not been found.
+Keep Ranma character columns before other Rumic World characters. Include other
+series only in rankings featuring a Ranma character. Characters with
+`noteOnly: true` appear in the notes instead of table columns or summaries.
+Set a local `image` path to show the same character icon in column headings,
+summaries and appearance notes. Ryoga is intentionally excluded from summaries.
+Annual categories without Ranma may accompany the other category of an included
+Grand Prix edition.
+
+Prefer Chikimato as the sole source when it supports every recorded result in
+the row. Retain `additionalSources` only for extra information, more complete
+coverage or a verified differing value. Use source types `official`, `scan` or
+`transcription` and direct HTTP or HTTPS links. Do not copy positions marked as
+outside the published ranking into the consulted Top.
+
+`data/animage-coverage.json` records checked months, sources, unverified months
+and excluded evidence. Its current research notes document remaining source
+discrepancies. A `no-monthly-ranking` status identifies an issue known to replace
+the regular monthly poll with another feature. Keep the audit and top-level
+coverage counts in `animage.json` aligned; partial sources remain partial even
+when all publication months have been checked.
+
+The historical table uses `coverage.displayFrom` and `coverage.displayTo`; its
+summary uses the same monthly limits. Annual summary results use the award year.
+The recent table starts in 2025 and uses `onlyRanmaAppearances: true` to show only
+issues with recorded Ranma character results. Checked issues without appearances
+still count as consulted issues in the recent summary. Top 100 issues have a
+separate issue count and do not contribute to character appearance totals or
+best monthly/annual ranks. Male and female Grand Prix categories count as
+separate character results but only one award edition.
 
 ### Spreadsheet import helpers
 

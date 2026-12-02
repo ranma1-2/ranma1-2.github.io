@@ -4,598 +4,975 @@
   "to": "1996-12",
   "checked": [
     {
-      "month": "1989-04",
+      "month": "1989-01",
+      "status": "no-ranma-in-top-20",
+      "publishedTop": 20,
+      "source": {
+        "label": "Chikimato — Animage 1989-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1989-02",
       "status": "no-ranma-in-top-20",
       "source": {
-        "label": "Animage — official results (1989-04)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_198904.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1989",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
+      },
+      "reason": "The February 1989 column is present in the yearly table; no Ranma characters appear in the published Top 20.",
+      "publishedTop": 20
+    },
+    {
+      "month": "1989-03",
+      "status": "no-monthly-ranking",
+      "source": {
+        "label": "Chikimato — Animage 1989",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
+      },
+      "reason": "The source explicitly states that March 1989 published a special annual Best Ten instead of the regular monthly ranking."
+    },
+    {
+      "month": "1989-04",
+      "status": "no-ranma-in-top-20",
+      "publishedTop": 20,
+      "source": {
+        "label": "Chikimato — Animage 1989-04",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1989-05",
       "status": "no-ranma-in-top-20",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage (1989-05)",
-        "url": "https://animarchive.tumblr.com/post/613837195307089920",
-        "type": "scan"
-      },
-      "publishedTop": 20
+        "label": "Chikimato — Animage 1989-05",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1989-06",
-      "status": "partial-ranma-present",
+      "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage 1989-07 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/147811220973",
-        "type": "scan"
-      },
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1989-07"
+        "label": "Chikimato — Animage 1989-06",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1989-07",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage (1989-07)",
-        "url": "https://animarchive.tumblr.com/post/147811220973",
-        "type": "scan"
-      },
-      "publishedTop": 20
+        "label": "Chikimato — Animage 1989-07",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1989-08",
-      "status": "partial-ranma-present",
+      "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage 1989-09 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/141264270978",
-        "type": "scan"
-      },
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1989-09"
+        "label": "Chikimato — Animage 1989-08",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1989-09",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage (1989-09)",
-        "url": "https://animarchive.tumblr.com/post/141264270978",
-        "type": "scan"
-      },
-      "publishedTop": 20
+        "label": "Chikimato — Animage 1989-09",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1989-10",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage (1989-10)",
-        "url": "https://animarchive.tumblr.com/post/112879838748",
-        "type": "scan"
-      },
-      "publishedTop": 20
+        "label": "Chikimato — Animage 1989-10",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1989-11",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Cyborg MSX — Animage November 1989 magazine scan",
-        "url": "https://note.com/cyborgmsx/n/n456a4f220721",
-        "type": "scan"
+        "label": "Chikimato — Animage 1989-11",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1989-12",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage (1989-12)",
-        "url": "https://animarchive.tumblr.com/post/131024951008",
-        "type": "scan"
-      },
-      "publishedTop": 20
+        "label": "Chikimato — Animage 1989-12",
+        "url": "http://www.chikimato.net/maniacs/charabes/1989.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1990-01",
+      "status": "ranma-present",
+      "publishedTop": 20,
+      "source": {
+        "label": "Chikimato — Animage 1990-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1990-02",
+      "status": "ranma-present",
+      "pollType": "top-100",
+      "publishedTop": 100,
+      "source": {
+        "label": "Chikimato — Animage 1990-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/1990.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1990-03",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Animage — official results (1990-03)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199003.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1990-03",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1990-04",
-      "status": "partial-ranma-present",
+      "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage 1990-05 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/173160249023",
-        "type": "scan"
-      },
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1990-05"
+        "label": "Chikimato — Animage 1990-04",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1990-05",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage (1990-05)",
-        "url": "https://animarchive.tumblr.com/post/173160249023",
-        "type": "scan"
-      },
-      "publishedTop": 20
+        "label": "Chikimato — Animage 1990-05",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1990-06",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage (1990-06)",
-        "url": "https://animarchive.tumblr.com/post/161172459578",
-        "type": "scan"
-      },
-      "publishedTop": 20
+        "label": "Chikimato — Animage 1990-06",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1990-07",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage (1990-07)",
-        "url": "https://animarchive.tumblr.com/post/142801678373",
-        "type": "scan"
-      },
-      "publishedTop": 20
+        "label": "Chikimato — Animage 1990-07",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1990-08",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anime Magazine Archive — Animage #146 (August 1990)",
-        "url": "https://animagarchive.com/animage-august-1990/",
+        "label": "Chikimato — Animage 1990-08",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
         "type": "transcription"
       }
     },
     {
       "month": "1990-09",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Animage — official results (1990-09)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199009.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1990-09",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1990-10",
+      "status": "ranma-present",
+      "publishedTop": 20,
+      "source": {
+        "label": "Chikimato — Animage 1990-10",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1990-11",
-      "status": "partial-ranma-present",
+      "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage 1990-12 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/165584787163",
-        "type": "scan"
-      },
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1990-12"
+        "label": "Chikimato — Animage 1990-11",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1990-12",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage (1990-12)",
-        "url": "https://animarchive.tumblr.com/post/165584787163",
-        "type": "scan"
-      },
-      "publishedTop": 20
+        "label": "Chikimato — Animage 1990-12",
+        "url": "http://www.chikimato.net/maniacs/charabes/1990.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1991-01",
+      "status": "ranma-present",
+      "publishedTop": 20,
+      "source": {
+        "label": "Chikimato — Animage 1991-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1991-02",
       "status": "ranma-present",
+      "pollType": "top-100",
+      "publishedTop": 100,
       "source": {
-        "label": "Animage — official results (1991-02)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199102.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1991-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/1991.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1991-03",
+      "status": "ranma-present",
+      "publishedTop": 20,
+      "source": {
+        "label": "Chikimato — Animage 1991-03",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1991-04",
+      "status": "ranma-present",
+      "publishedTop": 20,
+      "source": {
+        "label": "Chikimato — Animage 1991-04",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1991-05",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Animage — official results (1991-05)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199105.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1991-05",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1991-06",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Animage — official results (1991-06)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199106.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1991-06",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1991-07",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage (1991-07)",
-        "url": "https://animarchive.tumblr.com/post/157361211033",
-        "type": "scan"
-      },
-      "publishedTop": 20
+        "label": "Chikimato — Animage 1991-07",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1991-08",
+      "status": "ranma-present",
+      "publishedTop": 20,
+      "source": {
+        "label": "Chikimato — Animage 1991-08",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1991-09",
+      "status": "ranma-present",
+      "publishedTop": 20,
+      "source": {
+        "label": "Chikimato — Animage 1991-09",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1991-10",
+      "status": "ranma-present",
+      "publishedTop": 20,
+      "source": {
+        "label": "Chikimato — Animage 1991-10",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1991-11",
+      "status": "ranma-present",
+      "publishedTop": 20,
+      "source": {
+        "label": "Chikimato — Animage 1991-11",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1991-12",
+      "status": "ranma-present",
+      "publishedTop": 20,
+      "source": {
+        "label": "Chikimato — Animage 1991-12",
+        "url": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1992-01",
+      "status": "ranma-present",
+      "publishedTop": 20,
+      "source": {
+        "label": "Chikimato — Animage 1992-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1992-02",
+      "status": "ranma-present",
+      "pollType": "top-100",
+      "publishedTop": 100,
+      "source": {
+        "label": "Chikimato — Animage 1992-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/1992.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1992-03",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Animage — official results (1992-03)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199203.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1992-03",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1992-04",
-      "status": "partial-ranma-present",
+      "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage 1992-05 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/189234704418",
-        "type": "scan"
-      },
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1992-05"
+        "label": "Chikimato — Animage 1992-04",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1992-05",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage (1992-05)",
-        "url": "https://animarchive.tumblr.com/post/189234704418",
-        "type": "scan"
-      },
-      "publishedTop": 20
+        "label": "Chikimato — Animage 1992-05",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1992-06",
-      "status": "partial-ranma-present",
+      "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage 1992-07 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/172205770468",
-        "type": "scan"
-      },
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1992-07"
+        "label": "Chikimato — Animage 1992-06",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1992-07",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage (1992-07)",
-        "url": "https://animarchive.tumblr.com/post/172205770468",
-        "type": "scan"
-      },
-      "publishedTop": 20
+        "label": "Chikimato — Animage 1992-07",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1992-08",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage (1992-08)",
-        "url": "https://animarchive.tumblr.com/post/149515479383",
-        "type": "scan"
-      },
-      "publishedTop": 20
+        "label": "Chikimato — Animage 1992-08",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1992-09",
-      "status": "partial-ranma-present",
+      "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage 1992-10 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/176916497258",
-        "type": "scan"
-      },
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1992-10"
+        "label": "Chikimato — Animage 1992-09",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1992-10",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Anim'Archive — Animage (1992-10)",
-        "url": "https://animarchive.tumblr.com/post/176916497258",
-        "type": "scan"
-      },
-      "publishedTop": 20
+        "label": "Chikimato — Animage 1992-10",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1992-11",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Animage — official results (1992-11)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199211.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1992-11",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1992-12",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Animage — official results (1992-12)",
-        "url": "https://web.archive.org/web/20100917201105/http://animage.jp/old/chara/chara_199212.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1992-12",
+        "url": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1993-01",
       "status": "ranma-present",
+      "publishedTop": 20,
       "source": {
-        "label": "Animage 1993-01 — Yadamon Digital Archive",
-        "url": "https://yadamon-archive.jpn.org/img/ZIN19.webp",
-        "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
-        "type": "scan"
+        "label": "Chikimato — Animage 1993-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1993-02",
+      "status": "ranma-present",
+      "pollType": "top-100",
+      "publishedTop": 100,
+      "source": {
+        "label": "Chikimato — Animage 1993-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/1993.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1993-03",
+      "status": "ranma-present",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1993-03",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1993-04",
-      "status": "no-ranma-in-top-20",
+      "status": "ranma-present",
+      "publishedTop": 30,
       "source": {
-        "label": "Animage — official results (1993-04)",
-        "url": "https://web.archive.org/web/20090914195219/http://animage.jp:80/old/chara/chara_199304.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1993-04",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1993-05",
-      "status": "partial-ranma-present",
+      "status": "ranma-present",
+      "publishedTop": 30,
       "source": {
-        "label": "Anim'Archive — Animage 1993-06 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/183868982143",
-        "type": "scan"
-      },
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1993-06"
+        "label": "Chikimato — Animage 1993-05",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1993-06",
       "status": "ranma-present",
+      "publishedTop": 30,
       "source": {
-        "label": "Animage 1993-06 — Yadamon Digital Archive",
-        "url": "https://yadamon-archive.jpn.org/img/ZIN32.webp",
-        "archiveUrl": "https://yadamon-archive.jpn.org/archive.html",
-        "type": "scan"
+        "label": "Chikimato — Animage 1993-06",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1993-07",
+      "status": "ranma-present",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1993-07",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1993-08",
+      "status": "ranma-present",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1993-08",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1993-09",
       "status": "ranma-present",
+      "publishedTop": 30,
       "source": {
-        "label": "Anim'Archive — Animage (1993-09)",
-        "url": "https://animarchive.tumblr.com/post/626622251939364865",
-        "type": "scan"
-      },
-      "publishedTop": 30
+        "label": "Chikimato — Animage 1993-09",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1993-10",
-      "status": "partial-ranma-present",
+      "status": "ranma-present",
+      "publishedTop": 30,
       "source": {
-        "label": "Anim'Archive — Animage 1993-11 (previous-month positions)",
-        "url": "https://animarchive.tumblr.com/post/631692476303998976",
-        "type": "scan"
-      },
-      "evidence": {
-        "type": "previous-month",
-        "issueMonth": "1993-11"
+        "label": "Chikimato — Animage 1993-10",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1993-11",
       "status": "ranma-present",
+      "publishedTop": 30,
       "source": {
-        "label": "Animage — official results (1993-11)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199311.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1993-11",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1993-12",
       "status": "ranma-present",
+      "publishedTop": 30,
       "source": {
-        "label": "Anim'Archive — Animage (1993-12)",
-        "url": "https://animarchive.tumblr.com/post/159943114983",
-        "type": "scan"
-      },
-      "publishedTop": 30
+        "label": "Chikimato — Animage 1993-12",
+        "url": "http://www.chikimato.net/maniacs/charabes/1993-1.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1994-01",
       "status": "ranma-present",
+      "publishedTop": 30,
       "source": {
-        "label": "Anim'Archive — Animage (1994-01)",
-        "url": "https://animarchive.tumblr.com/post/190983819808",
-        "type": "scan"
-      },
-      "publishedTop": 30
+        "label": "Chikimato — Animage 1994-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1994-02",
+      "status": "ranma-present",
+      "pollType": "top-100",
+      "publishedTop": 100,
+      "source": {
+        "label": "Chikimato — Animage 1994-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/1994.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1994-03",
+      "status": "ranma-present",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1994-03",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1994-04",
+      "status": "ranma-present",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1994-04",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1994-05",
       "status": "ranma-present",
+      "publishedTop": 30,
       "source": {
-        "label": "Anim'Archive — Animage (1994-05)",
-        "url": "https://animarchive.tumblr.com/post/617034119870824448",
-        "type": "scan"
-      },
-      "publishedTop": 30
+        "label": "Chikimato — Animage 1994-05",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1994-06",
       "status": "ranma-present",
+      "publishedTop": 30,
       "source": {
-        "label": "Anim'Archive — Animage (1994-06)",
-        "url": "https://animarchive.tumblr.com/post/124846295308",
-        "type": "scan"
-      },
-      "publishedTop": 30
+        "label": "Chikimato — Animage 1994-06",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1994-07",
       "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
       "source": {
-        "label": "Anim'Archive — Animage (1994-07)",
-        "url": "https://animarchive.tumblr.com/post/151835802328",
-        "type": "scan"
-      },
-      "publishedTop": 30
+        "label": "Chikimato — Animage 1994-07",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1994-08",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1994-08",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1994-09",
+      "status": "ranma-present",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1994-09",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1994-10",
+      "status": "ranma-present",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1994-10",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1994-11",
       "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
       "source": {
-        "label": "Anim'Archive — Animage (1994-11)",
-        "url": "https://animarchive.tumblr.com/post/174339582088",
-        "type": "scan"
-      },
-      "publishedTop": 30
+        "label": "Chikimato — Animage 1994-11",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1994-12",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1994-12",
+        "url": "http://www.chikimato.net/maniacs/charabes/1994-1.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1995-01",
-      "status": "no-ranma-in-top-20",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
       "source": {
-        "label": "Animage — official results (1995-01)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199501.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1995-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/1995-1.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1995-02",
-      "status": "no-ranma-in-top-20",
+      "status": "ranma-present",
+      "pollType": "top-100",
+      "publishedTop": 100,
       "source": {
-        "label": "Animage — official results (1995-02)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199502.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1995-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/1995.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1995-03",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1995-03",
+        "url": "http://www.chikimato.net/maniacs/charabes/1995-1.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1995-04",
       "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
       "source": {
-        "label": "Anim'Archive — Animage (1995-04)",
-        "url": "https://animarchive.tumblr.com/post/180073565378",
-        "type": "scan"
-      },
-      "publishedTop": 30
+        "label": "Chikimato — Animage 1995-04",
+        "url": "http://www.chikimato.net/maniacs/charabes/1995-1.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1995-05",
-      "status": "no-ranma-in-top-20",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
       "source": {
-        "label": "Animage — official results (1995-05)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199505.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1995-05",
+        "url": "http://www.chikimato.net/maniacs/charabes/1995-1.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1995-06",
-      "status": "no-ranma-in-top-20",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
       "source": {
-        "label": "Animage — official results (1995-06)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199506.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1995-06",
+        "url": "http://www.chikimato.net/maniacs/charabes/1995-1.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1995-07",
       "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
       "source": {
-        "label": "Anim'Archive — Animage (1995-07)",
-        "url": "https://animarchive.tumblr.com/post/135258288363",
-        "type": "scan"
-      },
-      "publishedTop": 30
+        "label": "Chikimato — Animage 1995-07",
+        "url": "http://www.chikimato.net/maniacs/charabes/1995-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1995-08",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1995-08",
+        "url": "http://www.chikimato.net/maniacs/charabes/1995-1.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1995-09",
       "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
       "source": {
-        "label": "Anim'Archive — Animage (1995-09)",
-        "url": "https://animarchive.tumblr.com/post/150821753398",
-        "type": "scan"
-      },
-      "publishedTop": 30
+        "label": "Chikimato — Animage 1995-09",
+        "url": "http://www.chikimato.net/maniacs/charabes/1995-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1995-10",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1995-10",
+        "url": "http://www.chikimato.net/maniacs/charabes/1995-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1995-11",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1995-11",
+        "url": "http://www.chikimato.net/maniacs/charabes/1995-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1995-12",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1995-12",
+        "url": "http://www.chikimato.net/maniacs/charabes/1995-1.htm",
+        "type": "transcription"
+      }
     },
     {
       "month": "1996-01",
-      "status": "no-ranma-in-top-20",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
       "source": {
-        "label": "Animage — official results (1996-01)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199601.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1996-01",
+        "url": "http://www.chikimato.net/maniacs/charabes/1996-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1996-02",
+      "status": "partial-ranma-present",
+      "pollType": "top-100",
+      "publishedTop": 100,
+      "source": {
+        "label": "Chikimato — Animage 1996-02 (Top 100)",
+        "url": "http://www.chikimato.net/maniacs/top100/1996.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1996-03",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1996-03",
+        "url": "http://www.chikimato.net/maniacs/charabes/1996-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1996-04",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1996-04",
+        "url": "http://www.chikimato.net/maniacs/charabes/1996-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1996-05",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1996-05",
+        "url": "http://www.chikimato.net/maniacs/charabes/1996-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1996-06",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1996-06",
+        "url": "http://www.chikimato.net/maniacs/charabes/1996-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1996-07",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1996-07",
+        "url": "http://www.chikimato.net/maniacs/charabes/1996-1.htm",
+        "type": "transcription"
       }
     },
     {
       "month": "1996-08",
-      "status": "no-ranma-in-top-20",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
       "source": {
-        "label": "Animage — official results (1996-08)",
-        "url": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199608.html",
-        "type": "official"
+        "label": "Chikimato — Animage 1996-08",
+        "url": "http://www.chikimato.net/maniacs/charabes/1996-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1996-09",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1996-09",
+        "url": "http://www.chikimato.net/maniacs/charabes/1996-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1996-10",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1996-10",
+        "url": "http://www.chikimato.net/maniacs/charabes/1996-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1996-11",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1996-11",
+        "url": "http://www.chikimato.net/maniacs/charabes/1996-1.htm",
+        "type": "transcription"
+      }
+    },
+    {
+      "month": "1996-12",
+      "status": "no-ranma-in-top-30",
+      "publishedTop": 30,
+      "source": {
+        "label": "Chikimato — Animage 1996-12",
+        "url": "http://www.chikimato.net/maniacs/charabes/1996-1.htm",
+        "type": "transcription"
       }
     }
   ],
-  "unverifiedMonths": [
-    "1989-01",
-    "1989-02",
-    "1989-03",
-    "1990-01",
-    "1990-02",
-    "1990-10",
-    "1991-01",
-    "1991-03",
-    "1991-04",
-    "1991-08",
-    "1991-09",
-    "1991-10",
-    "1991-11",
-    "1991-12",
-    "1992-01",
-    "1992-02",
-    "1993-02",
-    "1993-03",
-    "1993-07",
-    "1993-08",
-    "1994-02",
-    "1994-03",
-    "1994-04",
-    "1994-08",
-    "1994-09",
-    "1994-10",
-    "1994-12",
-    "1995-03",
-    "1995-08",
-    "1995-10",
-    "1995-11",
-    "1995-12",
-    "1996-02",
-    "1996-03",
-    "1996-04",
-    "1996-05",
-    "1996-06",
-    "1996-07",
-    "1996-09",
-    "1996-10",
-    "1996-11",
-    "1996-12"
-  ],
+  "unverifiedMonths": [],
   "excludedSources": [
     {
       "url": "https://yadamon-archive.jpn.org/img/ZIN41.webp",
@@ -604,77 +981,91 @@
   ],
   "researchNotes": [
     {
+      "url": "http://www.chikimato.net/maniacs/charabes.htm",
+      "reason": "Chikimato yearly tables cover the checked regular monthly rankings. Both continuation pages were checked where present. Positions marked as outside the published ranking are excluded. March 1989 uses an annual Best Ten special instead of the regular monthly ranking."
+    },
+    {
+      "url": "http://www.chikimato.net/maniacs/top100/list.htm",
+      "reason": "February Top 100 rankings replace the regular monthly poll and occupy one row per issue. Unmentioned characters in partial lists remain unverified."
+    },
+    {
+      "month": "1991-05",
+      "character": "kyoko",
+      "recorded": {
+        "rank": 17,
+        "votes": 59
+      },
+      "alternative": {
+        "rank": 16,
+        "votes": 59
+      },
+      "source": "https://web.archive.org/web/20100917/http://animage.jp/old/chara/chara_199105.html",
+      "alternativeSource": "http://www.chikimato.net/maniacs/charabes/1991.htm",
+      "reason": "The archived official ranking is retained pending a magazine scan."
+    },
+    {
+      "month": "1992-05",
+      "character": "lum",
+      "recorded": {
+        "rank": 10,
+        "votes": 108
+      },
+      "alternative": {
+        "rank": 10,
+        "votes": 128
+      },
+      "source": "https://animarchive.tumblr.com/post/189234704418",
+      "alternativeSource": "http://www.chikimato.net/maniacs/charabes/1992.htm",
+      "reason": "The legible magazine scan confirms 108 votes; it is retained alongside Chikimato."
+    },
+    {
       "url": "https://animagarchive.com/animage-july-1990/",
-      "reason": "The lower rows repeat the August 1990 transcription. Replaced with the July 1990 magazine scan on Anim'Archive, which confirms Shampoo at #20 (49 votes) and Kyoko at #11 (112 votes)."
-    },
-    {
-      "url": "https://animarchive.tumblr.com/tagged/animage-ranking",
-      "reason": "The public 'animage ranking' tag contains 31 issue posts within 1989–1996. Verified scans are linked per issue; this tag is not a complete run of the magazine."
-    },
-    {
-      "checkedOn": "2026-12-02",
-      "from": "1989-01",
-      "to": "1992-12",
-      "reason": "Japanese searches by year and missing cover month recovered November 1989. Previous-month positions printed in identified subsequent issues document seven further partial months; their vote totals and unmentioned characters remain unverified."
-    },
-    {
-      "month": "1990-10",
-      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q11140458211",
-      "reason": "A reader identifies the October 1990 issue and lists Ranma fourth in its Top 10. Kept as a research lead pending a scan or independent corroboration; not imported as a verified result."
-    },
-    {
-      "checkedOn": "2026-12-02",
-      "from": "1993-01",
-      "to": "1996-12",
-      "reason": "Targeted Japanese searches by missing cover month did not locate further readable monthly ranking scans for 1995–1996. June and November 1993 scans explicitly record Ranma at #26 in May and #21 in October respectively; imported as partial previous-month evidence without votes or assumptions about other characters. November 1993 was rechecked: #26 with 50 votes is Son Gohan, not Akane Tendo, who is absent from the published Top 30. Catalog entries and inaccessible retro-magazine pages were not treated as verified rankings.",
-      "sources": [
-        "https://animarchive.tumblr.com/post/183868982143",
-        "https://animarchive.tumblr.com/post/631692476303998976"
-      ]
+      "reason": "This transcription repeats lower rows from August 1990. The stored July results instead follow Chikimato and the corroborating magazine scan."
     }
   ],
   "recent": {
-    "from": "2024-10",
+    "from": "2025-01",
     "to": "2026-12",
     "checked": [
-      {
-        "month": "2024-10",
-        "status": "no-ranma-in-top-30",
-        "publishedTop": 30,
-        "source": {
-          "label": "pakugyu — Animage magazine scan",
-          "url": "https://ameblo.jp/pakugyuneo/entry-12867064138.html",
-          "type": "scan"
-        }
-      },
-      {
-        "month": "2024-11",
-        "status": "no-ranma-in-top-30",
-        "publishedTop": 30,
-        "source": {
-          "label": "pakugyu — Animage magazine scan",
-          "url": "https://ameblo.jp/pakugyuneo/entry-12870754538.html",
-          "type": "scan"
-        }
-      },
-      {
-        "month": "2024-12",
-        "status": "no-ranma-in-top-30",
-        "publishedTop": 30,
-        "source": {
-          "label": "pakugyu — Animage magazine scan",
-          "url": "https://ameblo.jp/pakugyuneo/entry-12874408833.html",
-          "type": "scan"
-        }
-      },
       {
         "month": "2025-01",
         "status": "ranma-present",
         "publishedTop": 30,
         "source": {
-          "label": "pochqmqri — Animage magazine scans",
-          "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
-          "type": "scan"
+          "label": "Chikimato — Animage 2025-01",
+          "url": "http://www.chikimato.net/maniacs/charabes/2025-1.htm",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2025-02",
+        "status": "ranma-present",
+        "pollType": "top-100",
+        "publishedTop": 100,
+        "source": {
+          "label": "Chikimato — Animage 2025-02 (Top 100)",
+          "url": "http://www.chikimato.net/maniacs/top100/2025.htm",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2025-03",
+        "status": "ranma-present",
+        "publishedTop": 30,
+        "source": {
+          "label": "Chikimato — Animage 2025-03",
+          "url": "http://www.chikimato.net/maniacs/charabes/2025-1.htm",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2025-04",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "Chikimato — Animage 2025-04",
+          "url": "http://www.chikimato.net/maniacs/charabes/2025-1.htm",
+          "type": "transcription"
         }
       },
       {
@@ -682,9 +1073,9 @@
         "status": "no-ranma-in-top-30",
         "publishedTop": 30,
         "source": {
-          "label": "pochqmqri — Animage magazine scans",
-          "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
-          "type": "scan"
+          "label": "Chikimato — Animage 2025-05",
+          "url": "http://www.chikimato.net/maniacs/charabes/2025-1.htm",
+          "type": "transcription"
         }
       },
       {
@@ -692,9 +1083,39 @@
         "status": "no-ranma-in-top-30",
         "publishedTop": 30,
         "source": {
-          "label": "pochqmqri — Animage magazine scans",
-          "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
-          "type": "scan"
+          "label": "Chikimato — Animage 2025-06",
+          "url": "http://www.chikimato.net/maniacs/charabes/2025-1.htm",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2025-07",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "Chikimato — Animage 2025-07",
+          "url": "http://www.chikimato.net/maniacs/charabes/2025-1.htm",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2025-08",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "Chikimato — Animage 2025-08",
+          "url": "http://www.chikimato.net/maniacs/charabes/2025-1.htm",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2025-09",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "Chikimato — Animage 2025-09",
+          "url": "http://www.chikimato.net/maniacs/charabes/2025-1.htm",
+          "type": "transcription"
         }
       },
       {
@@ -702,8 +1123,8 @@
         "status": "no-ranma-in-top-30",
         "publishedTop": 30,
         "source": {
-          "label": "pakugyu — Animage ranking transcription",
-          "url": "https://ameblo.jp/pakugyuneo/entry-12929118444.html",
+          "label": "Chikimato — Animage 2025-10",
+          "url": "http://www.chikimato.net/maniacs/charabes/2025-1.htm",
           "type": "transcription"
         }
       },
@@ -712,8 +1133,8 @@
         "status": "no-ranma-in-top-30",
         "publishedTop": 30,
         "source": {
-          "label": "pakugyu — Animage ranking transcription",
-          "url": "https://ameblo.jp/pakugyuneo/entry-12937638140.html",
+          "label": "Chikimato — Animage 2025-11",
+          "url": "http://www.chikimato.net/maniacs/charabes/2025-1.htm",
           "type": "transcription"
         }
       },
@@ -722,8 +1143,8 @@
         "status": "no-ranma-in-top-30",
         "publishedTop": 30,
         "source": {
-          "label": "pakugyu — Animage ranking transcription",
-          "url": "https://ameblo.jp/pakugyuneo/entry-12944574707.html",
+          "label": "Chikimato — Animage 2025-12",
+          "url": "http://www.chikimato.net/maniacs/charabes/2025-1.htm",
           "type": "transcription"
         }
       },
@@ -732,8 +1153,39 @@
         "status": "ranma-present",
         "publishedTop": 30,
         "source": {
-          "label": "pakugyu — Animage ranking transcription",
-          "url": "https://ameblo.jp/pakugyuneo/entry-12949645235.html",
+          "label": "Chikimato — Animage 2026-01",
+          "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2026-02",
+        "status": "partial-ranma-present",
+        "pollType": "top-100",
+        "publishedTop": 100,
+        "source": {
+          "label": "Chikimato — Animage 2026-02 (Top 100)",
+          "url": "http://www.chikimato.net/maniacs/top100/2026.htm",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2026-03",
+        "status": "ranma-present",
+        "publishedTop": 30,
+        "source": {
+          "label": "Chikimato — Animage 2026-03",
+          "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2026-04",
+        "status": "ranma-present",
+        "publishedTop": 30,
+        "source": {
+          "label": "Chikimato — Animage 2026-04",
+          "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
           "type": "transcription"
         }
       },
@@ -742,9 +1194,49 @@
         "status": "no-ranma-in-top-30",
         "publishedTop": 30,
         "source": {
-          "label": "pochqmqri — May 2026 magazine scan",
-          "url": "https://pochqmqri.tumblr.com/post/813840914892177408",
-          "type": "scan"
+          "label": "Chikimato — Animage 2026-05",
+          "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2026-06",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "Chikimato — Animage 2026-06",
+          "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2026-07",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "Chikimato — Animage 2026-07",
+          "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2026-08",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "Chikimato — Animage 2026-08",
+          "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
+          "type": "transcription"
+        }
+      },
+      {
+        "month": "2026-09",
+        "status": "no-ranma-in-top-30",
+        "publishedTop": 30,
+        "source": {
+          "label": "Chikimato — Animage 2026-09",
+          "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
+          "type": "transcription"
         }
       },
       {
@@ -752,42 +1244,29 @@
         "status": "no-ranma-in-top-30",
         "publishedTop": 30,
         "source": {
-          "label": "pakugyu — Animage ranking transcription",
-          "url": "https://ameblo.jp/pakugyuneo/entry-12978342813.html",
+          "label": "Chikimato — Animage 2026-10",
+          "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
           "type": "transcription"
         }
       },
       {
         "month": "2026-11",
-        "status": "partial-no-ranma-observed",
+        "status": "no-ranma-in-top-30",
         "publishedTop": 30,
         "source": {
-          "label": "pakugyu — Animage ranking transcription",
-          "url": "https://ameblo.jp/pakugyuneo/entry-12981101933.html",
+          "label": "Chikimato — Animage 2026-11",
+          "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
           "type": "transcription"
-        },
-        "reason": "The author publishes selected results only; unmentioned characters remain unverified."
+        }
       },
       {
         "month": "2026-12",
-        "status": "partial-ranma-present",
+        "status": "ranma-present",
         "publishedTop": 30,
         "source": {
-          "label": "pakugyu — Animage ranking transcription",
-          "url": "https://ameblo.jp/pakugyuneo/entry-12984140768.html",
+          "label": "Chikimato — Animage 2026-12",
+          "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
           "type": "transcription"
-        },
-        "reason": "The author publishes selected results only; unmentioned characters remain unverified."
-      }
-    ],
-    "specials": [
-      {
-        "month": "2025-02",
-        "pollType": "top-100",
-        "source": {
-          "label": "pochqmqri — Animage magazine scans",
-          "url": "https://pochqmqri.tumblr.com/post/789002150435045376",
-          "type": "scan"
         }
       }
     ],
@@ -795,36 +1274,10 @@
       "The February 2025 Top 100 is a New Year special, not the Anime Grand Prix.",
       "A ranking of Akane Kurokawa from Oshi no Ko is not a result for Akane Tendo."
     ],
-    "unverifiedMonths": [
-      "2025-02",
-      "2025-03",
-      "2025-04",
-      "2025-07",
-      "2025-08",
-      "2025-09",
-      "2026-02",
-      "2026-03",
-      "2026-04",
-      "2026-06",
-      "2026-07",
-      "2026-08",
-      "2026-09"
-    ],
+    "unverifiedMonths": [],
     "researchNotes": [
       {
-        "checkedOn": "2026-12-02",
-        "priorityMonths": [
-          10,
-          11,
-          12,
-          1
-        ],
-        "years": [
-          2024,
-          2025,
-          2026
-        ],
-        "reason": "Targeted Japanese searches by cover month, followed by the publication-day archive of pakugyu. Cover months differ from release months: January 2026 was released in December 2025. November and December 2026 transcriptions are partial."
+        "reason": "All cover months from January 2025 through December 2026 were checked. Only issues with a recorded Ranma character appearance are displayed. February is the Top 100 special. The February 2025 magazine scan supplements the Chikimato excerpt; February 2026 remains partial."
       }
     ]
   }
