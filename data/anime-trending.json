@@ -95,7 +95,7 @@
       "sourceRow": 6,
       "finalPositions": {
         "s1": null,
-        "s2": null,
+        "s2": 4,
         "s3": null
       }
     },
@@ -261,7 +261,7 @@
       "sourceRow": 12,
       "finalPositions": {
         "s1": null,
-        "s2": null,
+        "s2": 5,
         "s3": null
       }
     },
@@ -390,7 +390,7 @@
       "sourceRow": 19,
       "finalPositions": {
         "s1": null,
-        "s2": null,
+        "s2": 2,
         "s3": null
       }
     },
