@@ -139,11 +139,34 @@ Add a season to `seasons` to extend the table horizontally. Its position arrays,
 when present, must have the same length as its `weeks` array. An omitted season
 array initially renders as blank cells.
 
-Each season ends with an `F` column for the final season ranking of the anime,
-character or couple. Set `finalPositions` on each entry, for example
-`"finalPositions": { "s1": 3, "s2": null, "s3": null }`. Use a positive integer
-for a known final rank and `null` for an unrecorded result; do not infer it from
-the last weekly ranking. Final cells are available for every category.
+Weekly tables contain only numbered weeks. Existing `finalPositions` values
+are retained for later use; they are not displayed or automatically treated as
+annual awards.
+
+The separate season-results table uses `annualResults.years` to label season columns
+(for example `"s1": 2024`). Its `entries` array defines the rows. Each row has an
+`id`, `category` and `positions` object with a rank or `null` for each season.
+Reference a weekly entry to reuse its name and icons:
+
+```json
+{
+  "id": "boys-ranma-saotome",
+  "category": "boys",
+  "entryId": "boys-ranma-saotome",
+  "positions": { "s1": null, "s2": 1, "s3": null }
+}
+```
+
+For characters absent from the weekly table, use `name` and optionally `image`
+or `images`. The character sections are `boys`, `girls`, `supporting-boys`,
+`supporting-girls` and `ships`; move or add rows as appropriate to the published
+award categories. Rows prepared with blank ranks do not imply a nomination.
+Fixed rows use the categories `anime` (seasonal anime), `action-adventure`,
+`comedy`, `romance`, `supernatural`, `opening` and `ending`; their labels are
+translated automatically, with no repeated anime or song-name columns.
+Optional `titles`, such as `"titles": { "s2": "Wo Ai Ni" }`, appear as tooltips
+on result cells. These are final seasonal results, separate from annual awards.
+Do not infer season results from a weekly rank.
 
 `incompleteWeeks` can flag incomplete historical weeks. Season 2 week 11 has
 been completed and no longer carries an incomplete-data notice.
@@ -231,3 +254,14 @@ the checks you ran. Include a screenshot for a layout change when useful.
 The maintainer reviews the changes and may request adjustments before merging.
 The existing publishing workflow runs tests and builds the site after a push to
 `main`; a successful run publishes the merged content through GitHub Pages.
+
+
+The annual awards table uses `yearlyResults`, separately from the season results.
+Each item in `yearlyResults.years` records the awarded `year`, the ceremony's
+`awardYear`, and its source URL. For example, the 2025 ceremony covers 2024.
+Rows have a `group` (anime, genres, boys, girls, supporting-boys,
+supporting-girls, ships, themes, or technical), translated `category` labels, year-keyed `positions` (positive integers
+or `null`), and optional `entryId` for a character or ship and `titles` for song
+or staff details. Record only explicit annual placements from the source; never
+infer a rank from nominee order or copy a seasonal rank. Rows without results
+are automatically hidden.

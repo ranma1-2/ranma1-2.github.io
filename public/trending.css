@@ -7,4 +7,9 @@
 
 .trending-table .rank-unavailable{background:#747d77;color:white;border-color:#919a94}
 
-.trending-table .trending-final{font-weight:700;border-left:2px solid #a6b6ac}
+
+
+.trending-annual-section{margin-top:42px}.trending-annual-table{width:100%}.trending-annual-table .annual-rank{min-width:64px}.trending-annual-entry>th{position:sticky;left:0;z-index:2;min-width:190px;max-width:230px;white-space:normal;text-align:left;background:#fff;font-weight:400}.trending-annual-entry:nth-child(odd)>:not(.rank-gold):not(.rank-silver):not(.rank-bronze){background:#f5f7f8}.annual-group-anime th{background:#d9ead3}.annual-group-genres th{background:#e5e6d8}.annual-group-boys th,.annual-group-supporting-boys th{background:#ea9999}.annual-group-girls th,.annual-group-supporting-girls th{background:#a4c2f4}.annual-group-ships th{background:#ead1dc}.annual-group-other th{background:#ead1dc}
+@media(max-width:540px){.trending-annual-entry>th{min-width:150px;max-width:160px}}
+
+.trending-yearly-section{margin-top:42px}.trending-yearly-section .trending-legend{margin:12px 0}.trending-yearly-section .yearly-rank{min-width:80px}

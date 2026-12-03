@@ -101,10 +101,10 @@ test('a new season automatically extends the column groups and every result row'
   extended.entries[0].positions.s4 = [3, 2, 1, null, null, null, null, null, null, null, null];
   validateTrending(extended);
   const html = renderTrending(extended, 'it');
-  assert.match(html, /colspan="12" id="trending-s4">Stagione 4/);
+  assert.match(html, /colspan="11" id="trending-s4">Stagione 4/);
   assert.match(html, /id="trending-s4-week-11"/);
-  assert.match(html, /colspan="49" scope="rowgroup"/);
-  assert.equal((html.match(/headers="trending-s4 /g) || []).length, extended.entries.length * 12);
+  assert.match(html, /colspan="45" scope="rowgroup"/);
+  assert.equal((html.match(/headers="trending-s4 /g) || []).length, extended.entries.length * 11);
 });
 
 test('invalid ranks are rejected and names are escaped', () => {
@@ -116,43 +116,151 @@ test('invalid ranks are rejected and names are escaped', () => {
   assert.doesNotMatch(renderTrending(changed, 'en'), /<script>/);
 });
 
-test('every entry has a final season rank field and every season has an available F column', () => {
+test('weekly F columns are removed while saved final positions remain in JSON', () => {
   for (const entry of data.entries) assert.deepEqual(new Set(Object.keys(entry.finalPositions)), new Set(data.seasons.map(season => season.id)));
   for (const lang of ['en', 'it']) {
     const html = renderTrending(data, lang);
-    assert.ok(html.includes(lang === 'it' ? 'F = posizione finale della stagione.' : 'F = final season rank.'));
-    for (const season of data.seasons) {
-      assert.ok(html.includes(`colspan="${season.weeks.length + 1}" id="trending-${season.id}"`));
-      assert.equal((html.match(new RegExp(`headers="trending-${season.id} trending-${season.id}-final"`, 'g')) || []).length, data.entries.length);
-    }
-    for (const entry of data.entries) {
-      const row = html.split(`id="trending-${entry.id}">`)[1].split('</tr>')[0];
-      for (const season of data.seasons) {
-        const rank = entry.finalPositions[season.id] ?? null;
-        assert.ok(row.includes(`<td class="trending-rank trending-final${rankClass(rank)}" headers="trending-${season.id} trending-${season.id}-final">${rank ?? ''}</td>`), `${entry.id}/${season.id}: final rank must match JSON`);
-      }
-    }
+    assert.doesNotMatch(html, /trending-final|F =|id="trending-s\d+-final"/);
+    assert.ok(html.includes(lang === 'it' ? 'Risultati stagionali' : 'Season results'));
+    for (const season of data.seasons) assert.ok(html.includes(`colspan="${season.weeks.length}" id="trending-${season.id}"`));
   }
-});
-
-test('final season ranks render with medals independently of weekly results and reject invalid values', () => {
   const changed = structuredClone(data);
-  changed.entries[0].finalPositions.s2 = null;
-  for (const [index, category] of ['anime', 'boys', 'girls', 'ships'].entries()) changed.entries.find(entry => entry.category === category).finalPositions.s1 = index + 1;
+  changed.entries[0].finalPositions.s2 = 6;
   validateTrending(changed);
-  const html = renderTrending(changed, 'en');
-  const blankRow = html.split(`id="trending-${changed.entries[0].id}">`)[1].split('</tr>')[0];
-  assert.ok(blankRow.includes('class="trending-rank trending-final" headers="trending-s2 trending-s2-final"></td>'));
-  for (const [index, category] of ['anime', 'boys', 'girls', 'ships'].entries()) {
-    const entry = changed.entries.find(entry => entry.category === category);
-    const row = html.split(`id="trending-${entry.id}">`)[1].split('</tr>')[0];
-    assert.ok(row.includes(`class="trending-rank trending-final${rankClass(index + 1)}" headers="trending-s1 trending-s1-final">${index + 1}</td>`));
-  }
+  assert.equal(changed.entries[0].finalPositions.s2, 6);
   for (const rank of [0, -1, 1.5, '2']) {
     changed.entries[0].finalPositions.s1 = rank;
     assert.throws(() => validateTrending(changed), /Invalid final ranking/);
   }
-  changed.entries[0].finalPositions.s1 = null;
-  changed.entries[0].finalPositions.s99 = 1;
-  assert.throws(() => validateTrending(changed), /Invalid final ranking/);
+});
+
+test('annual table has one rank column per season and separate character and ship sections', () => {
+  for (const [lang, heading] of [['it', 'Risultati stagionali'], ['en', 'Season results']]) {
+    const html = renderTrending(data, lang);
+    const annual = html.split('class="trending-annual-section"')[1];
+    assert.ok(html.indexOf('trending-annual-section') > html.indexOf('trending-result-note-2'));
+    for (const [season, year] of [['s1', 2024], ['s2', 2025], ['s3', 2026]]) {
+      assert.ok(annual.includes(`scope="col" id="annual-${season}"`));
+      assert.ok(annual.includes(` · ${year}</th>`));
+      assert.equal((annual.match(new RegExp(` annual-${season}">`, 'g')) || []).length, data.annualResults.entries.filter(item => Object.values(item.positions).some(rank => rank != null)).length);
+    }
+    for (const group of ['anime', 'genres', 'boys', 'girls', 'supporting-boys', 'supporting-girls', 'ships', 'other']) assert.ok(annual.includes(`id="annual-group-${group}"`));
+    for (const category of ['anime', 'action-adventure', 'comedy', 'romance', 'supernatural', 'opening', 'ending']) assert.ok(annual.includes(`id="annual-entry-${category}"`));
+    assert.ok(!annual.includes('>Voce<'));
+    assert.ok(!annual.includes('>Entry<'));
+    assert.ok(!annual.includes('Ranma ½'));
+    assert.ok(annual.includes('Ranma Saotome'));
+    assert.ok(!annual.includes('Tofu Ono'));
+    for (const item of data.annualResults.entries) {
+      const hasResult = data.seasons.some(season => item.positions?.[season.id] != null);
+      assert.equal(annual.includes(`id="annual-entry-${item.id}"`), hasResult, item.id);
+    }
+    assert.ok(annual.includes('Ranma x Akane'));
+    assert.ok(annual.includes(heading));
+  }
+});
+
+test('annual rows support independent season ranks, icons, medals and escaped names', () => {
+  const changed = structuredClone(data);
+  changed.annualResults.entries.find(entry => entry.entryId === 'boys-ranma-saotome').positions.s2 = 1;
+  changed.annualResults.entries.find(entry => entry.entryId === 'boys-ryoga-hibiki').positions.s1 = 2;
+  changed.annualResults.entries.find(entry => entry.category === 'opening').positions.s3 = 3;
+  changed.annualResults.entries.push({ id: 'custom-character', category: 'supporting-boys', name: '<script>Character</script>', positions: { s1: null, s2: 4, s3: null } });
+  validateTrending(changed);
+  const html = renderTrending(changed, 'en').split('class="trending-annual-section"')[1];
+  assert.match(html, /src="\/images\/characters\/ranma.png"/);
+  for (const [rank, color] of [[1, 'gold'], [2, 'silver'], [3, 'bronze']]) assert.ok(html.includes(`class="annual-rank rank-${color}"`));
+  assert.doesNotMatch(html, /<script>/);
+  assert.ok(html.includes('&lt;script&gt;Character&lt;/script&gt;'));
+  assert.ok(!html.includes('rank-unavailable'));
+  changed.annualResults.entries[0].positions.s1 = 0;
+  assert.throws(() => validateTrending(changed), /Invalid annual ranking/);
+  changed.annualResults.entries[0].positions.s1 = null;
+  changed.annualResults.entries[0].entryId = 'missing-character';
+  assert.throws(() => validateTrending(changed), /Unknown annual results entry/);
+});
+
+test('S1 and S2 season results preserve confirmed ranks without annual nomination markers', () => {
+  const expectedS2 = { anime: 6, 'action-adventure': 5, comedy: 3, romance: 1, supernatural: 4, 'boys-ranma-saotome': 4, 'boys-ryoga-hibiki': 6, 'girls-akane-tendo': 7, 'ships-ranma-x-akane': 2, opening: 2, ending: 8 };
+  const expectedS1 = { anime: 6, romance: 1, 'boys-ryoga-hibiki': 1, ending: 1, 'boys-ranma-saotome': 2, 'boys-ryoga-hibiki-general': 9, 'girls-akane-tendo': 2, 'girls-ranma': 8, 'ships-ranma-x-akane': 2, 'supporting-boys-tatewaki-kuno': 6, 'supporting-girls-shampoo': 9, opening: 2, 'action-adventure': 5, comedy: 3, supernatural: 3 };
+  const rows = new Map(data.annualResults.entries.map(entry => [entry.id, entry]));
+  for (const [id, rank] of Object.entries(expectedS2)) assert.equal(rows.get(id).positions.s2, rank, id);
+  for (const [id, rank] of Object.entries(expectedS1)) assert.equal(rows.get(id).positions.s1, rank, id);
+  assert.equal(rows.get('boys-ryoga-hibiki').category, 'supporting-boys');
+  assert.equal(rows.get('opening').titles.s2, 'Wo Ai Ni');
+  assert.equal(rows.get('ending').titles.s2, 'PANDAGIRL');
+  for (const lang of ['it', 'en']) {
+    const html = renderTrending(data, lang).split('class="trending-annual-section"')[1];
+    const support = html.split('id="annual-group-supporting-boys"')[1].split('id="annual-group-supporting-girls"')[0];
+    assert.ok(support.includes('Ryoga Hibiki'));
+    assert.doesNotMatch(html, /trending-annual-nomination-note|<sup|Candidati ai premi annuali|Nominated for the annual awards/);
+    for (const id of ['romance', 'boys-ryoga-hibiki', 'ending']) assert.ok(html.includes(`class="annual-rank rank-gold" headers="annual-entry-${id} annual-s1">1</td>`));
+    assert.ok(html.includes('title="Wo Ai Ni"'));
+  }
+});
+
+test('S1 characters can have separate overall and supporting results without changing weekly data', () => {
+  const ryoga = data.annualResults.entries.filter(entry => entry.entryId === 'boys-ryoga-hibiki');
+  assert.equal(ryoga.find(entry => entry.category === 'boys').positions.s1, 9);
+  assert.equal(ryoga.find(entry => entry.category === 'supporting-boys').positions.s1, 1);
+  assert.equal(ryoga.find(entry => entry.category === 'supporting-boys').positions.s2, 6);
+  assert.equal(data.annualResults.entries.find(entry => entry.entryId === 'boys-tatewaki-kuno' && entry.category === 'supporting-boys').positions.s1, 6);
+  assert.equal(data.annualResults.entries.find(entry => entry.entryId === 'girls-shampoo' && entry.category === 'supporting-girls').positions.s1, 9);
+  for (const lang of ['it', 'en']) {
+    const html = renderTrending(data, lang).split('class="trending-annual-section"')[1];
+    const general = html.split('id="annual-group-boys"')[1].split('id="annual-group-girls"')[0];
+    const support = html.split('id="annual-group-supporting-boys"')[1].split('id="annual-group-supporting-girls"')[0];
+    assert.ok(general.includes('Ryoga Hibiki'));
+    assert.ok(support.includes('Ryoga Hibiki'));
+    assert.ok(general.includes('headers="annual-entry-boys-ryoga-hibiki-general annual-s1">9</td>'));
+    assert.ok(support.includes('headers="annual-entry-boys-ryoga-hibiki annual-s1">1</td>'));
+  }
+});
+
+
+test('annual awards use the awarded year, preserve IMDb placements and follow season results', () => {
+  const expected = {
+    'voice-male': [7, null], 'character-design': [6, null], 'voice-cast': [8, null],
+    boy: [12, 13], comedy: [7, null], ship: [11, 12], ending: [5, null],
+    girl: [13, null], opening: [15, 17], romance: [8, 6], supernatural: [6, null], 'supporting-boy': [7, null],
+  };
+  assert.deepEqual(data.yearlyResults.years.map(({year, awardYear}) => [year, awardYear]), [[2024, 2025], [2025, 2026]]);
+  assert.equal(data.yearlyResults.entries.length, 12);
+  for (const row of data.yearlyResults.entries) assert.deepEqual([row.positions['2024'], row.positions['2025']], expected[row.id]);
+  for (const lang of ['it', 'en']) {
+    const html = renderTrending(data, lang);
+    assert.ok(html.indexOf('trending-yearly-section') > html.indexOf('trending-annual-section'));
+    const yearly = html.split('class="trending-yearly-section"')[1];
+    assert.ok(yearly.includes('id="yearly-2024">2024</th>'));
+    assert.ok(yearly.includes('id="yearly-2025">2025</th>'));
+    assert.ok(!yearly.includes('id="yearly-2026"'));
+    assert.ok(yearly.includes('yearly-entry-boy yearly-2025">13</td>'));
+    assert.ok(yearly.includes('yearly-entry-romance yearly-2025">6</td>'));
+    assert.ok(yearly.includes('yearly-entry-girl yearly-2025"></td>'));
+    assert.ok(yearly.includes('/images/characters/ranma.png'));
+    assert.ok(!yearly.includes('imdb.com'));
+    const groups = ['genres', 'boys', 'girls', 'supporting-boys', 'ships', 'themes', 'technical'];
+    let previous = -1;
+    for (const group of groups) {
+      const index = yearly.indexOf(`id="yearly-group-${group}"`);
+      assert.ok(index > previous, group);
+      assert.ok(yearly.slice(index).startsWith(`id="yearly-group-${group}"><th scope="rowgroup" colspan="3">`));
+      previous = index;
+    }
+    assert.ok(yearly.indexOf('id="yearly-entry-opening"') < yearly.indexOf('id="yearly-entry-ending"'));
+
+    assert.ok(yearly.includes(lang === 'it' ? 'Risultati annuali' : 'Annual results'));
+  }
+});
+
+test('annual awards reject invalid ranks and hide rows without results', () => {
+  const changed = structuredClone(data);
+  changed.yearlyResults.entries.find(row => row.id === 'voice-male').positions['2024'] = 0;
+  assert.throws(() => validateTrending(changed), /Invalid yearly ranking/);
+  changed.yearlyResults.entries.find(row => row.id === 'voice-male').positions['2024'] = null;
+  validateTrending(changed);
+  const html = renderTrending(changed, 'en');
+  assert.ok(!html.includes('id="yearly-entry-voice-male"'));
+  changed.yearlyResults.years[0].source = 'javascript:alert(1)';
+  assert.throws(() => validateTrending(changed), /Invalid yearly edition/);
 });

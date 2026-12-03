@@ -510,5 +510,550 @@
         "s3": null
       }
     }
-  ]
+  ],
+  "annualResults": {
+    "years": {
+      "s1": 2024,
+      "s2": 2025,
+      "s3": 2026
+    },
+    "entries": [
+      {
+        "id": "anime",
+        "category": "anime",
+        "positions": {
+          "s1": 6,
+          "s2": 6,
+          "s3": null
+        }
+      },
+      {
+        "id": "action-adventure",
+        "category": "action-adventure",
+        "positions": {
+          "s1": 5,
+          "s2": 5,
+          "s3": null
+        }
+      },
+      {
+        "id": "comedy",
+        "category": "comedy",
+        "positions": {
+          "s1": 3,
+          "s2": 3,
+          "s3": null
+        }
+      },
+      {
+        "id": "romance",
+        "category": "romance",
+        "positions": {
+          "s1": 1,
+          "s2": 1,
+          "s3": null
+        }
+      },
+      {
+        "id": "supernatural",
+        "category": "supernatural",
+        "positions": {
+          "s1": 3,
+          "s2": 4,
+          "s3": null
+        }
+      },
+      {
+        "id": "boys-ranma-saotome",
+        "category": "boys",
+        "entryId": "boys-ranma-saotome",
+        "positions": {
+          "s1": 2,
+          "s2": 4,
+          "s3": null
+        }
+      },
+      {
+        "id": "boys-ryoga-hibiki",
+        "category": "supporting-boys",
+        "entryId": "boys-ryoga-hibiki",
+        "positions": {
+          "s1": 1,
+          "s2": 6,
+          "s3": null
+        }
+      },
+      {
+        "id": "boys-mousse",
+        "category": "boys",
+        "entryId": "boys-mousse",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "boys-tatewaki-kuno",
+        "category": "boys",
+        "entryId": "boys-tatewaki-kuno",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "boys-ryoga-hibiki-general",
+        "category": "boys",
+        "entryId": "boys-ryoga-hibiki",
+        "positions": {
+          "s1": 9,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "boys-soun-tendo",
+        "category": "supporting-boys",
+        "entryId": "boys-soun-tendo",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "boys-happosai",
+        "category": "supporting-boys",
+        "entryId": "boys-happosai",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "boys-tofu-ono",
+        "category": "supporting-boys",
+        "entryId": "boys-tofu-ono",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "boys-sentaro-daimonji",
+        "category": "supporting-boys",
+        "entryId": "boys-sentaro-daimonji",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "boys-hikaru-gosunkugi",
+        "category": "supporting-boys",
+        "entryId": "boys-hikaru-gosunkugi",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "boys-ichiro",
+        "category": "supporting-boys",
+        "entryId": "boys-ichiro",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "boys-mikado-sanzenin",
+        "category": "supporting-boys",
+        "entryId": "boys-mikado-sanzenin",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "supporting-boys-tatewaki-kuno",
+        "category": "supporting-boys",
+        "entryId": "boys-tatewaki-kuno",
+        "positions": {
+          "s1": 6,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "girls-akane-tendo",
+        "category": "girls",
+        "entryId": "girls-akane-tendo",
+        "positions": {
+          "s1": 2,
+          "s2": 7,
+          "s3": null
+        }
+      },
+      {
+        "id": "girls-ranma",
+        "category": "girls",
+        "entryId": "girls-ranma",
+        "positions": {
+          "s1": 8,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "girls-shampoo",
+        "category": "girls",
+        "entryId": "girls-shampoo",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "girls-ukyo",
+        "category": "girls",
+        "entryId": "girls-ukyo",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "girls-nabiki",
+        "category": "supporting-girls",
+        "entryId": "girls-nabiki",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "girls-kasumi",
+        "category": "supporting-girls",
+        "entryId": "girls-kasumi",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "girls-kodachi-kuno",
+        "category": "supporting-girls",
+        "entryId": "girls-kodachi-kuno",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "girls-tsubasa-kurenai",
+        "category": "supporting-girls",
+        "entryId": "girls-tsubasa-kurenai",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "supporting-girls-shampoo",
+        "category": "supporting-girls",
+        "entryId": "girls-shampoo",
+        "positions": {
+          "s1": 9,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "ships-ranma-x-akane",
+        "category": "ships",
+        "entryId": "ships-ranma-x-akane",
+        "positions": {
+          "s1": 2,
+          "s2": 2,
+          "s3": null
+        }
+      },
+      {
+        "id": "ships-ranma-x-shampoo",
+        "category": "ships",
+        "entryId": "ships-ranma-x-shampoo",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "ships-ryoga-x-akane",
+        "category": "ships",
+        "entryId": "ships-ryoga-x-akane",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "ships-ranma-x-ukyo",
+        "category": "ships",
+        "entryId": "ships-ranma-x-ukyo",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "ships-tofu-x-kasumi",
+        "category": "ships",
+        "entryId": "ships-tofu-x-kasumi",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "ships-tatewaki-x-ranma",
+        "category": "ships",
+        "entryId": "ships-tatewaki-x-ranma",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "ships-ranma-x-kodachi",
+        "category": "ships",
+        "entryId": "ships-ranma-x-kodachi",
+        "positions": {
+          "s1": null,
+          "s2": null,
+          "s3": null
+        }
+      },
+      {
+        "id": "opening",
+        "category": "opening",
+        "positions": {
+          "s1": 2,
+          "s2": 2,
+          "s3": null
+        },
+        "titles": {
+          "s2": "Wo Ai Ni"
+        }
+      },
+      {
+        "id": "ending",
+        "category": "ending",
+        "positions": {
+          "s1": 1,
+          "s2": 8,
+          "s3": null
+        },
+        "titles": {
+          "s2": "PANDAGIRL"
+        }
+      }
+    ]
+  },
+  "yearlyResults": {
+    "years": [
+      {
+        "year": 2024,
+        "awardYear": 2025,
+        "source": "https://www.imdb.com/it/event/ev0057159/2025/1/"
+      },
+      {
+        "year": 2025,
+        "awardYear": 2026,
+        "source": "https://www.imdb.com/it/event/ev0057159/2026/1/"
+      }
+    ],
+    "entries": [
+      {
+        "id": "comedy",
+        "category": {
+          "it": "Commedia",
+          "en": "Comedy"
+        },
+        "positions": {
+          "2024": 7,
+          "2025": null
+        },
+        "group": "genres"
+      },
+      {
+        "id": "romance",
+        "category": {
+          "it": "Romantico",
+          "en": "Romance"
+        },
+        "positions": {
+          "2024": 8,
+          "2025": 6
+        },
+        "group": "genres"
+      },
+      {
+        "id": "supernatural",
+        "category": {
+          "it": "Soprannaturale",
+          "en": "Supernatural"
+        },
+        "positions": {
+          "2024": 6,
+          "2025": null
+        },
+        "group": "genres"
+      },
+      {
+        "id": "boy",
+        "category": {
+          "it": "Personaggio maschile dell’anno",
+          "en": "Boy of the Year"
+        },
+        "positions": {
+          "2024": 12,
+          "2025": 13
+        },
+        "entryId": "boys-ranma-saotome",
+        "group": "boys"
+      },
+      {
+        "id": "girl",
+        "category": {
+          "it": "Personaggio femminile dell’anno",
+          "en": "Girl of the Year"
+        },
+        "positions": {
+          "2024": 13,
+          "2025": null
+        },
+        "entryId": "girls-akane-tendo",
+        "group": "girls"
+      },
+      {
+        "id": "supporting-boy",
+        "category": {
+          "it": "Personaggio maschile di supporto dell’anno",
+          "en": "Supporting Boy of the Year"
+        },
+        "positions": {
+          "2024": 7,
+          "2025": null
+        },
+        "entryId": "boys-ryoga-hibiki",
+        "group": "supporting-boys"
+      },
+      {
+        "id": "ship",
+        "category": {
+          "it": "Coppia dell’anno",
+          "en": "Couple or Ship of the Year"
+        },
+        "positions": {
+          "2024": 11,
+          "2025": 12
+        },
+        "entryId": "ships-ranma-x-akane",
+        "group": "ships"
+      },
+      {
+        "id": "opening",
+        "category": {
+          "it": "Opening",
+          "en": "Opening"
+        },
+        "positions": {
+          "2024": 15,
+          "2025": 17
+        },
+        "titles": {
+          "2024": "Iinazukkyun — ano",
+          "2025": "Wo Ai Ni — WEDNESDAY CAMPANELLA"
+        },
+        "group": "themes"
+      },
+      {
+        "id": "ending",
+        "category": {
+          "it": "Ending",
+          "en": "Ending"
+        },
+        "positions": {
+          "2024": 5,
+          "2025": null
+        },
+        "titles": {
+          "2024": "Anta Nante. — Riria."
+        },
+        "group": "themes"
+      },
+      {
+        "id": "character-design",
+        "category": {
+          "it": "Miglior character design",
+          "en": "Best in Character Design"
+        },
+        "positions": {
+          "2024": 6,
+          "2025": null
+        },
+        "titles": {
+          "2024": "Hiromi Taniguchi"
+        },
+        "group": "technical"
+      },
+      {
+        "id": "voice-cast",
+        "category": {
+          "it": "Miglior cast vocale",
+          "en": "Best in Voice Cast"
+        },
+        "positions": {
+          "2024": 8,
+          "2025": null
+        },
+        "group": "technical"
+      },
+      {
+        "id": "voice-male",
+        "category": {
+          "it": "Miglior interpretazione vocale maschile",
+          "en": "Best Voice Acting Performance - Male"
+        },
+        "positions": {
+          "2024": 7,
+          "2025": null
+        },
+        "titles": {
+          "2024": "Kappei Yamaguchi — Ranma Saotome"
+        },
+        "group": "technical"
+      }
+    ]
+  }
 }
