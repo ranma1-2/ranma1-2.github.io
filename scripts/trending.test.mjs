@@ -117,7 +117,7 @@ test('invalid ranks are rejected and names are escaped', () => {
 });
 
 test('every entry has a final season rank field and every season has an available F column', () => {
-  for (const entry of data.entries) assert.deepEqual(Object.keys(entry.finalPositions), data.seasons.map(season => season.id));
+  for (const entry of data.entries) assert.deepEqual(new Set(Object.keys(entry.finalPositions)), new Set(data.seasons.map(season => season.id)));
   for (const lang of ['en', 'it']) {
     const html = renderTrending(data, lang);
     assert.ok(html.includes(lang === 'it' ? 'F = posizione finale della stagione.' : 'F = final season rank.'));
@@ -125,18 +125,24 @@ test('every entry has a final season rank field and every season has an availabl
       assert.ok(html.includes(`colspan="${season.weeks.length + 1}" id="trending-${season.id}"`));
       assert.equal((html.match(new RegExp(`headers="trending-${season.id} trending-${season.id}-final"`, 'g')) || []).length, data.entries.length);
     }
-    for (const row of html.matchAll(/<td class="([^"]*)" headers="trending-[^"]*-final"[^>]*>(.*?)<\/td>/g)) {
-      assert.ok(!row[1].includes('rank-unavailable'));
-      assert.equal(row[2], '');
+    for (const entry of data.entries) {
+      const row = html.split(`id="trending-${entry.id}">`)[1].split('</tr>')[0];
+      for (const season of data.seasons) {
+        const rank = entry.finalPositions[season.id] ?? null;
+        assert.ok(row.includes(`<td class="trending-rank trending-final${rankClass(rank)}" headers="trending-${season.id} trending-${season.id}-final">${rank ?? ''}</td>`), `${entry.id}/${season.id}: final rank must match JSON`);
+      }
     }
   }
 });
 
 test('final season ranks render with medals independently of weekly results and reject invalid values', () => {
   const changed = structuredClone(data);
+  changed.entries[0].finalPositions.s2 = null;
   for (const [index, category] of ['anime', 'boys', 'girls', 'ships'].entries()) changed.entries.find(entry => entry.category === category).finalPositions.s1 = index + 1;
   validateTrending(changed);
   const html = renderTrending(changed, 'en');
+  const blankRow = html.split(`id="trending-${changed.entries[0].id}">`)[1].split('</tr>')[0];
+  assert.ok(blankRow.includes('class="trending-rank trending-final" headers="trending-s2 trending-s2-final"></td>'));
   for (const [index, category] of ['anime', 'boys', 'girls', 'ships'].entries()) {
     const entry = changed.entries.find(entry => entry.category === category);
     const row = html.split(`id="trending-${entry.id}">`)[1].split('</tr>')[0];
