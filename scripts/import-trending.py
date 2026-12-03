@@ -23,7 +23,7 @@ def run(path):
             columns = next(item for item in sheet.merged_cells.ranges if item.min_row == 1 and item.min_col == cell.column)
             weeks = [int(sheet.cell(2, column).value) for column in range(columns.min_col, columns.max_col + 1)]
             seasons.append({"id": f"s{number}", "number": number, "weeks": weeks,
-                            "incompleteWeeks": [11] if number == 2 else [],
+                            "incompleteWeeks": [],
                             "_columns": list(range(columns.min_col, columns.max_col + 1))})
     entries = []
     category = None
@@ -44,7 +44,7 @@ def run(path):
                 raise ValueError(f"Invalid rank at row {row[0].row}")
             positions[season['id']] = [None if value is None else int(value) for value in values]
         entries.append({"id": f"{category}-{slug}", "category": category, "name": str(name),
-                        "positions": positions, "sourceRow": row[0].row})
+                        "positions": positions, "finalPositions": {season["id"]: None for season in seasons}, "sourceRow": row[0].row})
     for season in seasons:
         del season['_columns']
     data = {"schemaVersion": 1, "source": {"workbook": Path(path).name, "sheet": sheet.title},

@@ -6,3 +6,5 @@
 .trending-entry-label{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}.trending-icon{width:24px;height:24px;object-fit:contain;flex-shrink:0;border-radius:3px}
 
 .trending-table .rank-unavailable{background:#747d77;color:white;border-color:#919a94}
+
+.trending-table .trending-final{font-weight:700;border-left:2px solid #a6b6ac}

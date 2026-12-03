@@ -139,9 +139,14 @@ Add a season to `seasons` to extend the table horizontally. Its position arrays,
 when present, must have the same length as its `weeks` array. An omitted season
 array initially renders as blank cells.
 
-Season 2, week 11 is marked in `incompleteWeeks` because the historical record may
-be incomplete. Preserve that notice unless you can supply the missing results
-and establish that the record is complete.
+Each season ends with an `F` column for the final season ranking of the anime,
+character or couple. Set `finalPositions` on each entry, for example
+`"finalPositions": { "s1": 3, "s2": null, "s3": null }`. Use a positive integer
+for a known final rank and `null` for an unrecorded result; do not infer it from
+the last weekly ranking. Final cells are available for every category.
+
+`incompleteWeeks` can flag incomplete historical weeks. Season 2 week 11 has
+been completed and no longer carries an incomplete-data notice.
 
 ### Animage historical rankings
 

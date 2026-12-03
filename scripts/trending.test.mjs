@@ -72,15 +72,14 @@ test('rank colors follow numbers and blank cells stay empty', () => {
   assert.equal((html.match(/class="trending-entry"/g) || []).length, data.entries.length);
 });
 
-test('season 2 week 11 is explicitly marked incomplete in both languages without changing recorded results', () => {
-  assert.deepEqual(data.seasons[1].incompleteWeeks, [11]);
-  for (const [lang, phrase] of [['it', 'potrebbero essere incompleti'], ['en', 'may be incomplete']]) {
+test('completed S2 week 11 no longer shows an incomplete-data notice', () => {
+  assert.ok(!(data.seasons.find(season => season.id === 's2').incompleteWeeks || []).includes(11));
+  for (const lang of ['it', 'en']) {
     const html = renderTrending(data, lang);
-    assert.ok(html.includes(phrase));
-    assert.match(html, /id="trending-s2-week-11" class="incomplete-week"/);
-    assert.match(html, /aria-describedby="trending-s2-week-11-note"/);
+    assert.doesNotMatch(html, /trending-s2-week-11-note|potrebbero essere incompleti|may be incomplete/);
+    assert.match(html, /id="trending-s2-week-11"><span/);
   }
-  assert.equal(data.entries.find(entry => entry.name === 'Ryoga Hibiki').positions.s2[10], null);
+  assert.equal(data.entries.find(entry => entry.id === 'boys-ryoga-hibiki').positions.s2[10], 14);
 });
 
 test('character and couple rankings start in week 3 in every season, without hiding recorded anime positions', () => {
@@ -102,10 +101,10 @@ test('a new season automatically extends the column groups and every result row'
   extended.entries[0].positions.s4 = [3, 2, 1, null, null, null, null, null, null, null, null];
   validateTrending(extended);
   const html = renderTrending(extended, 'it');
-  assert.match(html, /colspan="11" id="trending-s4">Stagione 4/);
+  assert.match(html, /colspan="12" id="trending-s4">Stagione 4/);
   assert.match(html, /id="trending-s4-week-11"/);
-  assert.match(html, /colspan="45" scope="rowgroup"/);
-  assert.equal((html.match(/headers="trending-s4 /g) || []).length, extended.entries.length * 11);
+  assert.match(html, /colspan="49" scope="rowgroup"/);
+  assert.equal((html.match(/headers="trending-s4 /g) || []).length, extended.entries.length * 12);
 });
 
 test('invalid ranks are rejected and names are escaped', () => {
@@ -115,4 +114,39 @@ test('invalid ranks are rejected and names are escaped', () => {
   const changed = structuredClone(data);
   changed.entries[0].name = '<script>alert(1)</script>';
   assert.doesNotMatch(renderTrending(changed, 'en'), /<script>/);
+});
+
+test('every entry has a final season rank field and every season has an available F column', () => {
+  for (const entry of data.entries) assert.deepEqual(Object.keys(entry.finalPositions), data.seasons.map(season => season.id));
+  for (const lang of ['en', 'it']) {
+    const html = renderTrending(data, lang);
+    assert.ok(html.includes(lang === 'it' ? 'F = posizione finale della stagione.' : 'F = final season rank.'));
+    for (const season of data.seasons) {
+      assert.ok(html.includes(`colspan="${season.weeks.length + 1}" id="trending-${season.id}"`));
+      assert.equal((html.match(new RegExp(`headers="trending-${season.id} trending-${season.id}-final"`, 'g')) || []).length, data.entries.length);
+    }
+    for (const row of html.matchAll(/<td class="([^"]*)" headers="trending-[^"]*-final"[^>]*>(.*?)<\/td>/g)) {
+      assert.ok(!row[1].includes('rank-unavailable'));
+      assert.equal(row[2], '');
+    }
+  }
+});
+
+test('final season ranks render with medals independently of weekly results and reject invalid values', () => {
+  const changed = structuredClone(data);
+  for (const [index, category] of ['anime', 'boys', 'girls', 'ships'].entries()) changed.entries.find(entry => entry.category === category).finalPositions.s1 = index + 1;
+  validateTrending(changed);
+  const html = renderTrending(changed, 'en');
+  for (const [index, category] of ['anime', 'boys', 'girls', 'ships'].entries()) {
+    const entry = changed.entries.find(entry => entry.category === category);
+    const row = html.split(`id="trending-${entry.id}">`)[1].split('</tr>')[0];
+    assert.ok(row.includes(`class="trending-rank trending-final${rankClass(index + 1)}" headers="trending-s1 trending-s1-final">${index + 1}</td>`));
+  }
+  for (const rank of [0, -1, 1.5, '2']) {
+    changed.entries[0].finalPositions.s1 = rank;
+    assert.throws(() => validateTrending(changed), /Invalid final ranking/);
+  }
+  changed.entries[0].finalPositions.s1 = null;
+  changed.entries[0].finalPositions.s99 = 1;
+  assert.throws(() => validateTrending(changed), /Invalid final ranking/);
 });
