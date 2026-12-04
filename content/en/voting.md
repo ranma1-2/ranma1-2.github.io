@@ -44,6 +44,19 @@ Anime Trending is an international website that runs regular polls about current
 - **Couple Ship**: Up to 5 votes per anime, every Thursday. [Click to vote](https://www.anitrendz.com/polls/couple-ship?top=ranma)
 - Various polls after the series finishes airing (this section will be expanded later).
 
+There are also seasonal polls! You only need to vote once per season in these, but they are very important!
+
+- **Top Anime - Genre** (Best anime by genre): Ranma ½ competes in four categories:
+    - **Action or Adventure**
+    - **Comedy**
+    - **Romance**
+    - **Supernatural**
+    [Click to vote](https://www.animetrending.com/polls/genre)
+
+- **Theme Song (Opening/Ending)** (Seasonal theme songs): Both the opening and ending are included! [Click to vote](https://www.animetrending.com/polls/theme-songs)
+
+Both links contain multiple categories, so you can vote in all four genres or for both theme songs in a single submission. See the example for male and female characters below to understand how it works!
+
 ### How do you vote?
 
 Open the poll link and type "ranma" in the search bar. Click the option you want to vote for, and it will turn orange:

@@ -44,6 +44,19 @@ Il portale internazionale di Anime Trending crea sondaggi periodici sugli anime 
 - **Couple Ship** (Miglior coppia o ship): Fino a 5 voti per anime, ogni giovedì; [Clicca per votare](https://www.anitrendz.com/polls/couple-ship?top=ranma)
 - Vari sondaggi una volta concluso l'anime (Verrà ampliato più avanti)
 
+Ci sono poi i sondaggi stagionali! Per questi basta votare solo una volta per stagione ma sono molto importanti!
+
+- **Top Anime - Genre** (Miglior anime in base al genere): Ranma ½ partecipa in quattro categorie:
+    - **Action or Adventure** (Azione/Avventura)
+    - **Comedy** (Commedia)
+    - **Romance** (Romantico)
+    - **Supernatural** (Sovrannaturale)
+    [Clicca per votare](https://www.animetrending.com/polls/genre)
+
+- **Theme Song (Opening/Ending)** (Sigle della stagione): ovviamente, sono presenti sia l'opening che l'ending! [Clicca per votare](https://www.animetrending.com/polls/theme-songs)
+
+In entrambi i casi, quando aprirete i link avrete diverse categorie. Quindi in una sola volta potete votare tutte e 4 i generi oppure le 2 sigle. Guardate l'esempio su personaggi maschili/femminili per capire!
+
 ### Come si vota?
 
 Aprite il link del sondaggio e scrivere "ranma" nella barra di ricerca. Cliccate quindi sull'opzione che intendete votare e si colorerà di arancione:
