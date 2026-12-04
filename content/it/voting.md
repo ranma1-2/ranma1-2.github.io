@@ -16,6 +16,7 @@ Se sapete già come votare, trovate i link rapidi per farlo:
 
 - **Top Anime - Genre** [Clicca per votare](https://www.animetrending.com/polls/genre)
 - **Theme Song (Opening/Ending)** [Clicca per votare](https://www.animetrending.com/polls/theme-songs)
+- **Supporting Characters** [Clicca per votare](https://www.animetrending.com/polls/supporting-characters)
 
 - **Top Anime** [Clicca per votare](https://www.anitrendz.com/polls/top-anime?top=ranma)
 - **Character** [Clicca per votare](https://www.anitrendz.com/polls/characters?top=ranma)
@@ -58,7 +59,9 @@ Ci sono poi i sondaggi stagionali! Per questi basta votare solo una volta per st
 
 - **Theme Song (Opening/Ending)** (Sigle della stagione): ovviamente, sono presenti sia l'opening che l'ending! [Clicca per votare](https://www.animetrending.com/polls/theme-songs)
 
-In entrambi i casi, quando aprirete i link avrete diverse categorie. Quindi in una sola volta potete votare tutte e 4 i generi oppure le 2 sigle. Guardate l'esempio su personaggi maschili/femminili per capire!
+- **Supporting Characters** (Personaggi di supporto): si vota come nel sondaggio dei personaggi, con categorie separate per maschili e femminili. Cercate "ranma", selezionate i personaggi di supporto che volete votare in entrambe le categorie e inviate il voto. [Clicca per votare](https://www.animetrending.com/polls/supporting-characters)
+
+Questi sondaggi contengono diverse categorie: in una sola volta potete votare tutti e quattro i generi, entrambe le sigle oppure i personaggi di supporto maschili e femminili, a seconda del sondaggio. Guardate l'esempio sui personaggi maschili/femminili qui sotto per capire come funziona!
 
 ### Come si vota?
 

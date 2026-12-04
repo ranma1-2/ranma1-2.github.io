@@ -16,6 +16,7 @@ If you already know how to vote, here are the direct links:
 
 - **Top Anime - Genre** [Click to vote](https://www.animetrending.com/polls/genre)
 - **Theme Song (Opening/Ending)** [Click to vote](https://www.animetrending.com/polls/theme-songs)
+- **Supporting Characters** [Click to vote](https://www.animetrending.com/polls/supporting-characters)
 
 - **Top Anime** [Click to vote](https://www.anitrendz.com/polls/top-anime?top=ranma)
 - **Character** [Click to vote](https://www.anitrendz.com/polls/characters?top=ranma)
@@ -58,7 +59,9 @@ There are also seasonal polls! You only need to vote once per season in these, b
 
 - **Theme Song (Opening/Ending)** (Seasonal theme songs): Both the opening and ending are included! [Click to vote](https://www.animetrending.com/polls/theme-songs)
 
-Both links contain multiple categories, so you can vote in all four genres or for both theme songs in a single submission. See the example for male and female characters below to understand how it works!
+- **Supporting Characters**: Voting works just like the character poll, with separate male and female categories. Search for "ranma", select the supporting characters you want to vote for in both categories, then submit your vote. [Click to vote](https://www.animetrending.com/polls/supporting-characters)
+
+These polls contain multiple categories: depending on the poll, you can vote in all four genres, for both theme songs, or for both male and female supporting characters in a single submission. See the example for male and female characters below to understand how it works!
 
 ### How do you vote?
 
