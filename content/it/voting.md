@@ -14,6 +14,9 @@ Se sapete già come votare, trovate i link rapidi per farlo:
 
 ### Anime Trending
 
+- **Top Anime - Genre** [Clicca per votare](https://www.animetrending.com/polls/genre)
+- **Theme Song (Opening/Ending)** [Clicca per votare](https://www.animetrending.com/polls/theme-songs)
+
 - **Top Anime** [Clicca per votare](https://www.anitrendz.com/polls/top-anime?top=ranma)
 - **Character** [Clicca per votare](https://www.anitrendz.com/polls/characters?top=ranma)
 - **Couple Ship** [Clicca per votare](https://www.anitrendz.com/polls/couple-ship?top=ranma)
