@@ -9,5 +9,6 @@ export default {
     { id: 'comparison', path: 'manga-anime/' },
     { id: 'trending', path: 'anime-trending/' },
     { id: 'animage', path: 'animage/' },
+    { id: 'netflix', path: 'netflix/' },
   ],
 };

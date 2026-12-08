@@ -1,0 +1,47 @@
+{
+  "updated": "2026-12-08",
+  "reports": [
+    {
+      "period": "2024-H2",
+      "season": 1,
+      "hours": 30600000,
+      "views": 6600000
+    },
+    {
+      "period": "2025-H1",
+      "season": 1,
+      "hours": 13100000,
+      "views": 2800000
+    },
+    {
+      "period": "2025-H2",
+      "season": 1,
+      "hours": 12000000,
+      "views": 2600000
+    },
+    {
+      "period": "2026-H1",
+      "season": 1,
+      "hours": 5100000,
+      "views": 1100000
+    },
+    {
+      "period": "2025-H2",
+      "season": 2,
+      "hours": 17100000,
+      "views": 3700000
+    },
+    {
+      "period": "2026-H1",
+      "season": 2,
+      "hours": 6400000,
+      "views": 1400000
+    }
+  ],
+  "monthlyTop10": [
+    {
+      "month": "2026-10",
+      "rank": 9
+    }
+  ]
+}

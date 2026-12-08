@@ -265,3 +265,15 @@ or `null`), and optional `entryId` for a character or ship and `titles` for song
 or staff details. Record only explicit annual placements from the source; never
 infer a rank from nominee order or copy a seasonal rank. Rows without results
 are automatically hidden.
+
+
+### Netflix data
+
+Edit `data/netflix.json`. Update `updated` (YYYY-MM-DD) when changing the data.
+Each `reports` row contains `period` (YYYY-H1 or YYYY-H2), `season`, `hours`,
+and `views`. Store whole numbers without separators. Omit a season/period row
+when no report is available; use zero only for an explicitly reported zero.
+The charts and totals are generated automatically, without duplicating data by language.
+`monthlyTop10` contains `month` (YYYY-MM) and `rank` (1–10). Add one record
+per known month. Page text is in `content/en/netflix.md` and `content/it/netflix.md`;
+interface labels are in `scripts/netflix.mjs`.
