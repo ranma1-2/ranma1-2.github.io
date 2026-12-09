@@ -2759,6 +2759,21 @@
         "nabiki": null,
         "ukyo": null
       }
+    },
+    {
+      "id": "animage-2027-01",
+      "month": "2027-01",
+      "number": 583,
+      "pollType": "monthly",
+      "category": "combined",
+      "publishedTop": 30,
+      "coverage": "complete",
+      "results": {
+        "ranma": {
+          "rank": 16,
+          "votes": 52
+        }
+      }
     }
   ],
   "coverage": {
@@ -2773,10 +2788,10 @@
   },
   "recentCoverage": {
     "from": "2025-01",
-    "to": "2026-12",
+    "to": "2027-01",
     "complete": false,
-    "totalMonths": 24,
-    "checkedMonths": 24,
+    "totalMonths": 25,
+    "checkedMonths": 25,
     "partialMonths": 1,
     "unverifiedMonths": 0,
     "onlyRanmaAppearances": true
