@@ -7,7 +7,7 @@ const characterLabel = character => `<span class="animage-character">${character
 const messages = {
   en: {
     title: 'Animage: historical rankings', description: 'Ranma ½ and Rumic World character rankings in Animage, issue by issue.',
-    issue: 'Issue', category: 'Ranking', source: 'Source', combined: 'All characters', boys: 'Male characters', girls: 'Female characters',
+    issue: 'Issue', category: 'Ranking', source: 'Source', personal: 'Personally verified', combined: 'All characters', boys: 'Male characters', girls: 'Female characters',
     emptyRanking: 'No Ranma ½ characters in the published Top {top}', partialEmptyRanking: 'No Ranma ½ characters in the available partial results',
     updated: 'Last updated', votes: 'votes', notListed: 'Not listed in the published Top {top}', unknown: 'Not yet verified',
     legend: 'The numbers are positions in the magazine’s ranking, including characters from other series. — = not listed in the published ranking; ? = not yet verified. Vote totals, when available, appear below the position.',
@@ -24,7 +24,7 @@ const messages = {
   },
   it: {
     title: 'Animage: storico delle classifiche', description: 'Le posizioni dei personaggi di Ranma ½ e del Rumic World su Animage, numero per numero.',
-    issue: 'Numero', category: 'Classifica', source: 'Fonte', combined: 'Tutti i personaggi', boys: 'Personaggi maschili', girls: 'Personaggi femminili',
+    issue: 'Numero', category: 'Classifica', source: 'Fonte', personal: 'Verificata personalmente', combined: 'Tutti i personaggi', boys: 'Personaggi maschili', girls: 'Personaggi femminili',
     emptyRanking: 'Nessun personaggio di Ranma ½ nella Top {top} pubblicata', partialEmptyRanking: 'Nessun personaggio di Ranma ½ nei risultati parziali disponibili',
     updated: 'Ultimo aggiornamento', votes: 'voti', notListed: 'Non presente nella Top {top} pubblicata', unknown: 'Non ancora verificato',
     legend: 'I numeri sono le posizioni nella classifica della rivista, che comprende anche personaggi di altre serie. — = non presente nella classifica pubblicata; ? = non ancora verificato. I voti, quando disponibili, compaiono sotto la posizione.',
@@ -70,7 +70,7 @@ export function validateAnimage(data) {
     if ((!annual || issue.number !== undefined) && (!Number.isInteger(issue.number) || issue.number < 1) || !Number.isInteger(issue.publishedTop) || issue.publishedTop < 1) throw new Error('Invalid Animage issue number or ranking size');
     const sources = [issue.source, ...(issue.additionalSources || [])];
     if (new Set(sources.map(source => source?.url)).size !== sources.length) throw new Error('Duplicate Animage source URL');
-    if (sources.some(source => !/^https?:\/\//.test(source?.url))) throw new Error('Animage issues need an HTTP(S) source');
+    if (sources.some(source => source?.type === 'personal' ? source.url !== undefined : !/^https?:\/\//.test(source?.url))) throw new Error(`Animage issue ${issue.id} needs an HTTP(S) source or personal verification`);
     for (const [id, result] of Object.entries(issue.results)) {
       if (!characters.has(id)) throw new Error(`Unknown Animage character: ${id}`);
       if (result === null) continue;
@@ -158,7 +158,7 @@ export function renderAnimage(data, lang) {
     const annual = issue.pollType === 'grand-prix';
     const label = annual ? `${t.grandPrix} ${issue.awardYear}` : `Animage #${issue.number}`;
     const type = annual ? t.annual : issue.pollType === 'top-100' ? t.top100 : t.monthly;
-    const sources = [issue.source, ...(issue.additionalSources || [])].filter(Boolean).map(source => `<a href="${escape(source.url)}">${escape(source.label)}</a><small>${escape(t[source.type] || t.transcription)}</small>`).join('');
+    const sources = [issue.source, ...(issue.additionalSources || [])].filter(Boolean).map(source => source.type === 'personal' ? escape(t.personal) : `<a href="${escape(source.url)}">${escape(source.label)}</a><small>${escape(t[source.type] || t.transcription)}</small>`).join('');
     return `${yearHeader}<tr${annual ? ' class="animage-grand-prix"' : issue.empty ? ' class="animage-empty"' : ''}><th scope="row" id="${escape(issue.id)}">${escape(label)}<small><time datetime="${escape(issue.month)}">${escape(date(issue.month))}</time></small></th><td><span class="animage-poll-type">${type}</span>${escape(t[issue.category])}${issue.publishedTop ? `<small>Top ${issue.publishedTop}</small>` : ''}${issue.coverage === 'partial' ? `<small>${t.partial}</small>` : ''}</td>${cells}<td>${sources || '—'}</td></tr>`;
   }).join('');
   const summaryTables = [{ from: 1989, to: 1994, fromMonth: data.coverage?.displayFrom || '1989-06', toMonth: data.coverage?.displayTo || '1994-06', label: '1989–1994' }, { from: 2025, label: '2025–', ranmaOnly: true }].map(period => {
@@ -172,7 +172,7 @@ export function renderAnimage(data, lang) {
   const occasionalRows = data.characters.filter(character => character.noteOnly).flatMap(character => data.issues.filter(issue => issue.results[character.id]).map(issue => {
     const result = issue.results[character.id];
     const type = issue.pollType === 'grand-prix' ? t.grandPrix : issue.pollType === 'top-100' ? t.top100 : t.monthly;
-    return `<li>${characterLabel(character)}: ${result.rank} — ${date(issue.month)}, Animage #${issue.number}, ${type}${result.votes !== undefined ? `, ${result.votes} ${t.votes}` : ''}. <a href="${escape(issue.source.url)}">${t.source}</a></li>`;
+    return `<li>${characterLabel(character)}: ${result.rank} — ${date(issue.month)}, Animage #${issue.number}, ${type}${result.votes !== undefined ? `, ${result.votes} ${t.votes}` : ''}.${issue.source?.type === 'personal' ? ` ${escape(t.personal)}` : ` <a href="${escape(issue.source.url)}">${t.source}</a>`}</li>`;
   })).join('');
   const occasional = occasionalRows ? `<aside class="animage-occasional"><h3>${t.occasional}</h3><ul>${occasionalRows}</ul></aside>` : '';
   return `<section class="animage-section" aria-label="${escape(t.title)}"><p class="trending-legend">${t.updated}: <time datetime="${escape(data.updated)}">${escape(data.updated)}</time></p>${coverage}${summary}<p class="animage-legend">${escape(t.legend)}</p><p class="trending-scroll-hint">${escape(t.scroll)}</p><div class="animage-table-wrap" role="region" aria-label="${escape(t.title)}" tabindex="0"><table class="animage-table"><caption class="sr-only">${escape(t.description)}</caption><thead><tr><th scope="col">${t.issue}</th><th scope="col">${t.category}</th>${headers}<th scope="col">${t.source}</th></tr></thead><tbody>${rows}</tbody></table></div>${occasional}</section>`;

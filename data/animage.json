@@ -2762,6 +2762,7 @@
     },
     {
       "id": "animage-2027-01",
+      "source": { "type": "personal" },
       "month": "2027-01",
       "number": 583,
       "pollType": "monthly",

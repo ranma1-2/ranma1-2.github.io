@@ -143,12 +143,12 @@ test('recent scans preserve January 2025 and distinguish the February monthly To
   assert.deepEqual(special.results.lum, { rank: 79, votes: 4 });
   const audit = JSON.parse(await readFile(new URL('../data/animage-coverage.json', import.meta.url), 'utf8'));
   const months = [...audit.recent.checked.map(i => i.month), ...audit.recent.unverifiedMonths];
-  assert.equal(months.length, 24);
-  assert.equal(new Set(months).size, 24);
+  assert.equal(months.length, 25);
+  assert.equal(new Set(months).size, 25);
   assert.equal(audit.recent.checked.find(i => i.month === '2025-10').status, 'no-ranma-in-top-30');
   for (const lang of ['en', 'it']) {
     const html = renderAnimage(data, lang);
-    assert.ok(html.includes(lang === 'it' ? 'gennaio 2025–dicembre 2026' : 'January 2025–December 2026'));
+    assert.ok(html.includes(lang === 'it' ? 'gennaio 2025–gennaio 2027' : 'January 2025–January 2027'));
     assert.doesNotMatch(html, /\{total\}/);
   }
 });
@@ -352,7 +352,7 @@ test('February uses one Top 100 issue and includes the 1992 and 1994 results', (
 
 test('Chikimato is sufficient alone unless another source documents additional information', () => {
   const exceptions = new Set(['animage-1991-05', 'animage-1992-05', 'animage-2025-02']);
-  for (const issue of data.issues.filter(issue => issue.pollType !== 'grand-prix')) {
+  for (const issue of data.issues.filter(issue => issue.pollType !== 'grand-prix' && issue.source.type !== 'personal')) {
     assert.match(issue.source.url, /chikimato.net/);
     const nonChikimato = (issue.additionalSources || []).filter(source => !source.url.includes('chikimato.net/'));
     assert.equal(nonChikimato.length, exceptions.has(issue.id) ? 1 : 0, issue.id);
@@ -438,7 +438,7 @@ test('coverage distinguishes the March 1989 special and keeps the recent notice 
   assert.equal(audit.unverifiedMonths.length, 0);
   assert.equal(data.coverage.checkedMonths, 96);
   const html = renderAnimage(data, 'it');
-  assert.ok(html.includes('<p class="trending-note">Periodi con presenze registrate di personaggi di Ranma: giugno 1989–febbraio 1996 e gennaio 2025–dicembre 2026. Le fonti parziali sono segnalate nella tabella.</p>'));
+  assert.ok(html.includes('<p class="trending-note">Periodi con presenze registrate di personaggi di Ranma: giugno 1989–febbraio 1996 e gennaio 2025–gennaio 2027. Le fonti parziali sono segnalate nella tabella.</p>'));
   assert.equal((html.match(/<p class="trending-note">/g) || []).length, 1);
   assert.ok(!html.includes('Consultati 24 mesi'));
 });
@@ -507,7 +507,7 @@ test('real summary tables include February appearances and lower monthly records
   assert.equal(historical.find(row => row.character.id === 'ryoga').monthlyCount, 0);
   assert.equal(historical.find(row => row.character.id === 'ryoga').monthlyBest, null);
   const recent = summarizeAnimage(data, { from: 2025 });
-  assert.equal(recent.find(row => row.character.id === 'ranma').monthlyCount, 8);
+  assert.equal(recent.find(row => row.character.id === 'ranma').monthlyCount, 9);
   for (const lang of ['en', 'it']) {
     const html = renderAnimage(data, lang);
     assert.ok(html.includes(lang === 'en' ? 'Considered: 61 monthly issues' : 'Considerati: 61 numeri mensili'));
@@ -541,4 +541,22 @@ test('February Top 30 boundary controls monthly totals while February Top 100 co
     const html = renderAnimage(data, lang);
     assert.equal((html.match(new RegExp('<th scope="col">' + heading + '</th>', 'g')) || []).length, 2);
   }
+});
+
+
+test('personally verified issues display a translated source without inventing a URL', () => {
+  const changed = structuredClone(data);
+  const issue = changed.issues.find(issue => issue.id === 'animage-1990-08');
+  issue.source = { type: 'personal' };
+  delete issue.additionalSources;
+  issue.results.kasumi = { rank: 20, votes: 1 };
+  validateAnimage(changed);
+  for (const [lang, label] of [['it', 'Verificata personalmente'], ['en', 'Personally verified']]) {
+    const html = renderAnimage(changed, lang);
+    assert.ok(html.includes(label));
+    assert.ok(!html.includes('href="undefined"'));
+    assert.ok(html.includes('animage-2027-01'));
+  }
+  delete issue.source;
+  assert.throws(() => validateAnimage(changed), /animage-1990-08.*source/);
 });

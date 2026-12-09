@@ -1025,7 +1025,7 @@
   ],
   "recent": {
     "from": "2025-01",
-    "to": "2026-12",
+    "to": "2027-01",
     "checked": [
       {
         "month": "2025-01",
@@ -1268,6 +1268,14 @@
           "url": "http://www.chikimato.net/maniacs/charabes/2026-1.htm",
           "type": "transcription"
         }
+      },
+      {
+        "month": "2027-01",
+        "status": "ranma-present",
+        "publishedTop": 30,
+        "source": {
+          "type": "personal"
+        }
       }
     ],
     "notes": [
@@ -1277,7 +1285,7 @@
     "unverifiedMonths": [],
     "researchNotes": [
       {
-        "reason": "All cover months from January 2025 through December 2026 were checked. Only issues with a recorded Ranma character appearance are displayed. February uses an extended monthly Top 100 ranking. The February 2025 magazine scan supplements the Chikimato excerpt; February 2026 remains partial."
+        "reason": "All cover months from January 2025 through December 2026 were checked. Only issues with a recorded Ranma character appearance are displayed. February uses an extended monthly Top 100 ranking. The February 2025 magazine scan supplements the Chikimato excerpt; February 2026 remains partial. January 2027 was subsequently personally verified."
       }
     ]
   }
